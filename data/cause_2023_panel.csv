@@ -1,0 +1,75 @@
+﻿layer,cause_code,cause_label,is_leaf_cause,is_group_cause,n_groups,spearman_rho,kendall_tau,top5_overlap,top10_overlap,n_pmr_high,n_rate_high,n_discordant,discordant_pct,n_discordant_strict,n_discordant_point,pmr_only_high,rate_only_high,both_high,neither,max_pmr_group,max_pmr_value,max_rate_group,max_rate_value
+occupation,001,Alzheimer’s Disease,True,False,22,-0.048,-0.017,2,3,6,4,4,18.18,5,12,3,1,3,15,"Education, Training, and Library",132.0,Production,652.8
+occupation,002,Assault(Homicide),True,False,22,0.929,0.793,4,9,5,8,3,13.64,3,3,0,3,5,14,Transportation and Material Moving,160.0,Construction and Extraction,31.0
+occupation,004,Chronic Liver Disease + Cirrhosis,True,False,22,0.296,0.185,1,6,5,5,6,27.27,5,7,3,3,2,14,"Farming, Fishing, and Forestry",121.0,Production,134.1
+occupation,005,Chronic Lower Respiratory Diseases,True,False,22,0.572,0.42,2,7,8,3,5,22.73,5,7,5,0,3,14,Food Preparation and Serving Related,141.0,Production,931.3
+occupation,006,"Congenital Malformations, Deformations + Chromosomal Abnormalities",True,False,22,0.137,0.074,1,5,4,2,6,27.27,5,10,4,2,0,16,"Arts, Design, Entertainment, Sports, and Media",132.0,Architecture and Engineering,8.7
+occupation,007,COVID-19,True,False,22,0.255,0.195,2,5,2,4,2,9.09,1,9,0,2,2,18,Architecture and Engineering,114.0,Production,314.1
+occupation,008,Diabetes Mellitus(28Days+),True,False,22,0.382,0.276,1,6,8,4,6,27.27,7,7,5,1,3,13,Protective Service,126.0,Production,493.4
+occupation,009,Major Cardiovascular Diseases(Group),False,True,22,0.321,0.24,2,6,6,3,5,22.73,5,8,4,1,2,15,Protective Service,110.0,Production,4667.4
+occupation,010,-Diseases Of Heart(Group),False,True,22,0.474,0.334,4,7,9,3,6,27.27,6,7,6,0,3,13,Protective Service,115.0,Production,3479.0
+occupation,011,--Hypertensive Heart Disease With or Without Renal Disease,True,False,22,0.238,0.196,1,5,3,3,6,27.27,6,9,3,3,0,16,Protective Service,116.0,Production,406.9
+occupation,012,--Ischemic Heart Diseases,True,False,22,0.506,0.3,4,7,11,4,7,31.82,8,8,7,0,4,11,Protective Service,121.0,Production,1820.7
+occupation,013,--Other Diseases of Heart,True,False,22,0.499,0.353,2,7,3,3,4,18.18,4,7,2,2,1,17,Protective Service,106.0,Production,1251.4
+occupation,014,-Essential(Primary) Hypertension + Hypertensive Renal Disease,True,False,22,-0.186,-0.119,1,5,3,2,5,22.73,5,9,3,2,0,17,Healthcare Support,119.0,Production,195.6
+occupation,015,-Cerebrovascular Diseases,True,False,22,-0.25,-0.185,1,5,8,2,10,45.45,9,10,8,2,0,12,Building and Grounds Cleaning and Maintenance,111.0,Production,866.6
+occupation,016,-Atherosclerosis,True,False,21,0.178,0.126,1,5,1,1,2,9.52,2,10,1,1,0,19,Personal Care and Service,136.0,Production,19.1
+occupation,017,-Other Diseases of Circulatory System,True,False,22,0.324,0.275,1,5,0,3,3,13.64,3,10,0,3,0,19,"Arts, Design, Entertainment, Sports, and Media",109.0,Production,107.2
+occupation,018,Human Immunodeficiency Virus(HIV) Disease,True,False,21,0.383,0.287,3,6,7,8,5,23.81,5,8,2,3,5,11,"Arts, Design, Entertainment, Sports, and Media",201.0,Food Preparation and Serving Related,7.8
+occupation,019,Influenza + Pneumonia,True,False,22,0.13,0.11,0,4,5,3,8,36.36,8,12,5,3,0,14,"Farming, Fishing, and Forestry",125.0,Production,240.0
+occupation,020,Intentional Self-Harm(Suicide)(5Years+),True,False,22,0.512,0.375,2,5,12,6,8,36.36,8,7,7,1,5,9,Architecture and Engineering,170.0,Construction and Extraction,105.3
+occupation,021,Malignant Neoplasms(Group),False,True,22,-0.135,-0.093,0,4,11,3,14,63.64,14,13,11,3,0,8,Legal,115.0,Production,2844.2
+occupation,024,-Malignant Neoplasm Of Breast,True,False,22,0.805,0.685,4,8,9,5,6,27.27,7,5,5,1,4,12,"Education, Training, and Library",201.0,"Education, Training, and Library",118.7
+occupation,025,-Malignant Neoplasm Of Pancreas,True,False,22,0.146,0.105,1,5,11,4,11,50.0,11,10,9,2,2,9,Legal,142.0,Production,208.5
+occupation,026,-Malignant Neoplasm Of Stomach,True,False,22,0.08,0.053,1,5,3,4,5,22.73,6,10,2,3,1,16,"Farming, Fishing, and Forestry",138.0,Production,50.6
+occupation,027,"-Malignant Neoplasms Of Colon, Rectum + Anus",True,False,22,-0.161,-0.106,0,4,7,3,10,45.45,10,13,7,3,0,12,Computer and Mathematical,123.0,Production,222.9
+occupation,028,"-Malignant Neoplasms Of Trachea, Bronchus + Lung",True,False,22,0.565,0.412,3,6,6,3,3,13.64,3,6,3,0,3,16,Construction and Extraction,115.0,Production,707.3
+occupation,029,-Malignant Neoplasms Of Urinary Tract,True,False,22,0.602,0.452,3,7,9,4,5,22.73,5,7,5,0,4,13,Architecture and Engineering,137.0,Production,198.5
+occupation,030,-Non-Hodgkin Lymphoma,True,False,22,0.219,0.144,1,3,7,5,8,36.36,9,11,5,3,2,12,Architecture and Engineering,133.0,Production,107.0
+occupation,031,-Leukemia,True,False,22,0.098,0.056,1,6,8,4,10,45.45,10,12,7,3,1,11,Legal,156.0,Production,198.5
+occupation,032,-Other Malignant Neoplasms,True,False,22,0.193,0.166,1,4,11,4,9,40.91,9,9,8,1,3,10,Architecture and Engineering,123.0,Production,805.8
+occupation,033,Motor Vehicle Accidents(Incl V092),True,False,22,0.832,0.622,5,9,6,6,2,9.09,2,2,1,1,5,15,"Farming, Fishing, and Forestry",170.0,Construction and Extraction,93.0
+occupation,034,"Nephritis, Nephrotic Syndrome, + Nephrosis",True,False,22,0.252,0.162,1,5,7,3,8,36.36,8,11,6,2,1,13,Healthcare Support,119.0,Production,324.9
+occupation,035,Peptic Ulcer,True,False,21,0.301,0.228,0,4,1,3,2,9.52,3,11,0,2,1,18,Food Preparation and Serving Related,121.0,Production,16.7
+occupation,036,"Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)",True,False,22,0.054,0.035,1,5,2,4,4,18.18,2,11,1,3,1,17,Healthcare Support,115.0,Production,111.0
+occupation,038,Tuberculosis,True,False,13,0.787,0.605,3,9,2,2,4,30.77,4,2,2,2,0,9,"Farming, Fishing, and Forestry",389.0,Architecture and Engineering,3.3
+occupation,039,All Other + Unspecified Accidents + Adverse Effects,True,False,22,0.208,0.158,3,4,6,5,3,13.64,3,9,2,1,4,15,Construction and Extraction,142.0,Production,402.0
+occupation,040,All Other Diseases(Residual),True,False,22,-0.255,-0.15,1,4,10,3,11,50.0,11,14,9,2,1,10,"Education, Training, and Library",114.0,Production,3172.6
+occupation,041,All Other External Causes,True,False,22,0.799,0.642,2,8,2,7,5,22.73,5,5,0,5,2,15,Construction and Extraction,133.0,Construction and Extraction,9.9
+industry,001,Alzheimer’s Disease,True,False,16,0.243,0.142,3,6,6,3,7,43.75,7,7,5,2,1,8,Education Services,132.0,Manufacturing,490.2
+industry,002,Assault(Homicide),True,False,18,0.697,0.556,3,8,4,7,3,16.67,3,5,0,3,4,11,Transportation and Warehousing,142.0,Construction,22.9
+industry,004,Chronic Liver Disease + Cirrhosis,True,False,18,0.162,0.086,3,5,4,6,6,33.33,4,9,2,4,2,10,Accommodation and Food Services,117.0,Mining,127.0
+industry,005,Chronic Lower Respiratory Diseases,True,False,17,0.184,0.17,3,5,6,4,4,23.53,5,7,3,1,3,10,Accommodation and Food Services,138.0,Manufacturing,659.1
+industry,006,"Congenital Malformations, Deformations + Chromosomal Abnormalities",True,False,16,0.336,0.259,2,8,3,2,5,31.25,4,6,3,2,0,11,Education Services,132.0,Manufacturing,6.7
+industry,007,COVID-19,True,False,16,0.359,0.242,3,6,2,2,0,0.0,0,7,0,0,2,14,Public Administration,107.0,Manufacturing,233.2
+industry,008,Diabetes Mellitus(28Days+),True,False,17,0.388,0.275,3,7,6,4,4,23.53,3,8,3,1,3,10,Transportation and Warehousing,115.0,Manufacturing,350.0
+industry,009,Major Cardiovascular Diseases(Group),False,True,17,-0.075,-0.084,2,6,6,4,8,47.06,6,11,5,3,1,8,Transportation and Warehousing,108.0,Manufacturing,3507.2
+industry,010,-Diseases Of Heart(Group),False,True,17,0.215,0.136,3,6,6,4,4,23.53,5,8,3,1,3,10,Transportation and Warehousing,111.0,Manufacturing,2618.0
+industry,011,--Hypertensive Heart Disease With or Without Renal Disease,True,False,17,0.043,0.09,0,6,1,3,4,23.53,3,9,1,3,0,13,Transportation and Warehousing,113.0,Utilities,293.1
+industry,012,--Ischemic Heart Diseases,True,False,17,0.101,0.075,2,7,7,4,5,29.41,5,7,4,1,3,9,Transportation and Warehousing,115.0,Manufacturing,1375.8
+industry,013,--Other Diseases of Heart,True,False,17,0.492,0.367,3,7,1,3,2,11.76,2,6,0,2,1,14,Wholesale Trade,104.0,Manufacturing,949.8
+industry,014,-Essential(Primary) Hypertension + Hypertensive Renal Disease,True,False,16,0.084,0.068,2,6,1,3,4,25.0,4,9,1,3,0,12,"Agriculture, Forestry, Fishing, and Hunting",108.0,Manufacturing,151.2
+industry,015,-Cerebrovascular Diseases,True,False,16,-0.01,0.043,1,6,4,3,5,31.25,5,10,3,2,1,10,Accommodation and Food Services,109.0,Manufacturing,642.4
+industry,016,-Atherosclerosis,True,False,16,0.287,0.215,1,7,0,3,3,18.75,2,8,0,3,0,13,"Arts, Entertainment, and Recreation",117.0,Manufacturing,14.7
+industry,017,-Other Diseases of Circulatory System,True,False,17,-0.135,-0.105,1,6,2,3,5,29.41,5,8,2,3,0,12,"Arts, Entertainment, and Recreation",110.0,Manufacturing,80.9
+industry,018,Human Immunodeficiency Virus(HIV) Disease,True,False,16,0.173,0.119,3,7,4,5,3,18.75,3,8,1,2,3,10,Accommodation and Food Services,178.0,Accommodation and Food Services,7.7
+industry,019,Influenza + Pneumonia,True,False,16,-0.123,-0.077,0,5,2,3,5,31.25,4,9,2,3,0,11,Accommodation and Food Services,110.0,Manufacturing,179.0
+industry,020,Intentional Self-Harm(Suicide)(5Years+),True,False,18,0.451,0.349,3,7,11,6,5,27.78,5,6,5,0,6,7,Utilities,149.0,Mining,112.0
+industry,021,Malignant Neoplasms(Group),False,True,17,-0.101,-0.06,2,5,8,4,8,47.06,9,7,6,2,2,7,"Professional, Scientific, and Technical Services",112.0,Utilities,2338.0
+industry,024,-Malignant Neoplasm Of Breast,True,False,17,0.673,0.48,3,7,7,5,6,35.29,6,7,4,2,3,8,Education Services,203.0,Education Services,123.5
+industry,025,-Malignant Neoplasm Of Pancreas,True,False,17,0.294,0.18,3,6,8,3,7,41.18,7,7,6,1,2,8,Education Services,128.0,Utilities,197.4
+industry,026,-Malignant Neoplasm Of Stomach,True,False,17,-0.084,-0.03,1,6,1,4,5,29.41,5,10,1,4,0,12,"Agriculture, Forestry, Fishing, and Hunting",121.0,Manufacturing,37.4
+industry,027,"-Malignant Neoplasms Of Colon, Rectum + Anus",True,False,17,-0.605,-0.471,1,3,6,4,8,47.06,9,12,5,3,1,8,"Arts, Entertainment, and Recreation",113.0,Manufacturing,170.4
+industry,028,"-Malignant Neoplasms Of Trachea, Bronchus + Lung",True,False,17,0.394,0.281,3,7,5,4,3,17.65,3,7,2,1,3,11,Construction,115.0,Manufacturing,544.4
+industry,029,-Malignant Neoplasms Of Urinary Tract,True,False,17,0.412,0.296,2,7,8,4,6,35.29,7,4,5,1,3,8,Utilities,121.0,Utilities,163.2
+industry,030,-Non-Hodgkin Lymphoma,True,False,17,0.193,0.125,3,6,5,3,4,23.53,4,7,3,1,2,11,"Professional, Scientific, and Technical Services",117.0,Utilities,92.2
+industry,031,-Leukemia,True,False,17,-0.167,-0.112,1,5,5,4,9,52.94,8,8,5,4,0,8,"Professional, Scientific, and Technical Services",130.0,Utilities,163.2
+industry,032,-Other Malignant Neoplasms,True,False,17,0.11,0.083,2,7,9,5,8,47.06,8,5,6,2,3,6,"Professional, Scientific, and Technical Services",115.0,Utilities,743.1
+industry,033,Motor Vehicle Accidents(Incl V092),True,False,18,0.708,0.502,4,8,7,6,1,5.56,1,3,1,0,6,11,"Agriculture, Forestry, Fishing, and Hunting",170.0,Mining,110.1
+industry,034,"Nephritis, Nephrotic Syndrome, + Nephrosis",True,False,16,0.425,0.288,3,7,5,2,3,18.75,3,9,3,0,2,11,Accommodation and Food Services,111.0,Manufacturing,232.2
+industry,035,Peptic Ulcer,True,False,16,-0.391,-0.312,0,5,0,2,2,12.5,1,11,0,2,0,14,Wholesale Trade,131.0,Manufacturing,13.0
+industry,036,"Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)",True,False,16,0.146,0.136,2,8,1,4,5,31.25,3,6,1,4,0,11,"Arts, Entertainment, and Recreation",109.0,Manufacturing,83.6
+industry,038,Tuberculosis,True,False,12,0.655,0.504,3,9,1,1,2,16.67,2,2,1,1,0,10,"Agriculture, Forestry, Fishing, and Hunting",242.0,Manufacturing,1.8
+industry,039,All Other + Unspecified Accidents + Adverse Effects,True,False,18,0.069,0.04,1,4,5,4,5,27.78,4,11,3,2,2,11,Construction,139.0,Mining,360.6
+industry,040,All Other Diseases(Residual),True,False,17,0.217,0.134,2,7,6,3,5,29.41,5,7,4,1,2,10,Education Services,112.0,Manufacturing,2431.1
+industry,041,All Other External Causes,True,False,18,0.579,0.433,2,8,2,4,2,11.11,2,6,0,2,2,14,Construction,131.0,Construction,7.2

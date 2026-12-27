@@ -1,0 +1,46 @@
+﻿layer,group,has_rate_counterpart,is_all_aggregate,is_military,is_housewife,total_deaths_2023,condition_deaths_020,population,crude_all_cause_per_100k,published_pmr_020,published_rate_020,implied_factor,expected_allcause_ratio,crude_pmr_020_from_counts
+occupation,Management,True,False,False,False,221405,3606,21104088,1049.1,120.0,27.9,1.527,1.357,99.7
+occupation,Business and Financial Operations,True,False,False,False,72913,1243,10100173,721.9,119.0,20.5,2.061,1.972,104.3
+occupation,Computer and Mathematical,True,False,False,False,29935,1041,6600547,453.5,170.0,40.4,1.494,3.14,212.9
+occupation,Architecture and Engineering,True,False,False,False,58169,1071,3850415,1510.7,170.0,82.4,0.732,0.942,112.7
+occupation,"Life, Physical, and Social Science",True,False,False,False,18276,390,1861421,981.8,156.0,28.6,1.936,1.45,130.6
+occupation,Community and Social Services,True,False,False,False,35577,433,3104242,1146.1,90.0,17.2,1.858,1.242,74.5
+occupation,Legal,True,False,False,False,17383,317,2173840,799.6,143.0,18.7,2.715,1.781,111.6
+occupation,"Education, Training, and Library",True,False,False,False,111552,889,9071022,1229.8,81.0,19.9,1.445,1.158,48.8
+occupation,"Arts, Design, Entertainment, Sports, and Media",True,False,False,False,42982,1085,3665746,1172.5,127.0,39.9,1.13,1.214,154.5
+occupation,Healthcare Practitioners and Technical,True,False,False,False,100100,1571,10163456,984.9,118.0,29.3,1.43,1.446,96.1
+occupation,Healthcare Support,True,False,False,False,65345,829,5373915,1216.0,57.0,16.5,1.226,1.171,77.7
+occupation,Protective Service,True,False,False,False,50334,1307,3260083,1543.9,140.0,81.1,0.613,0.922,158.9
+occupation,Food Preparation and Serving Related,True,False,False,False,78727,1564,8238209,955.6,60.0,24.6,0.866,1.49,121.6
+occupation,Building and Grounds Cleaning and Maintenance,True,False,False,False,82171,1474,6100126,1347.0,81.0,29.3,0.981,1.057,109.8
+occupation,Personal Care and Service,True,False,False,False,43897,767,4514661,972.3,83.0,21.1,1.396,1.464,106.9
+occupation,Sales and Related,True,False,False,False,179696,3103,14740297,1219.1,100.0,27.5,1.291,1.168,105.7
+occupation,Office and Administrative Support,True,False,False,False,206281,2012,16487046,1251.2,74.0,18.3,1.436,1.138,59.7
+occupation,"Farming, Fishing, and Forestry",True,False,False,False,17224,360,1141150,1509.4,95.0,37.6,0.897,0.943,127.9
+occupation,Construction and Extraction,True,False,False,False,188747,5578,8665165,2178.2,115.0,105.3,0.388,0.654,180.9
+occupation,"Installation, Maintenance, and Repair",True,False,False,False,96311,2580,5057708,1904.2,133.0,104.2,0.453,0.748,164.0
+occupation,Production,True,False,False,False,182740,2942,8620446,2119.8,111.0,86.6,0.455,0.672,98.5
+occupation,Transportation and Material Moving,True,False,False,False,204320,4527,12422504,1644.8,94.0,50.6,0.659,0.866,135.6
+occupation,NIOSH NCHS Military,False,False,True,False,29822,948,,,212.0,,,,
+occupation,NIOSH NCHS Other--Housewife,False,False,False,True,234165,1249,,,46.0,,,,
+industry,"Agriculture, Forestry, Fishing, and Hunting",True,False,False,False,50618,889,2436357,2077.6,114.0,37.7,1.07,0.604,96.9
+industry,Mining,True,False,False,False,18706,442,631414,2962.6,131.0,112.0,0.414,0.423,130.4
+industry,Utilities,True,False,False,False,25962,525,1499263,1731.7,149.0,100.6,0.524,0.724,111.6
+industry,Construction,True,False,False,False,210783,6266,12392374,1700.9,112.0,80.9,0.49,0.738,164.0
+industry,Manufacturing,True,False,False,False,308738,4849,16081838,1919.8,108.0,69.3,0.552,0.653,86.7
+industry,Wholesale Trade,True,False,False,False,24236,494,3554663,681.8,109.0,21.2,1.82,1.84,112.5
+industry,Retail Trade,True,False,False,False,179728,3280,17038685,1054.8,88.0,25.7,1.212,1.189,100.7
+industry,Transportation and Warehousing,True,False,False,False,144011,3004,8932003,1612.3,105.0,55.9,0.665,0.778,115.1
+industry,Information,True,False,False,False,45082,680,2979293,1513.2,112.0,40.9,0.969,0.829,83.2
+industry,Finance and Insurance,True,False,False,False,76784,1104,7919154,969.6,106.0,30.3,1.238,1.294,79.3
+industry,"Real Estate, Rental, and Leasing",True,False,False,False,33645,638,3404819,988.2,130.0,23.0,2.001,1.27,104.6
+industry,"Professional, Scientific, and Technical Services",True,False,False,False,104810,2478,14470703,724.3,143.0,24.9,2.033,1.732,130.5
+industry,Management Of Companies and Enterprises,False,False,False,False,3458,38,,,110.0,,,,
+industry,"Administrative, Support, Waste Management, and Remediation Services",False,False,False,False,66762,1658,,,87.0,,,,
+industry,Education Services,True,False,False,False,169207,1361,13462263,1256.9,77.0,21.6,1.262,0.998,44.4
+industry,Healthcare and Social Assistance,True,False,False,False,239272,3160,23254614,1028.9,77.0,18.6,1.465,1.219,72.9
+industry,"Arts, Entertainment, and Recreation",True,False,False,False,37554,1069,3806992,986.4,113.0,34.6,1.156,1.272,157.1
+industry,Accommodation and Food Services,True,False,False,False,100469,2179,10794288,930.8,62.0,27.9,0.787,1.348,119.7
+industry,Other Services (Except Public Administration),True,False,False,False,122643,2311,8034667,1526.4,92.0,36.0,0.905,0.822,104.0
+industry,Public Administration,True,False,False,False,123922,1931,8088372,1532.1,127.0,64.9,0.693,0.819,86.0
+industry,NIOSH NCHS Military,False,False,True,False,30238,979,,,203.0,,,,

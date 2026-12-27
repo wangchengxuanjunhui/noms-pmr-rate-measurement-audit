@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-27",
+  "checks_total": 36,
+  "checks_failed": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Figure1.png_exists",
+      "pass": true,
+      "detail": 381541
+    },
+    {
+      "name": "Figure1.png_dpi600",
+      "pass": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure1.png_size",
+      "pass": true,
+      "detail": [
+        4371,
+        1968
+      ]
+    },
+    {
+      "name": "Figure1.tif_exists",
+      "pass": true,
+      "detail": 907028
+    },
+    {
+      "name": "Figure1.tif_dpi600",
+      "pass": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure1.tif_size",
+      "pass": true,
+      "detail": [
+        4371,
+        1968
+      ]
+    },
+    {
+      "name": "Figure1_nonwhite",
+      "pass": true,
+      "detail": 0.2372
+    },
+    {
+      "name": "Figure1_source_rows",
+      "pass": true,
+      "detail": 130
+    },
+    {
+      "name": "Figure1_source_sha",
+      "pass": true,
+      "detail": 5384
+    },
+    {
+      "name": "Figure2.png_exists",
+      "pass": true,
+      "detail": 518579
+    },
+    {
+      "name": "Figure2.png_dpi600",
+      "pass": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure2.png_size",
+      "pass": true,
+      "detail": [
+        4281,
+        3339
+      ]
+    },
+    {
+      "name": "Figure2.tif_exists",
+      "pass": true,
+      "detail": 1075844
+    },
+    {
+      "name": "Figure2.tif_dpi600",
+      "pass": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure2.tif_size",
+      "pass": true,
+      "detail": [
+        4281,
+        3339
+      ]
+    },
+    {
+      "name": "Figure2_nonwhite",
+      "pass": true,
+      "detail": 0.128
+    },
+    {
+      "name": "Figure2_source_rows",
+      "pass": true,
+      "detail": 124
+    },
+    {
+      "name": "Figure2_source_sha",
+      "pass": true,
+      "detail": 16945
+    },
+    {
+      "name": "Figure3.png_exists",
+      "pass": true,
+      "detail": 644126
+    },
+    {
+      "name": "Figure3.png_dpi600",
+      "pass": true,
+      "detail": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "name": "Figure3.png_size",
+      "pass": true,
+      "detail": [
+        4606,
+        3326
+      ]
+    },
+    {
+      "name": "Figure3.tif_exists",
+      "pass": true,
+      "detail": 1146120
+    },
+    {
+      "name": "Figure3.tif_dpi600",
+      "pass": true,
+      "detail": [
+        600.0,
+        600.0
+      ]
+    },
+    {
+      "name": "Figure3.tif_size",
+      "pass": true,
+      "detail": [
+        4606,
+        3326
+      ]
+    },
+    {
+      "name": "Figure3_nonwhite",
+      "pass": true,
+      "detail": 0.1134
+    },
+    {
+      "name": "Figure3_source_rows",
+      "pass": true,
+      "detail": 52
+    },
+    {
+      "name": "Figure3_source_sha",
+      "pass": true,
+      "detail": 3206
+    },
+    {
+      "name": "manifest_Figure1.png",
+      "pass": true,
+      "detail": "093c024b3670"
+    },
+    {
+      "name": "manifest_Figure1.tif",
+      "pass": true,
+      "detail": "1f666f8ace65"
+    },
+    {
+      "name": "manifest_Figure1_source.csv",
+      "pass": true,
+      "detail": "496297474ea7"
+    },
+    {
+      "name": "manifest_Figure2.png",
+      "pass": true,
+      "detail": "8c24485c9fa2"
+    },
+    {
+      "name": "manifest_Figure2.tif",
+      "pass": true,
+      "detail": "d42306843a2a"
+    },
+    {
+      "name": "manifest_Figure2_source.csv",
+      "pass": true,
+      "detail": "1c209abba91b"
+    },
+    {
+      "name": "manifest_Figure3.png",
+      "pass": true,
+      "detail": "4987c685fa38"
+    },
+    {
+      "name": "manifest_Figure3.tif",
+      "pass": true,
+      "detail": "b8d6299ecf61"
+    },
+    {
+      "name": "manifest_Figure3_source.csv",
+      "pass": true,
+      "detail": "58ad521f5908"
+    }
+  ]
+}

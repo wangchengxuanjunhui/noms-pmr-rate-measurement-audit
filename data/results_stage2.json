@@ -1,0 +1,5217 @@
+{
+  "task": "B-21",
+  "stage": 2,
+  "candidate": "美国 NOMS 2020-2023 职业死亡 PMR 与年龄调整死亡率分歧测量审计",
+  "access_date": "2026-12-27",
+  "bootstrap": {
+    "seed": 20261227,
+    "resamples": 10000,
+    "unit": "cause-level Spearman rho"
+  },
+  "definitions": {
+    "paired_groups": "labels present in both the PMR and age-adjusted rate table for a cause, excluding All Occupations/All Industries/Military/Housewife; causes with >=8 matched groups are analysable",
+    "A_primary": "PMR lower 95% CI > 100; rate lower 95% CI > All Occupations (All Industries) published point estimate; discordant when the two booleans differ",
+    "B_strictCI": "PMR lower 95% CI > 100; rate lower 95% CI > All aggregate upper 95% CI",
+    "C_point": "PMR point estimate > 100; rate point estimate > All aggregate point estimate",
+    "D_pmrCI_ratePoint": "PMR lower 95% CI > 100; rate point estimate > All aggregate point estimate",
+    "E_pmrPoint_rateCI": "PMR point estimate > 100; rate lower 95% CI > All aggregate point estimate",
+    "F_alt_reference": "industry layer only: rate lower 95% CI compared with All Occupations point estimate"
+  },
+  "inputs": {
+    "n_cache_files": 290,
+    "n_json": 273,
+    "n_html": 17,
+    "panels": {
+      "pairs_2023_panel.csv": {
+        "rows": 1421,
+        "bytes": 340489,
+        "sha256": "388f370702e9dcd08dea65b625c01ae678bf4ba19fda3e77af05a674ffb98e8f"
+      },
+      "cause_2023_panel.csv": {
+        "rows": 74,
+        "bytes": 12095,
+        "sha256": "955cff5318bf8102fd01961de11d61c2090ed1f3435b8d93bb9d9708ec3c3817"
+      },
+      "excluded_causes_2023.csv": {
+        "rows": 10,
+        "bytes": 786,
+        "sha256": "cb577de0f4fddf9e3672284b27fa46915496fb849e5e7d2e69b6b7dbdc8dfafd"
+      },
+      "denominators_2023_panel.csv": {
+        "rows": 45,
+        "bytes": 5350,
+        "sha256": "8765dd2d0e7cc6757e15e3b30114b5116cf45cc06d2fe780e91d0a7a1d4ad818"
+      },
+      "year_selected_2020_2023.csv": {
+        "rows": 30,
+        "bytes": 2509,
+        "sha256": "2b6431068c4626407bad42b6c32d8e65223f828df05f807ebeb68544bfcd5ced"
+      },
+      "all_aggregate_rates_2023.csv": {
+        "rows": 38,
+        "bytes": 3153,
+        "sha256": "6c30d4c1475e037cf0984f7d4baa141a4d0cfafd3d1912fcce79c8ef09403742"
+      }
+    }
+  },
+  "main_results": {
+    "occupation": {
+      "n_causes": 37,
+      "n_pairs": 802,
+      "n_pmr_high": 224,
+      "pmr_high_pct": 27.93,
+      "pmr_high_wilson": [
+        24.94,
+        31.13
+      ],
+      "n_rate_high": 143,
+      "rate_high_pct": 17.83,
+      "rate_high_wilson": [
+        15.34,
+        20.63
+      ],
+      "n_discordant": 221,
+      "discordant_pct": 27.56,
+      "discordant_wilson": [
+        24.58,
+        30.75
+      ],
+      "direction": {
+        "both_high": 73,
+        "pmr_only_high": 151,
+        "rate_only_high": 70,
+        "neither": 508
+      },
+      "direction_pct": {
+        "both_high": 9.1,
+        "pmr_only_high": 18.83,
+        "rate_only_high": 8.73,
+        "neither": 63.34
+      },
+      "rho_median": 0.255,
+      "rho_q1": 0.13,
+      "rho_q3": 0.506,
+      "rho_mean": 0.298,
+      "rho_min": -0.255,
+      "rho_max": 0.929,
+      "rho_median_bootstrap_ci": [
+        0.178,
+        0.383
+      ],
+      "tau_median": 0.195,
+      "tau_min": -0.185,
+      "tau_max": 0.793,
+      "min_cause": {
+        "code": "040",
+        "label": "All Other Diseases(Residual)",
+        "rho": -0.255
+      },
+      "max_cause": {
+        "code": "002",
+        "label": "Assault(Homicide)",
+        "rho": 0.929
+      },
+      "top5_overlap_mean": 1.78,
+      "top5_overlap_median": 1.0,
+      "top10_overlap_mean": 5.62,
+      "top10_overlap_median": 5.0,
+      "rho_negative": 6,
+      "rho_lt_0_5": 27,
+      "rho_lt_0_7": 32,
+      "rho_ge_0_7": 5,
+      "causes_p_rho_lt_0_05": 12,
+      "causes_p_rho_lt_0_01": 8,
+      "cause_rows": [
+        {
+          "cause_code": "040",
+          "cause_label": "All Other Diseases(Residual)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": -0.255,
+          "spearman_p": 0.252304,
+          "kendall_tau": -0.15,
+          "kendall_p": 0.335702,
+          "top5_overlap": 1,
+          "top10_overlap": 4,
+          "n_pmr_high": 10,
+          "n_rate_high": 3,
+          "n_discordant": 11,
+          "discordant_pct": 50.0,
+          "n_discordant_strict": 11,
+          "n_discordant_point": 14,
+          "pmr_only_high": 9,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 10,
+          "max_pmr_group": "Education, Training, and Library",
+          "max_pmr_value": 114.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 3172.6
+        },
+        {
+          "cause_code": "015",
+          "cause_label": "-Cerebrovascular Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": -0.25,
+          "spearman_p": 0.2628,
+          "kendall_tau": -0.185,
+          "kendall_p": 0.234982,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 8,
+          "n_rate_high": 2,
+          "n_discordant": 10,
+          "discordant_pct": 45.45,
+          "n_discordant_strict": 9,
+          "n_discordant_point": 10,
+          "pmr_only_high": 8,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 12,
+          "max_pmr_group": "Building and Grounds Cleaning and Maintenance",
+          "max_pmr_value": 111.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 866.6
+        },
+        {
+          "cause_code": "014",
+          "cause_label": "-Essential(Primary) Hypertension + Hypertensive Renal Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": -0.186,
+          "spearman_p": 0.406069,
+          "kendall_tau": -0.119,
+          "kendall_p": 0.44427,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 3,
+          "n_rate_high": 2,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 9,
+          "pmr_only_high": 3,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 17,
+          "max_pmr_group": "Healthcare Support",
+          "max_pmr_value": 119.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 195.6
+        },
+        {
+          "cause_code": "027",
+          "cause_label": "-Malignant Neoplasms Of Colon, Rectum + Anus",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": -0.161,
+          "spearman_p": 0.474901,
+          "kendall_tau": -0.106,
+          "kendall_p": 0.49725,
+          "top5_overlap": 0,
+          "top10_overlap": 4,
+          "n_pmr_high": 7,
+          "n_rate_high": 3,
+          "n_discordant": 10,
+          "discordant_pct": 45.45,
+          "n_discordant_strict": 10,
+          "n_discordant_point": 13,
+          "pmr_only_high": 7,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 12,
+          "max_pmr_group": "Computer and Mathematical",
+          "max_pmr_value": 123.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 222.9
+        },
+        {
+          "cause_code": "021",
+          "cause_label": "Malignant Neoplasms(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 22,
+          "spearman_rho": -0.135,
+          "spearman_p": 0.548176,
+          "kendall_tau": -0.093,
+          "kendall_p": 0.552267,
+          "top5_overlap": 0,
+          "top10_overlap": 4,
+          "n_pmr_high": 11,
+          "n_rate_high": 3,
+          "n_discordant": 14,
+          "discordant_pct": 63.64,
+          "n_discordant_strict": 14,
+          "n_discordant_point": 13,
+          "pmr_only_high": 11,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 8,
+          "max_pmr_group": "Legal",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 2844.2
+        },
+        {
+          "cause_code": "001",
+          "cause_label": "Alzheimer’s Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": -0.048,
+          "spearman_p": 0.831889,
+          "kendall_tau": -0.017,
+          "kendall_p": 0.910089,
+          "top5_overlap": 2,
+          "top10_overlap": 3,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 4,
+          "discordant_pct": 18.18,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 12,
+          "pmr_only_high": 3,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 15,
+          "max_pmr_group": "Education, Training, and Library",
+          "max_pmr_value": 132.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 652.8
+        },
+        {
+          "cause_code": "036",
+          "cause_label": "Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.054,
+          "spearman_p": 0.812433,
+          "kendall_tau": 0.035,
+          "kendall_p": 0.821316,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 2,
+          "n_rate_high": 4,
+          "n_discordant": 4,
+          "discordant_pct": 18.18,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 11,
+          "pmr_only_high": 1,
+          "rate_only_high": 3,
+          "both_high": 1,
+          "neither": 17,
+          "max_pmr_group": "Healthcare Support",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 111.0
+        },
+        {
+          "cause_code": "026",
+          "cause_label": "-Malignant Neoplasm Of Stomach",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.08,
+          "spearman_p": 0.723866,
+          "kendall_tau": 0.053,
+          "kendall_p": 0.734095,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 3,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 6,
+          "n_discordant_point": 10,
+          "pmr_only_high": 2,
+          "rate_only_high": 3,
+          "both_high": 1,
+          "neither": 16,
+          "max_pmr_group": "Farming, Fishing, and Forestry",
+          "max_pmr_value": 138.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 50.6
+        },
+        {
+          "cause_code": "031",
+          "cause_label": "-Leukemia",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.098,
+          "spearman_p": 0.665396,
+          "kendall_tau": 0.056,
+          "kendall_p": 0.738094,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 8,
+          "n_rate_high": 4,
+          "n_discordant": 10,
+          "discordant_pct": 45.45,
+          "n_discordant_strict": 10,
+          "n_discordant_point": 12,
+          "pmr_only_high": 7,
+          "rate_only_high": 3,
+          "both_high": 1,
+          "neither": 11,
+          "max_pmr_group": "Legal",
+          "max_pmr_value": 156.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 198.5
+        },
+        {
+          "cause_code": "019",
+          "cause_label": "Influenza + Pneumonia",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.13,
+          "spearman_p": 0.565523,
+          "kendall_tau": 0.11,
+          "kendall_p": 0.479676,
+          "top5_overlap": 0,
+          "top10_overlap": 4,
+          "n_pmr_high": 5,
+          "n_rate_high": 3,
+          "n_discordant": 8,
+          "discordant_pct": 36.36,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 12,
+          "pmr_only_high": 5,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 14,
+          "max_pmr_group": "Farming, Fishing, and Forestry",
+          "max_pmr_value": 125.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 240.0
+        },
+        {
+          "cause_code": "006",
+          "cause_label": "Congenital Malformations, Deformations + Chromosomal Abnormalities",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.137,
+          "spearman_p": 0.54297,
+          "kendall_tau": 0.074,
+          "kendall_p": 0.631137,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 4,
+          "n_rate_high": 2,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 10,
+          "pmr_only_high": 4,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 16,
+          "max_pmr_group": "Arts, Design, Entertainment, Sports, and Media",
+          "max_pmr_value": 132.0,
+          "max_rate_group": "Architecture and Engineering",
+          "max_rate_value": 8.7
+        },
+        {
+          "cause_code": "025",
+          "cause_label": "-Malignant Neoplasm Of Pancreas",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.146,
+          "spearman_p": 0.51571,
+          "kendall_tau": 0.105,
+          "kendall_p": 0.498053,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 11,
+          "n_rate_high": 4,
+          "n_discordant": 11,
+          "discordant_pct": 50.0,
+          "n_discordant_strict": 11,
+          "n_discordant_point": 10,
+          "pmr_only_high": 9,
+          "rate_only_high": 2,
+          "both_high": 2,
+          "neither": 9,
+          "max_pmr_group": "Legal",
+          "max_pmr_value": 142.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 208.5
+        },
+        {
+          "cause_code": "016",
+          "cause_label": "-Atherosclerosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 21,
+          "spearman_rho": 0.178,
+          "spearman_p": 0.439382,
+          "kendall_tau": 0.126,
+          "kendall_p": 0.430139,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 1,
+          "n_rate_high": 1,
+          "n_discordant": 2,
+          "discordant_pct": 9.52,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 10,
+          "pmr_only_high": 1,
+          "rate_only_high": 1,
+          "both_high": 0,
+          "neither": 19,
+          "max_pmr_group": "Personal Care and Service",
+          "max_pmr_value": 136.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 19.1
+        },
+        {
+          "cause_code": "032",
+          "cause_label": "-Other Malignant Neoplasms",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.193,
+          "spearman_p": 0.389944,
+          "kendall_tau": 0.166,
+          "kendall_p": 0.282976,
+          "top5_overlap": 1,
+          "top10_overlap": 4,
+          "n_pmr_high": 11,
+          "n_rate_high": 4,
+          "n_discordant": 9,
+          "discordant_pct": 40.91,
+          "n_discordant_strict": 9,
+          "n_discordant_point": 9,
+          "pmr_only_high": 8,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 10,
+          "max_pmr_group": "Architecture and Engineering",
+          "max_pmr_value": 123.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 805.8
+        },
+        {
+          "cause_code": "039",
+          "cause_label": "All Other + Unspecified Accidents + Adverse Effects",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.208,
+          "spearman_p": 0.352611,
+          "kendall_tau": 0.158,
+          "kendall_p": 0.308954,
+          "top5_overlap": 3,
+          "top10_overlap": 4,
+          "n_pmr_high": 6,
+          "n_rate_high": 5,
+          "n_discordant": 3,
+          "discordant_pct": 13.64,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 9,
+          "pmr_only_high": 2,
+          "rate_only_high": 1,
+          "both_high": 4,
+          "neither": 15,
+          "max_pmr_group": "Construction and Extraction",
+          "max_pmr_value": 142.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 402.0
+        },
+        {
+          "cause_code": "030",
+          "cause_label": "-Non-Hodgkin Lymphoma",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.219,
+          "spearman_p": 0.326729,
+          "kendall_tau": 0.144,
+          "kendall_p": 0.351329,
+          "top5_overlap": 1,
+          "top10_overlap": 3,
+          "n_pmr_high": 7,
+          "n_rate_high": 5,
+          "n_discordant": 8,
+          "discordant_pct": 36.36,
+          "n_discordant_strict": 9,
+          "n_discordant_point": 11,
+          "pmr_only_high": 5,
+          "rate_only_high": 3,
+          "both_high": 2,
+          "neither": 12,
+          "max_pmr_group": "Architecture and Engineering",
+          "max_pmr_value": 133.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 107.0
+        },
+        {
+          "cause_code": "011",
+          "cause_label": "--Hypertensive Heart Disease With or Without Renal Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.238,
+          "spearman_p": 0.286577,
+          "kendall_tau": 0.196,
+          "kendall_p": 0.211722,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 3,
+          "n_rate_high": 3,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 6,
+          "n_discordant_point": 9,
+          "pmr_only_high": 3,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 16,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 116.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 406.9
+        },
+        {
+          "cause_code": "034",
+          "cause_label": "Nephritis, Nephrotic Syndrome, + Nephrosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.252,
+          "spearman_p": 0.257115,
+          "kendall_tau": 0.162,
+          "kendall_p": 0.296032,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 7,
+          "n_rate_high": 3,
+          "n_discordant": 8,
+          "discordant_pct": 36.36,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 11,
+          "pmr_only_high": 6,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 13,
+          "max_pmr_group": "Healthcare Support",
+          "max_pmr_value": 119.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 324.9
+        },
+        {
+          "cause_code": "007",
+          "cause_label": "COVID-19",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.255,
+          "spearman_p": 0.252977,
+          "kendall_tau": 0.195,
+          "kendall_p": 0.212335,
+          "top5_overlap": 2,
+          "top10_overlap": 5,
+          "n_pmr_high": 2,
+          "n_rate_high": 4,
+          "n_discordant": 2,
+          "discordant_pct": 9.09,
+          "n_discordant_strict": 1,
+          "n_discordant_point": 9,
+          "pmr_only_high": 0,
+          "rate_only_high": 2,
+          "both_high": 2,
+          "neither": 18,
+          "max_pmr_group": "Architecture and Engineering",
+          "max_pmr_value": 114.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 314.1
+        },
+        {
+          "cause_code": "004",
+          "cause_label": "Chronic Liver Disease + Cirrhosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.296,
+          "spearman_p": 0.180948,
+          "kendall_tau": 0.185,
+          "kendall_p": 0.234732,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 5,
+          "n_rate_high": 5,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 3,
+          "rate_only_high": 3,
+          "both_high": 2,
+          "neither": 14,
+          "max_pmr_group": "Farming, Fishing, and Forestry",
+          "max_pmr_value": 121.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 134.1
+        },
+        {
+          "cause_code": "035",
+          "cause_label": "Peptic Ulcer",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 21,
+          "spearman_rho": 0.301,
+          "spearman_p": 0.184862,
+          "kendall_tau": 0.228,
+          "kendall_p": 0.154513,
+          "top5_overlap": 0,
+          "top10_overlap": 4,
+          "n_pmr_high": 1,
+          "n_rate_high": 3,
+          "n_discordant": 2,
+          "discordant_pct": 9.52,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 11,
+          "pmr_only_high": 0,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 18,
+          "max_pmr_group": "Food Preparation and Serving Related",
+          "max_pmr_value": 121.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 16.7
+        },
+        {
+          "cause_code": "009",
+          "cause_label": "Major Cardiovascular Diseases(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 22,
+          "spearman_rho": 0.321,
+          "spearman_p": 0.145524,
+          "kendall_tau": 0.24,
+          "kendall_p": 0.125965,
+          "top5_overlap": 2,
+          "top10_overlap": 6,
+          "n_pmr_high": 6,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 8,
+          "pmr_only_high": 4,
+          "rate_only_high": 1,
+          "both_high": 2,
+          "neither": 15,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 110.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 4667.4
+        },
+        {
+          "cause_code": "017",
+          "cause_label": "-Other Diseases of Circulatory System",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.324,
+          "spearman_p": 0.141433,
+          "kendall_tau": 0.275,
+          "kendall_p": 0.078939,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 0,
+          "n_rate_high": 3,
+          "n_discordant": 3,
+          "discordant_pct": 13.64,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 10,
+          "pmr_only_high": 0,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 19,
+          "max_pmr_group": "Arts, Design, Entertainment, Sports, and Media",
+          "max_pmr_value": 109.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 107.2
+        },
+        {
+          "cause_code": "008",
+          "cause_label": "Diabetes Mellitus(28Days+)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.382,
+          "spearman_p": 0.079453,
+          "kendall_tau": 0.276,
+          "kendall_p": 0.07488,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 8,
+          "n_rate_high": 4,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 7,
+          "n_discordant_point": 7,
+          "pmr_only_high": 5,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 13,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 126.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 493.4
+        },
+        {
+          "cause_code": "018",
+          "cause_label": "Human Immunodeficiency Virus(HIV) Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 21,
+          "spearman_rho": 0.383,
+          "spearman_p": 0.086836,
+          "kendall_tau": 0.287,
+          "kendall_p": 0.069759,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 7,
+          "n_rate_high": 8,
+          "n_discordant": 5,
+          "discordant_pct": 23.81,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 8,
+          "pmr_only_high": 2,
+          "rate_only_high": 3,
+          "both_high": 5,
+          "neither": 11,
+          "max_pmr_group": "Arts, Design, Entertainment, Sports, and Media",
+          "max_pmr_value": 201.0,
+          "max_rate_group": "Food Preparation and Serving Related",
+          "max_rate_value": 7.8
+        },
+        {
+          "cause_code": "010",
+          "cause_label": "-Diseases Of Heart(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 22,
+          "spearman_rho": 0.474,
+          "spearman_p": 0.025954,
+          "kendall_tau": 0.334,
+          "kendall_p": 0.031587,
+          "top5_overlap": 4,
+          "top10_overlap": 7,
+          "n_pmr_high": 9,
+          "n_rate_high": 3,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 6,
+          "n_discordant_point": 7,
+          "pmr_only_high": 6,
+          "rate_only_high": 0,
+          "both_high": 3,
+          "neither": 13,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 3479.0
+        },
+        {
+          "cause_code": "013",
+          "cause_label": "--Other Diseases of Heart",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.499,
+          "spearman_p": 0.017993,
+          "kendall_tau": 0.353,
+          "kendall_p": 0.024965,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 3,
+          "n_rate_high": 3,
+          "n_discordant": 4,
+          "discordant_pct": 18.18,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 7,
+          "pmr_only_high": 2,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 17,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 106.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 1251.4
+        },
+        {
+          "cause_code": "012",
+          "cause_label": "--Ischemic Heart Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.506,
+          "spearman_p": 0.016222,
+          "kendall_tau": 0.3,
+          "kendall_p": 0.05151,
+          "top5_overlap": 4,
+          "top10_overlap": 7,
+          "n_pmr_high": 11,
+          "n_rate_high": 4,
+          "n_discordant": 7,
+          "discordant_pct": 31.82,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 8,
+          "pmr_only_high": 7,
+          "rate_only_high": 0,
+          "both_high": 4,
+          "neither": 11,
+          "max_pmr_group": "Protective Service",
+          "max_pmr_value": 121.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 1820.7
+        },
+        {
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.512,
+          "spearman_p": 0.014786,
+          "kendall_tau": 0.375,
+          "kendall_p": 0.015186,
+          "top5_overlap": 2,
+          "top10_overlap": 5,
+          "n_pmr_high": 12,
+          "n_rate_high": 6,
+          "n_discordant": 8,
+          "discordant_pct": 36.36,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 7,
+          "pmr_only_high": 7,
+          "rate_only_high": 1,
+          "both_high": 5,
+          "neither": 9,
+          "max_pmr_group": "Architecture and Engineering",
+          "max_pmr_value": 170.0,
+          "max_rate_group": "Construction and Extraction",
+          "max_rate_value": 105.3
+        },
+        {
+          "cause_code": "028",
+          "cause_label": "-Malignant Neoplasms Of Trachea, Bronchus + Lung",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.565,
+          "spearman_p": 0.006107,
+          "kendall_tau": 0.412,
+          "kendall_p": 0.008379,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 6,
+          "n_rate_high": 3,
+          "n_discordant": 3,
+          "discordant_pct": 13.64,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 6,
+          "pmr_only_high": 3,
+          "rate_only_high": 0,
+          "both_high": 3,
+          "neither": 16,
+          "max_pmr_group": "Construction and Extraction",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 707.3
+        },
+        {
+          "cause_code": "005",
+          "cause_label": "Chronic Lower Respiratory Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.572,
+          "spearman_p": 0.005428,
+          "kendall_tau": 0.42,
+          "kendall_p": 0.006665,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 8,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 5,
+          "rate_only_high": 0,
+          "both_high": 3,
+          "neither": 14,
+          "max_pmr_group": "Food Preparation and Serving Related",
+          "max_pmr_value": 141.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 931.3
+        },
+        {
+          "cause_code": "029",
+          "cause_label": "-Malignant Neoplasms Of Urinary Tract",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.602,
+          "spearman_p": 0.003059,
+          "kendall_tau": 0.452,
+          "kendall_p": 0.003581,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 9,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 5,
+          "rate_only_high": 0,
+          "both_high": 4,
+          "neither": 13,
+          "max_pmr_group": "Architecture and Engineering",
+          "max_pmr_value": 137.0,
+          "max_rate_group": "Production",
+          "max_rate_value": 198.5
+        },
+        {
+          "cause_code": "038",
+          "cause_label": "Tuberculosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 13,
+          "spearman_rho": 0.787,
+          "spearman_p": 0.001421,
+          "kendall_tau": 0.605,
+          "kendall_p": 0.005171,
+          "top5_overlap": 3,
+          "top10_overlap": 9,
+          "n_pmr_high": 2,
+          "n_rate_high": 2,
+          "n_discordant": 4,
+          "discordant_pct": 30.77,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 2,
+          "pmr_only_high": 2,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 9,
+          "max_pmr_group": "Farming, Fishing, and Forestry",
+          "max_pmr_value": 389.0,
+          "max_rate_group": "Architecture and Engineering",
+          "max_rate_value": 3.3
+        },
+        {
+          "cause_code": "041",
+          "cause_label": "All Other External Causes",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.799,
+          "spearman_p": 8e-06,
+          "kendall_tau": 0.642,
+          "kendall_p": 3.7e-05,
+          "top5_overlap": 2,
+          "top10_overlap": 8,
+          "n_pmr_high": 2,
+          "n_rate_high": 7,
+          "n_discordant": 5,
+          "discordant_pct": 22.73,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 5,
+          "pmr_only_high": 0,
+          "rate_only_high": 5,
+          "both_high": 2,
+          "neither": 15,
+          "max_pmr_group": "Construction and Extraction",
+          "max_pmr_value": 133.0,
+          "max_rate_group": "Construction and Extraction",
+          "max_rate_value": 9.9
+        },
+        {
+          "cause_code": "024",
+          "cause_label": "-Malignant Neoplasm Of Breast",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.805,
+          "spearman_p": 6e-06,
+          "kendall_tau": 0.685,
+          "kendall_p": 8e-06,
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "n_pmr_high": 9,
+          "n_rate_high": 5,
+          "n_discordant": 6,
+          "discordant_pct": 27.27,
+          "n_discordant_strict": 7,
+          "n_discordant_point": 5,
+          "pmr_only_high": 5,
+          "rate_only_high": 1,
+          "both_high": 4,
+          "neither": 12,
+          "max_pmr_group": "Education, Training, and Library",
+          "max_pmr_value": 201.0,
+          "max_rate_group": "Education, Training, and Library",
+          "max_rate_value": 118.7
+        },
+        {
+          "cause_code": "033",
+          "cause_label": "Motor Vehicle Accidents(Incl V092)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.832,
+          "spearman_p": 2e-06,
+          "kendall_tau": 0.622,
+          "kendall_p": 5.4e-05,
+          "top5_overlap": 5,
+          "top10_overlap": 9,
+          "n_pmr_high": 6,
+          "n_rate_high": 6,
+          "n_discordant": 2,
+          "discordant_pct": 9.09,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 2,
+          "pmr_only_high": 1,
+          "rate_only_high": 1,
+          "both_high": 5,
+          "neither": 15,
+          "max_pmr_group": "Farming, Fishing, and Forestry",
+          "max_pmr_value": 170.0,
+          "max_rate_group": "Construction and Extraction",
+          "max_rate_value": 93.0
+        },
+        {
+          "cause_code": "002",
+          "cause_label": "Assault(Homicide)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 22,
+          "spearman_rho": 0.929,
+          "spearman_p": 0.0,
+          "kendall_tau": 0.793,
+          "kendall_p": 0.0,
+          "top5_overlap": 4,
+          "top10_overlap": 9,
+          "n_pmr_high": 5,
+          "n_rate_high": 8,
+          "n_discordant": 3,
+          "discordant_pct": 13.64,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 3,
+          "pmr_only_high": 0,
+          "rate_only_high": 3,
+          "both_high": 5,
+          "neither": 14,
+          "max_pmr_group": "Transportation and Material Moving",
+          "max_pmr_value": 160.0,
+          "max_rate_group": "Construction and Extraction",
+          "max_rate_value": 31.0
+        }
+      ]
+    },
+    "industry": {
+      "n_causes": 37,
+      "n_pairs": 619,
+      "n_pmr_high": 165,
+      "pmr_high_pct": 26.66,
+      "pmr_high_wilson": [
+        23.32,
+        30.28
+      ],
+      "n_rate_high": 138,
+      "rate_high_pct": 22.29,
+      "rate_high_wilson": [
+        19.19,
+        25.74
+      ],
+      "n_discordant": 171,
+      "discordant_pct": 27.63,
+      "discordant_wilson": [
+        24.25,
+        31.28
+      ],
+      "direction": {
+        "both_high": 66,
+        "pmr_only_high": 99,
+        "rate_only_high": 72,
+        "neither": 382
+      },
+      "direction_pct": {
+        "both_high": 10.66,
+        "pmr_only_high": 15.99,
+        "rate_only_high": 11.63,
+        "neither": 61.71
+      },
+      "rho_median": 0.193,
+      "rho_q1": 0.043,
+      "rho_q3": 0.394,
+      "rho_mean": 0.2,
+      "rho_min": -0.605,
+      "rho_max": 0.708,
+      "rho_median_bootstrap_ci": [
+        0.101,
+        0.336
+      ],
+      "tau_median": 0.136,
+      "tau_min": -0.471,
+      "tau_max": 0.556,
+      "min_cause": {
+        "code": "027",
+        "label": "-Malignant Neoplasms Of Colon, Rectum + Anus",
+        "rho": -0.605
+      },
+      "max_cause": {
+        "code": "033",
+        "label": "Motor Vehicle Accidents(Incl V092)",
+        "rho": 0.708
+      },
+      "top5_overlap_mean": 2.14,
+      "top5_overlap_median": 2.0,
+      "top10_overlap_mean": 6.38,
+      "top10_overlap_median": 6.0,
+      "rho_negative": 9,
+      "rho_lt_0_5": 32,
+      "rho_lt_0_7": 36,
+      "rho_ge_0_7": 1,
+      "causes_p_rho_lt_0_05": 7,
+      "causes_p_rho_lt_0_01": 3,
+      "cause_rows": [
+        {
+          "cause_code": "027",
+          "cause_label": "-Malignant Neoplasms Of Colon, Rectum + Anus",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": -0.605,
+          "spearman_p": 0.010142,
+          "kendall_tau": -0.471,
+          "kendall_p": 0.010923,
+          "top5_overlap": 1,
+          "top10_overlap": 3,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 8,
+          "discordant_pct": 47.06,
+          "n_discordant_strict": 9,
+          "n_discordant_point": 12,
+          "pmr_only_high": 5,
+          "rate_only_high": 3,
+          "both_high": 1,
+          "neither": 8,
+          "max_pmr_group": "Arts, Entertainment, and Recreation",
+          "max_pmr_value": 113.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 170.4
+        },
+        {
+          "cause_code": "035",
+          "cause_label": "Peptic Ulcer",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": -0.391,
+          "spearman_p": 0.134731,
+          "kendall_tau": -0.312,
+          "kendall_p": 0.094737,
+          "top5_overlap": 0,
+          "top10_overlap": 5,
+          "n_pmr_high": 0,
+          "n_rate_high": 2,
+          "n_discordant": 2,
+          "discordant_pct": 12.5,
+          "n_discordant_strict": 1,
+          "n_discordant_point": 11,
+          "pmr_only_high": 0,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 14,
+          "max_pmr_group": "Wholesale Trade",
+          "max_pmr_value": 131.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 13.0
+        },
+        {
+          "cause_code": "031",
+          "cause_label": "-Leukemia",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": -0.167,
+          "spearman_p": 0.521826,
+          "kendall_tau": -0.112,
+          "kendall_p": 0.535608,
+          "top5_overlap": 1,
+          "top10_overlap": 5,
+          "n_pmr_high": 5,
+          "n_rate_high": 4,
+          "n_discordant": 9,
+          "discordant_pct": 52.94,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 8,
+          "pmr_only_high": 5,
+          "rate_only_high": 4,
+          "both_high": 0,
+          "neither": 8,
+          "max_pmr_group": "Professional, Scientific, and Technical Services",
+          "max_pmr_value": 130.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 163.2
+        },
+        {
+          "cause_code": "017",
+          "cause_label": "-Other Diseases of Circulatory System",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": -0.135,
+          "spearman_p": 0.604397,
+          "kendall_tau": -0.105,
+          "kendall_p": 0.561924,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 2,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 29.41,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 8,
+          "pmr_only_high": 2,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 12,
+          "max_pmr_group": "Arts, Entertainment, and Recreation",
+          "max_pmr_value": 110.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 80.9
+        },
+        {
+          "cause_code": "019",
+          "cause_label": "Influenza + Pneumonia",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": -0.123,
+          "spearman_p": 0.650541,
+          "kendall_tau": -0.077,
+          "kendall_p": 0.683004,
+          "top5_overlap": 0,
+          "top10_overlap": 5,
+          "n_pmr_high": 2,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 31.25,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 9,
+          "pmr_only_high": 2,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 11,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 110.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 179.0
+        },
+        {
+          "cause_code": "021",
+          "cause_label": "Malignant Neoplasms(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 17,
+          "spearman_rho": -0.101,
+          "spearman_p": 0.699933,
+          "kendall_tau": -0.06,
+          "kendall_p": 0.740327,
+          "top5_overlap": 2,
+          "top10_overlap": 5,
+          "n_pmr_high": 8,
+          "n_rate_high": 4,
+          "n_discordant": 8,
+          "discordant_pct": 47.06,
+          "n_discordant_strict": 9,
+          "n_discordant_point": 7,
+          "pmr_only_high": 6,
+          "rate_only_high": 2,
+          "both_high": 2,
+          "neither": 7,
+          "max_pmr_group": "Professional, Scientific, and Technical Services",
+          "max_pmr_value": 112.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 2338.0
+        },
+        {
+          "cause_code": "026",
+          "cause_label": "-Malignant Neoplasm Of Stomach",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": -0.084,
+          "spearman_p": 0.749312,
+          "kendall_tau": -0.03,
+          "kendall_p": 0.868281,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 1,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 29.41,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 10,
+          "pmr_only_high": 1,
+          "rate_only_high": 4,
+          "both_high": 0,
+          "neither": 12,
+          "max_pmr_group": "Agriculture, Forestry, Fishing, and Hunting",
+          "max_pmr_value": 121.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 37.4
+        },
+        {
+          "cause_code": "009",
+          "cause_label": "Major Cardiovascular Diseases(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 17,
+          "spearman_rho": -0.075,
+          "spearman_p": 0.774043,
+          "kendall_tau": -0.084,
+          "kendall_p": 0.647567,
+          "top5_overlap": 2,
+          "top10_overlap": 6,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 8,
+          "discordant_pct": 47.06,
+          "n_discordant_strict": 6,
+          "n_discordant_point": 11,
+          "pmr_only_high": 5,
+          "rate_only_high": 3,
+          "both_high": 1,
+          "neither": 8,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 108.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 3507.2
+        },
+        {
+          "cause_code": "015",
+          "cause_label": "-Cerebrovascular Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": -0.01,
+          "spearman_p": 0.969706,
+          "kendall_tau": 0.043,
+          "kendall_p": 0.820998,
+          "top5_overlap": 1,
+          "top10_overlap": 6,
+          "n_pmr_high": 4,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 31.25,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 10,
+          "pmr_only_high": 3,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 10,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 109.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 642.4
+        },
+        {
+          "cause_code": "011",
+          "cause_label": "--Hypertensive Heart Disease With or Without Renal Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.043,
+          "spearman_p": 0.869606,
+          "kendall_tau": 0.09,
+          "kendall_p": 0.619096,
+          "top5_overlap": 0,
+          "top10_overlap": 6,
+          "n_pmr_high": 1,
+          "n_rate_high": 3,
+          "n_discordant": 4,
+          "discordant_pct": 23.53,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 9,
+          "pmr_only_high": 1,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 13,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 113.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 293.1
+        },
+        {
+          "cause_code": "039",
+          "cause_label": "All Other + Unspecified Accidents + Adverse Effects",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.069,
+          "spearman_p": 0.784822,
+          "kendall_tau": 0.04,
+          "kendall_p": 0.819835,
+          "top5_overlap": 1,
+          "top10_overlap": 4,
+          "n_pmr_high": 5,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 27.78,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 11,
+          "pmr_only_high": 3,
+          "rate_only_high": 2,
+          "both_high": 2,
+          "neither": 11,
+          "max_pmr_group": "Construction",
+          "max_pmr_value": 139.0,
+          "max_rate_group": "Mining",
+          "max_rate_value": 360.6
+        },
+        {
+          "cause_code": "014",
+          "cause_label": "-Essential(Primary) Hypertension + Hypertensive Renal Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.084,
+          "spearman_p": 0.7569,
+          "kendall_tau": 0.068,
+          "kendall_p": 0.717614,
+          "top5_overlap": 2,
+          "top10_overlap": 6,
+          "n_pmr_high": 1,
+          "n_rate_high": 3,
+          "n_discordant": 4,
+          "discordant_pct": 25.0,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 9,
+          "pmr_only_high": 1,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 12,
+          "max_pmr_group": "Agriculture, Forestry, Fishing, and Hunting",
+          "max_pmr_value": 108.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 151.2
+        },
+        {
+          "cause_code": "012",
+          "cause_label": "--Ischemic Heart Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.101,
+          "spearman_p": 0.699934,
+          "kendall_tau": 0.075,
+          "kendall_p": 0.678681,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 7,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 29.41,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 4,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 9,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 1375.8
+        },
+        {
+          "cause_code": "032",
+          "cause_label": "-Other Malignant Neoplasms",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.11,
+          "spearman_p": 0.675197,
+          "kendall_tau": 0.083,
+          "kendall_p": 0.648133,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 9,
+          "n_rate_high": 5,
+          "n_discordant": 8,
+          "discordant_pct": 47.06,
+          "n_discordant_strict": 8,
+          "n_discordant_point": 5,
+          "pmr_only_high": 6,
+          "rate_only_high": 2,
+          "both_high": 3,
+          "neither": 6,
+          "max_pmr_group": "Professional, Scientific, and Technical Services",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 743.1
+        },
+        {
+          "cause_code": "036",
+          "cause_label": "Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.146,
+          "spearman_p": 0.589472,
+          "kendall_tau": 0.136,
+          "kendall_p": 0.469496,
+          "top5_overlap": 2,
+          "top10_overlap": 8,
+          "n_pmr_high": 1,
+          "n_rate_high": 4,
+          "n_discordant": 5,
+          "discordant_pct": 31.25,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 6,
+          "pmr_only_high": 1,
+          "rate_only_high": 4,
+          "both_high": 0,
+          "neither": 11,
+          "max_pmr_group": "Arts, Entertainment, and Recreation",
+          "max_pmr_value": 109.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 83.6
+        },
+        {
+          "cause_code": "004",
+          "cause_label": "Chronic Liver Disease + Cirrhosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.162,
+          "spearman_p": 0.520228,
+          "kendall_tau": 0.086,
+          "kendall_p": 0.621929,
+          "top5_overlap": 3,
+          "top10_overlap": 5,
+          "n_pmr_high": 4,
+          "n_rate_high": 6,
+          "n_discordant": 6,
+          "discordant_pct": 33.33,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 9,
+          "pmr_only_high": 2,
+          "rate_only_high": 4,
+          "both_high": 2,
+          "neither": 10,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 117.0,
+          "max_rate_group": "Mining",
+          "max_rate_value": 127.0
+        },
+        {
+          "cause_code": "018",
+          "cause_label": "Human Immunodeficiency Virus(HIV) Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.173,
+          "spearman_p": 0.520958,
+          "kendall_tau": 0.119,
+          "kendall_p": 0.526819,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 4,
+          "n_rate_high": 5,
+          "n_discordant": 3,
+          "discordant_pct": 18.75,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 8,
+          "pmr_only_high": 1,
+          "rate_only_high": 2,
+          "both_high": 3,
+          "neither": 10,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 178.0,
+          "max_rate_group": "Accommodation and Food Services",
+          "max_rate_value": 7.7
+        },
+        {
+          "cause_code": "005",
+          "cause_label": "Chronic Lower Respiratory Diseases",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.184,
+          "spearman_p": 0.47976,
+          "kendall_tau": 0.17,
+          "kendall_p": 0.34301,
+          "top5_overlap": 3,
+          "top10_overlap": 5,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 4,
+          "discordant_pct": 23.53,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 3,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 10,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 138.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 659.1
+        },
+        {
+          "cause_code": "030",
+          "cause_label": "-Non-Hodgkin Lymphoma",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.193,
+          "spearman_p": 0.459126,
+          "kendall_tau": 0.125,
+          "kendall_p": 0.483384,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 5,
+          "n_rate_high": 3,
+          "n_discordant": 4,
+          "discordant_pct": 23.53,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 7,
+          "pmr_only_high": 3,
+          "rate_only_high": 1,
+          "both_high": 2,
+          "neither": 11,
+          "max_pmr_group": "Professional, Scientific, and Technical Services",
+          "max_pmr_value": 117.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 92.2
+        },
+        {
+          "cause_code": "010",
+          "cause_label": "-Diseases Of Heart(Group)",
+          "is_leaf_cause": false,
+          "is_group_cause": true,
+          "n_groups": 17,
+          "spearman_rho": 0.215,
+          "spearman_p": 0.407673,
+          "kendall_tau": 0.136,
+          "kendall_p": 0.454297,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 4,
+          "discordant_pct": 23.53,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 8,
+          "pmr_only_high": 3,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 10,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 111.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 2618.0
+        },
+        {
+          "cause_code": "040",
+          "cause_label": "All Other Diseases(Residual)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.217,
+          "spearman_p": 0.401828,
+          "kendall_tau": 0.134,
+          "kendall_p": 0.456879,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 6,
+          "n_rate_high": 3,
+          "n_discordant": 5,
+          "discordant_pct": 29.41,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 7,
+          "pmr_only_high": 4,
+          "rate_only_high": 1,
+          "both_high": 2,
+          "neither": 10,
+          "max_pmr_group": "Education Services",
+          "max_pmr_value": 112.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 2431.1
+        },
+        {
+          "cause_code": "001",
+          "cause_label": "Alzheimer’s Disease",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.243,
+          "spearman_p": 0.364839,
+          "kendall_tau": 0.142,
+          "kendall_p": 0.443581,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 6,
+          "n_rate_high": 3,
+          "n_discordant": 7,
+          "discordant_pct": 43.75,
+          "n_discordant_strict": 7,
+          "n_discordant_point": 7,
+          "pmr_only_high": 5,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 8,
+          "max_pmr_group": "Education Services",
+          "max_pmr_value": 132.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 490.2
+        },
+        {
+          "cause_code": "016",
+          "cause_label": "-Atherosclerosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.287,
+          "spearman_p": 0.281168,
+          "kendall_tau": 0.215,
+          "kendall_p": 0.256646,
+          "top5_overlap": 1,
+          "top10_overlap": 7,
+          "n_pmr_high": 0,
+          "n_rate_high": 3,
+          "n_discordant": 3,
+          "discordant_pct": 18.75,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 8,
+          "pmr_only_high": 0,
+          "rate_only_high": 3,
+          "both_high": 0,
+          "neither": 13,
+          "max_pmr_group": "Arts, Entertainment, and Recreation",
+          "max_pmr_value": 117.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 14.7
+        },
+        {
+          "cause_code": "025",
+          "cause_label": "-Malignant Neoplasm Of Pancreas",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.294,
+          "spearman_p": 0.251779,
+          "kendall_tau": 0.18,
+          "kendall_p": 0.320095,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 8,
+          "n_rate_high": 3,
+          "n_discordant": 7,
+          "discordant_pct": 41.18,
+          "n_discordant_strict": 7,
+          "n_discordant_point": 7,
+          "pmr_only_high": 6,
+          "rate_only_high": 1,
+          "both_high": 2,
+          "neither": 8,
+          "max_pmr_group": "Education Services",
+          "max_pmr_value": 128.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 197.4
+        },
+        {
+          "cause_code": "006",
+          "cause_label": "Congenital Malformations, Deformations + Chromosomal Abnormalities",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.336,
+          "spearman_p": 0.203901,
+          "kendall_tau": 0.259,
+          "kendall_p": 0.162379,
+          "top5_overlap": 2,
+          "top10_overlap": 8,
+          "n_pmr_high": 3,
+          "n_rate_high": 2,
+          "n_discordant": 5,
+          "discordant_pct": 31.25,
+          "n_discordant_strict": 4,
+          "n_discordant_point": 6,
+          "pmr_only_high": 3,
+          "rate_only_high": 2,
+          "both_high": 0,
+          "neither": 11,
+          "max_pmr_group": "Education Services",
+          "max_pmr_value": 132.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 6.7
+        },
+        {
+          "cause_code": "007",
+          "cause_label": "COVID-19",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.359,
+          "spearman_p": 0.171995,
+          "kendall_tau": 0.242,
+          "kendall_p": 0.202492,
+          "top5_overlap": 3,
+          "top10_overlap": 6,
+          "n_pmr_high": 2,
+          "n_rate_high": 2,
+          "n_discordant": 0,
+          "discordant_pct": 0.0,
+          "n_discordant_strict": 0,
+          "n_discordant_point": 7,
+          "pmr_only_high": 0,
+          "rate_only_high": 0,
+          "both_high": 2,
+          "neither": 14,
+          "max_pmr_group": "Public Administration",
+          "max_pmr_value": 107.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 233.2
+        },
+        {
+          "cause_code": "008",
+          "cause_label": "Diabetes Mellitus(28Days+)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.388,
+          "spearman_p": 0.123602,
+          "kendall_tau": 0.275,
+          "kendall_p": 0.126292,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 6,
+          "n_rate_high": 4,
+          "n_discordant": 4,
+          "discordant_pct": 23.53,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 8,
+          "pmr_only_high": 3,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 10,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 350.0
+        },
+        {
+          "cause_code": "028",
+          "cause_label": "-Malignant Neoplasms Of Trachea, Bronchus + Lung",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.394,
+          "spearman_p": 0.117755,
+          "kendall_tau": 0.281,
+          "kendall_p": 0.116885,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 5,
+          "n_rate_high": 4,
+          "n_discordant": 3,
+          "discordant_pct": 17.65,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 7,
+          "pmr_only_high": 2,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 11,
+          "max_pmr_group": "Construction",
+          "max_pmr_value": 115.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 544.4
+        },
+        {
+          "cause_code": "029",
+          "cause_label": "-Malignant Neoplasms Of Urinary Tract",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.412,
+          "spearman_p": 0.100082,
+          "kendall_tau": 0.296,
+          "kendall_p": 0.098839,
+          "top5_overlap": 2,
+          "top10_overlap": 7,
+          "n_pmr_high": 8,
+          "n_rate_high": 4,
+          "n_discordant": 6,
+          "discordant_pct": 35.29,
+          "n_discordant_strict": 7,
+          "n_discordant_point": 4,
+          "pmr_only_high": 5,
+          "rate_only_high": 1,
+          "both_high": 3,
+          "neither": 8,
+          "max_pmr_group": "Utilities",
+          "max_pmr_value": 121.0,
+          "max_rate_group": "Utilities",
+          "max_rate_value": 163.2
+        },
+        {
+          "cause_code": "034",
+          "cause_label": "Nephritis, Nephrotic Syndrome, + Nephrosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 16,
+          "spearman_rho": 0.425,
+          "spearman_p": 0.100993,
+          "kendall_tau": 0.288,
+          "kendall_p": 0.124291,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 5,
+          "n_rate_high": 2,
+          "n_discordant": 3,
+          "discordant_pct": 18.75,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 9,
+          "pmr_only_high": 3,
+          "rate_only_high": 0,
+          "both_high": 2,
+          "neither": 11,
+          "max_pmr_group": "Accommodation and Food Services",
+          "max_pmr_value": 111.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 232.2
+        },
+        {
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.451,
+          "spearman_p": 0.060029,
+          "kendall_tau": 0.349,
+          "kendall_p": 0.044388,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 11,
+          "n_rate_high": 6,
+          "n_discordant": 5,
+          "discordant_pct": 27.78,
+          "n_discordant_strict": 5,
+          "n_discordant_point": 6,
+          "pmr_only_high": 5,
+          "rate_only_high": 0,
+          "both_high": 6,
+          "neither": 7,
+          "max_pmr_group": "Utilities",
+          "max_pmr_value": 149.0,
+          "max_rate_group": "Mining",
+          "max_rate_value": 112.0
+        },
+        {
+          "cause_code": "013",
+          "cause_label": "--Other Diseases of Heart",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.492,
+          "spearman_p": 0.04501,
+          "kendall_tau": 0.367,
+          "kendall_p": 0.04575,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 1,
+          "n_rate_high": 3,
+          "n_discordant": 2,
+          "discordant_pct": 11.76,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 6,
+          "pmr_only_high": 0,
+          "rate_only_high": 2,
+          "both_high": 1,
+          "neither": 14,
+          "max_pmr_group": "Wholesale Trade",
+          "max_pmr_value": 104.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 949.8
+        },
+        {
+          "cause_code": "041",
+          "cause_label": "All Other External Causes",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.579,
+          "spearman_p": 0.011765,
+          "kendall_tau": 0.433,
+          "kendall_p": 0.012359,
+          "top5_overlap": 2,
+          "top10_overlap": 8,
+          "n_pmr_high": 2,
+          "n_rate_high": 4,
+          "n_discordant": 2,
+          "discordant_pct": 11.11,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 6,
+          "pmr_only_high": 0,
+          "rate_only_high": 2,
+          "both_high": 2,
+          "neither": 14,
+          "max_pmr_group": "Construction",
+          "max_pmr_value": 131.0,
+          "max_rate_group": "Construction",
+          "max_rate_value": 7.2
+        },
+        {
+          "cause_code": "038",
+          "cause_label": "Tuberculosis",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 12,
+          "spearman_rho": 0.655,
+          "spearman_p": 0.020794,
+          "kendall_tau": 0.504,
+          "kendall_p": 0.023315,
+          "top5_overlap": 3,
+          "top10_overlap": 9,
+          "n_pmr_high": 1,
+          "n_rate_high": 1,
+          "n_discordant": 2,
+          "discordant_pct": 16.67,
+          "n_discordant_strict": 2,
+          "n_discordant_point": 2,
+          "pmr_only_high": 1,
+          "rate_only_high": 1,
+          "both_high": 0,
+          "neither": 10,
+          "max_pmr_group": "Agriculture, Forestry, Fishing, and Hunting",
+          "max_pmr_value": 242.0,
+          "max_rate_group": "Manufacturing",
+          "max_rate_value": 1.8
+        },
+        {
+          "cause_code": "024",
+          "cause_label": "-Malignant Neoplasm Of Breast",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 17,
+          "spearman_rho": 0.673,
+          "spearman_p": 0.003056,
+          "kendall_tau": 0.48,
+          "kendall_p": 0.007367,
+          "top5_overlap": 3,
+          "top10_overlap": 7,
+          "n_pmr_high": 7,
+          "n_rate_high": 5,
+          "n_discordant": 6,
+          "discordant_pct": 35.29,
+          "n_discordant_strict": 6,
+          "n_discordant_point": 7,
+          "pmr_only_high": 4,
+          "rate_only_high": 2,
+          "both_high": 3,
+          "neither": 8,
+          "max_pmr_group": "Education Services",
+          "max_pmr_value": 203.0,
+          "max_rate_group": "Education Services",
+          "max_rate_value": 123.5
+        },
+        {
+          "cause_code": "002",
+          "cause_label": "Assault(Homicide)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.697,
+          "spearman_p": 0.001318,
+          "kendall_tau": 0.556,
+          "kendall_p": 0.000897,
+          "top5_overlap": 3,
+          "top10_overlap": 8,
+          "n_pmr_high": 4,
+          "n_rate_high": 7,
+          "n_discordant": 3,
+          "discordant_pct": 16.67,
+          "n_discordant_strict": 3,
+          "n_discordant_point": 5,
+          "pmr_only_high": 0,
+          "rate_only_high": 3,
+          "both_high": 4,
+          "neither": 11,
+          "max_pmr_group": "Transportation and Warehousing",
+          "max_pmr_value": 142.0,
+          "max_rate_group": "Construction",
+          "max_rate_value": 22.9
+        },
+        {
+          "cause_code": "033",
+          "cause_label": "Motor Vehicle Accidents(Incl V092)",
+          "is_leaf_cause": true,
+          "is_group_cause": false,
+          "n_groups": 18,
+          "spearman_rho": 0.708,
+          "spearman_p": 0.001001,
+          "kendall_tau": 0.502,
+          "kendall_p": 0.003898,
+          "top5_overlap": 4,
+          "top10_overlap": 8,
+          "n_pmr_high": 7,
+          "n_rate_high": 6,
+          "n_discordant": 1,
+          "discordant_pct": 5.56,
+          "n_discordant_strict": 1,
+          "n_discordant_point": 3,
+          "pmr_only_high": 1,
+          "rate_only_high": 0,
+          "both_high": 6,
+          "neither": 11,
+          "max_pmr_group": "Agriculture, Forestry, Fishing, and Hunting",
+          "max_pmr_value": 170.0,
+          "max_rate_group": "Mining",
+          "max_rate_value": 110.1
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "occupation": {
+      "A_primary": {
+        "pairs": 802,
+        "pmr_high": 224,
+        "rate_high": 143,
+        "discordant": 221,
+        "discordant_pct": 27.56,
+        "discordant_wilson": [
+          24.58,
+          30.75
+        ]
+      },
+      "B_strictCI": {
+        "pairs": 802,
+        "pmr_high": 224,
+        "rate_high": 128,
+        "discordant": 222,
+        "discordant_pct": 27.68,
+        "discordant_wilson": [
+          24.7,
+          30.88
+        ]
+      },
+      "C_point": {
+        "pairs": 802,
+        "pmr_high": 388,
+        "rate_high": 351,
+        "discordant": 321,
+        "discordant_pct": 40.02,
+        "discordant_wilson": [
+          36.69,
+          43.46
+        ]
+      },
+      "D_pmrCI_ratePoint": {
+        "pairs": 802,
+        "pmr_high": 224,
+        "rate_high": 351,
+        "discordant": 305,
+        "discordant_pct": 38.03,
+        "discordant_wilson": [
+          34.73,
+          41.44
+        ]
+      },
+      "E_pmrPoint_rateCI": {
+        "pairs": 802,
+        "pmr_high": 388,
+        "rate_high": 143,
+        "discordant": 339,
+        "discordant_pct": 42.27,
+        "discordant_wilson": [
+          38.9,
+          45.72
+        ]
+      }
+    },
+    "industry": {
+      "A_primary": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 138,
+        "discordant": 171,
+        "discordant_pct": 27.63,
+        "discordant_wilson": [
+          24.25,
+          31.28
+        ]
+      },
+      "B_strictCI": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 115,
+        "discordant": 162,
+        "discordant_pct": 26.17,
+        "discordant_wilson": [
+          22.86,
+          29.77
+        ]
+      },
+      "C_point": {
+        "pairs": 619,
+        "pmr_high": 304,
+        "rate_high": 301,
+        "discordant": 277,
+        "discordant_pct": 44.75,
+        "discordant_wilson": [
+          40.88,
+          48.69
+        ]
+      },
+      "D_pmrCI_ratePoint": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 301,
+        "discordant": 262,
+        "discordant_pct": 42.33,
+        "discordant_wilson": [
+          38.49,
+          46.25
+        ]
+      },
+      "E_pmrPoint_rateCI": {
+        "pairs": 619,
+        "pmr_high": 304,
+        "rate_high": 138,
+        "discordant": 260,
+        "discordant_pct": 42.0,
+        "discordant_wilson": [
+          38.18,
+          45.93
+        ]
+      },
+      "F_alt_reference_all_occupations": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 137,
+        "discordant": 172,
+        "discordant_pct": 27.79,
+        "discordant_wilson": [
+          24.4,
+          31.44
+        ]
+      }
+    }
+  },
+  "examples": {
+    "suicide_occupation": {
+      "n_groups": 22,
+      "all_rate": 35.5,
+      "all_rate_lo": 34.2,
+      "all_rate_hi": 36.8,
+      "top5_pmr_groups": [
+        "Architecture and Engineering",
+        "Computer and Mathematical",
+        "Life, Physical, and Social Science",
+        "Legal",
+        "Protective Service"
+      ],
+      "top5_rate_groups": [
+        "Construction and Extraction",
+        "Installation, Maintenance, and Repair",
+        "Production",
+        "Architecture and Engineering",
+        "Protective Service"
+      ],
+      "n_pmr_high": 12,
+      "n_rate_high": 6,
+      "n_discordant": 8,
+      "groups": {
+        "Computer and Mathematical": {
+          "pmr": 170.0,
+          "pmr_lo": 162.0,
+          "pmr_hi": 177.0,
+          "pmr_rank": 2,
+          "rate": 40.4,
+          "rate_lo": 21.2,
+          "rate_hi": 59.6,
+          "rate_rank": 7,
+          "pmr_high": true,
+          "rate_high": false,
+          "discordant": true,
+          "direction": "pmr_only_high",
+          "condition_deaths": 1041
+        },
+        "Architecture and Engineering": {
+          "pmr": 170.0,
+          "pmr_lo": 163.0,
+          "pmr_hi": 178.0,
+          "pmr_rank": 1,
+          "rate": 82.4,
+          "rate_lo": 43.9,
+          "rate_hi": 120.9,
+          "rate_rank": 4,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 1071
+        },
+        "Construction and Extraction": {
+          "pmr": 115.0,
+          "pmr_lo": 112.0,
+          "pmr_hi": 117.0,
+          "pmr_rank": 11,
+          "rate": 105.3,
+          "rate_lo": 87.7,
+          "rate_hi": 123.0,
+          "rate_rank": 1,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 5578
+        },
+        "Installation, Maintenance, and Repair": {
+          "pmr": 133.0,
+          "pmr_lo": 129.0,
+          "pmr_hi": 137.0,
+          "pmr_rank": 6,
+          "rate": 104.2,
+          "rate_lo": 70.5,
+          "rate_hi": 137.9,
+          "rate_rank": 2,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 2580
+        }
+      }
+    },
+    "neoplasm_occupation": {
+      "n_groups": 22,
+      "all_rate": 965.9,
+      "all_rate_lo": 909.0,
+      "all_rate_hi": 1022.8,
+      "top5_pmr_groups": [
+        "Legal",
+        "Business and Financial Operations",
+        "Management",
+        "Computer and Mathematical",
+        "Education, Training, and Library"
+      ],
+      "top5_rate_groups": [
+        "Production",
+        "Architecture and Engineering",
+        "Installation, Maintenance, and Repair",
+        "Construction and Extraction",
+        "Protective Service"
+      ],
+      "n_pmr_high": 11,
+      "n_rate_high": 3,
+      "n_discordant": 14,
+      "groups": {
+        "Legal": {
+          "pmr": 115.0,
+          "pmr_lo": 113.0,
+          "pmr_hi": 118.0,
+          "pmr_rank": 1,
+          "rate": 493.5,
+          "rate_lo": 293.8,
+          "rate_hi": 693.1,
+          "rate_rank": 22,
+          "pmr_high": true,
+          "rate_high": false,
+          "discordant": true,
+          "direction": "pmr_only_high",
+          "condition_deaths": 4654
+        }
+      }
+    },
+    "other_diseases_occupation": {
+      "n_groups": 22,
+      "all_rate": 1023.5,
+      "all_rate_lo": 956.8,
+      "all_rate_hi": 1090.2,
+      "top5_pmr_groups": [
+        "Education, Training, and Library",
+        "Community and Social Services",
+        "Healthcare Practitioners and Technical",
+        "Office and Administrative Support",
+        "Life, Physical, and Social Science"
+      ],
+      "top5_rate_groups": [
+        "Production",
+        "Architecture and Engineering",
+        "Installation, Maintenance, and Repair",
+        "Construction and Extraction",
+        "Education, Training, and Library"
+      ],
+      "n_pmr_high": 10,
+      "n_rate_high": 3,
+      "n_discordant": 11,
+      "groups": {
+        "Installation, Maintenance, and Repair": {
+          "pmr": 88.0,
+          "pmr_lo": 87.0,
+          "pmr_hi": 90.0,
+          "pmr_rank": 21,
+          "rate": 1951.9,
+          "rate_lo": 976.9,
+          "rate_hi": 2927.0,
+          "rate_rank": 3,
+          "pmr_high": false,
+          "rate_high": false,
+          "discordant": false,
+          "direction": "neither",
+          "condition_deaths": 16199
+        }
+      }
+    },
+    "colorectal_industry": {
+      "n_groups": 17,
+      "all_rate": 76.9,
+      "all_rate_lo": 72.4,
+      "all_rate_hi": 81.4,
+      "top5_pmr_groups": [
+        "Arts, Entertainment, and Recreation",
+        "Professional, Scientific, and Technical Services",
+        "Real Estate, Rental, and Leasing",
+        "Agriculture, Forestry, Fishing, and Hunting",
+        "Education Services"
+      ],
+      "top5_rate_groups": [
+        "Manufacturing",
+        "Utilities",
+        "Public Administration",
+        "Construction",
+        "Education Services"
+      ],
+      "n_pmr_high": 6,
+      "n_rate_high": 4,
+      "n_discordant": 8,
+      "groups": {
+        "Real Estate, Rental, and Leasing": {
+          "pmr": 113.0,
+          "pmr_lo": 105.0,
+          "pmr_hi": 122.0,
+          "pmr_rank": 3,
+          "rate": 38.4,
+          "rate_lo": 27.7,
+          "rate_hi": 49.2,
+          "rate_rank": 17,
+          "pmr_high": true,
+          "rate_high": false,
+          "discordant": true,
+          "direction": "pmr_only_high",
+          "condition_deaths": null
+        }
+      }
+    },
+    "suicide_industry": {
+      "n_groups": 18,
+      "all_rate": 35.4,
+      "all_rate_lo": 34.1,
+      "all_rate_hi": 36.7,
+      "top5_pmr_groups": [
+        "Utilities",
+        "Professional, Scientific, and Technical Services",
+        "Mining",
+        "Real Estate, Rental, and Leasing",
+        "Public Administration"
+      ],
+      "top5_rate_groups": [
+        "Mining",
+        "Utilities",
+        "Construction",
+        "Manufacturing",
+        "Public Administration"
+      ],
+      "n_pmr_high": 11,
+      "n_rate_high": 6,
+      "n_discordant": 5,
+      "groups": {
+        "Mining": {
+          "pmr": 131.0,
+          "pmr_lo": 119.0,
+          "pmr_hi": 144.0,
+          "pmr_rank": 3,
+          "rate": 112.0,
+          "rate_lo": 49.9,
+          "rate_hi": 174.1,
+          "rate_rank": 1,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 442
+        },
+        "Utilities": {
+          "pmr": 149.0,
+          "pmr_lo": 136.0,
+          "pmr_hi": 162.0,
+          "pmr_rank": 1,
+          "rate": 100.6,
+          "rate_lo": 43.0,
+          "rate_hi": 158.2,
+          "rate_rank": 2,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 525
+        },
+        "Construction": {
+          "pmr": 112.0,
+          "pmr_lo": 110.0,
+          "pmr_hi": 114.0,
+          "pmr_rank": 8,
+          "rate": 80.9,
+          "rate_lo": 69.1,
+          "rate_hi": 92.8,
+          "rate_rank": 3,
+          "pmr_high": true,
+          "rate_high": true,
+          "discordant": false,
+          "direction": "both_high",
+          "condition_deaths": 6266
+        }
+      }
+    }
+  },
+  "drug_overdose_045_gap": {
+    "2020": {
+      "O_pmr_groups": 0,
+      "I_pmr_groups": 0,
+      "O_rate_groups": 23,
+      "I_rate_groups": 20
+    },
+    "2021": {
+      "O_pmr_groups": 0,
+      "I_pmr_groups": 0,
+      "O_rate_groups": 23,
+      "I_rate_groups": 20
+    },
+    "2022": {
+      "O_pmr_groups": 0,
+      "I_pmr_groups": 0,
+      "O_rate_groups": 23,
+      "I_rate_groups": 20
+    },
+    "2023": {
+      "O_pmr_groups": 0,
+      "I_pmr_groups": 0,
+      "O_rate_groups": 23,
+      "I_rate_groups": 20
+    },
+    "all_occupations_rate_2023": 46.1,
+    "all_occupations_rate_lo_2023": 45.5,
+    "all_occupations_rate_hi_2023": 46.7,
+    "all_occupations_rate_deaths_2023": 76578,
+    "pmr_page_no_records": true
+  },
+  "mechanism": {
+    "occupation_suicide_020": {
+      "n_groups": 22,
+      "spearman_log_implied_vs_allcause_ratio": 0.811,
+      "p_value": 5e-06,
+      "median_abs_log_difference": 0.242,
+      "mean_abs_log_difference": 0.262,
+      "sign_agreement_pct": 90.91
+    },
+    "industry_suicide_020": {
+      "n_groups": 18,
+      "spearman_log_implied_vs_allcause_ratio": 0.775,
+      "p_value": 0.000158,
+      "median_abs_log_difference": 0.164,
+      "mean_abs_log_difference": 0.212,
+      "sign_agreement_pct": 83.33
+    },
+    "occupation_neoplasm_021": {
+      "n_groups": 22,
+      "spearman_log_implied_vs_allcause_ratio": 0.684,
+      "p_value": 0.00045,
+      "median_abs_log_difference": 0.265,
+      "mean_abs_log_difference": 0.348,
+      "sign_agreement_pct": 72.73
+    },
+    "occupation_other_040": {
+      "n_groups": 22,
+      "spearman_log_implied_vs_allcause_ratio": 0.596,
+      "p_value": 0.003441,
+      "median_abs_log_difference": 0.298,
+      "mean_abs_log_difference": 0.379,
+      "sign_agreement_pct": 72.73
+    },
+    "crude_pmr_vs_published_020_occupation": {
+      "n_groups": 22,
+      "spearman": 0.559,
+      "median_abs_difference_points": 26.45,
+      "min_published_minus_crude": -65.9,
+      "max_published_minus_crude": 57.3,
+      "computer_crude_pmr": 212.9,
+      "computer_published_pmr": 170.0
+    }
+  },
+  "robustness": {
+    "R2_special_groups": {
+      "occupation": {
+        "pmr_only": [
+          "NIOSH NCHS Military",
+          "NIOSH NCHS Other--Housewife"
+        ],
+        "rate_only": [
+          "All Occupations"
+        ]
+      },
+      "industry": {
+        "pmr_only": [
+          "Administrative, Support, Waste Management, and Remediation Services",
+          "Management Of Companies and Enterprises",
+          "NIOSH NCHS Military"
+        ],
+        "rate_only": [
+          "All Industries",
+          "Management, Administrative, and Waste Services"
+        ]
+      },
+      "military_or_housewife_above_civilian_max": [
+        {
+          "layer": "occupation",
+          "cause_code": "015",
+          "cause_label": "-Cerebrovascular Diseases",
+          "special_group": "NIOSH NCHS Other--Housewife",
+          "special_pmr": 114.0,
+          "civilian_max": 111.0
+        },
+        {
+          "layer": "occupation",
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 212.0,
+          "civilian_max": 170.0
+        },
+        {
+          "layer": "industry",
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 203.0,
+          "civilian_max": 149.0
+        },
+        {
+          "layer": "industry",
+          "cause_code": "029",
+          "cause_label": "-Malignant Neoplasms Of Urinary Tract",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 128.0,
+          "civilian_max": 122.0
+        }
+      ],
+      "causes_where_special_group_would_top_civilian": {
+        "occupation": 2,
+        "industry": 2
+      },
+      "primary_pairs_with_special_groups": 0
+    },
+    "R3_leaf_only": {
+      "occupation": {
+        "n_causes": 34,
+        "n_pairs": 736,
+        "n_pmr_high": 198,
+        "n_rate_high": 134,
+        "n_discordant": 196,
+        "discordant_pct": 26.63,
+        "discordant_wilson": [
+          23.56,
+          29.94
+        ],
+        "direction": {
+          "both_high": 68,
+          "pmr_only_high": 130,
+          "rate_only_high": 66,
+          "neither": 472
+        },
+        "rho_median": 0.254,
+        "rho_q1": 0.132,
+        "rho_q3": 0.51,
+        "rho_mean": 0.305,
+        "rho_min": -0.255,
+        "rho_max": 0.929,
+        "rho_negative": 5,
+        "rho_ge_0_7": 5
+      },
+      "industry": {
+        "n_causes": 34,
+        "n_pairs": 568,
+        "n_pmr_high": 145,
+        "n_rate_high": 126,
+        "n_discordant": 151,
+        "discordant_pct": 26.58,
+        "discordant_wilson": [
+          23.12,
+          30.37
+        ],
+        "direction": {
+          "both_high": 60,
+          "pmr_only_high": 85,
+          "rate_only_high": 66,
+          "neither": 357
+        },
+        "rho_median": 0.205,
+        "rho_q1": 0.073,
+        "rho_q3": 0.407,
+        "rho_mean": 0.216,
+        "rho_min": -0.605,
+        "rho_max": 0.708,
+        "rho_negative": 7,
+        "rho_ge_0_7": 1
+      }
+    },
+    "R4_high_info": {
+      "occupation": {
+        "high_info_rate_lt50": {
+          "n_pairs": 203,
+          "n_pmr_high": 62,
+          "n_rate_high": 33,
+          "n_discordant": 51,
+          "discordant_pct": 25.12,
+          "discordant_wilson": [
+            19.66,
+            31.51
+          ],
+          "complement_pairs": 599,
+          "complement_discordant": 170,
+          "complement_discordant_pct": 28.38,
+          "cause_subset_n_ge8": 7,
+          "cause_subset_rho_median": 0.576,
+          "cause_subset_rho_min": 0.214
+        },
+        "high_info_pmr_lt50": {
+          "n_pairs": 756,
+          "n_pmr_high": 221,
+          "n_rate_high": 140,
+          "n_discordant": 215,
+          "discordant_pct": 28.44,
+          "discordant_wilson": [
+            25.34,
+            31.76
+          ],
+          "complement_pairs": 46,
+          "complement_discordant": 6,
+          "complement_discordant_pct": 13.04,
+          "cause_subset_n_ge8": 36,
+          "cause_subset_rho_median": 0.242,
+          "cause_subset_rho_min": -0.255
+        },
+        "high_info_both_lt50": {
+          "n_pairs": 203,
+          "n_pmr_high": 62,
+          "n_rate_high": 33,
+          "n_discordant": 51,
+          "discordant_pct": 25.12,
+          "discordant_wilson": [
+            19.66,
+            31.51
+          ],
+          "complement_pairs": 599,
+          "complement_discordant": 170,
+          "complement_discordant_pct": 28.38,
+          "cause_subset_n_ge8": 7,
+          "cause_subset_rho_median": 0.576,
+          "cause_subset_rho_min": 0.214
+        },
+        "condition_deaths_ge50": {
+          "n_pairs": 66,
+          "n_discordant": 33,
+          "discordant_pct": 50.0,
+          "by_cause": {
+            "020": {
+              "n": 22,
+              "discordant": 8
+            },
+            "021": {
+              "n": 22,
+              "discordant": 14
+            },
+            "040": {
+              "n": 22,
+              "discordant": 11
+            }
+          },
+          "causes_with_condition_deaths": [
+            "020",
+            "021",
+            "040"
+          ]
+        }
+      },
+      "industry": {
+        "high_info_rate_lt50": {
+          "n_pairs": 231,
+          "n_pmr_high": 79,
+          "n_rate_high": 43,
+          "n_discordant": 64,
+          "discordant_pct": 27.71,
+          "discordant_wilson": [
+            22.33,
+            33.81
+          ],
+          "complement_pairs": 388,
+          "complement_discordant": 107,
+          "complement_discordant_pct": 27.58,
+          "cause_subset_n_ge8": 10,
+          "cause_subset_rho_median": 0.237,
+          "cause_subset_rho_min": -0.849
+        },
+        "high_info_pmr_lt50": {
+          "n_pairs": 584,
+          "n_pmr_high": 164,
+          "n_rate_high": 137,
+          "n_discordant": 169,
+          "discordant_pct": 28.94,
+          "discordant_wilson": [
+            25.41,
+            32.74
+          ],
+          "complement_pairs": 35,
+          "complement_discordant": 2,
+          "complement_discordant_pct": 5.71,
+          "cause_subset_n_ge8": 36,
+          "cause_subset_rho_median": 0.189,
+          "cause_subset_rho_min": -0.66
+        },
+        "high_info_both_lt50": {
+          "n_pairs": 231,
+          "n_pmr_high": 79,
+          "n_rate_high": 43,
+          "n_discordant": 64,
+          "discordant_pct": 27.71,
+          "discordant_wilson": [
+            22.33,
+            33.81
+          ],
+          "complement_pairs": 388,
+          "complement_discordant": 107,
+          "complement_discordant_pct": 27.58,
+          "cause_subset_n_ge8": 10,
+          "cause_subset_rho_median": 0.237,
+          "cause_subset_rho_min": -0.849
+        },
+        "condition_deaths_ge50": {
+          "n_pairs": 18,
+          "n_discordant": 5,
+          "discordant_pct": 27.78,
+          "by_cause": {
+            "020": {
+              "n": 18,
+              "discordant": 5
+            }
+          },
+          "causes_with_condition_deaths": [
+            "020"
+          ]
+        }
+      }
+    },
+    "R5_industry_crude_reference": {
+      "primary_19group_pop_sum": 166316253,
+      "primary_civilian_total_deaths": 2086390,
+      "primary_reference_crude_per_100k": 1254.472,
+      "matched18_pop_sum": 158781762,
+      "matched18_total_deaths": 2016170,
+      "matched18_reference_crude_per_100k": 1269.774,
+      "matched18_mech": {
+        "n_groups": 18,
+        "spearman": 0.775,
+        "p_value": 0.000158,
+        "median_abs_log_difference": 0.17,
+        "sign_agreement_pct": 88.89
+      }
+    },
+    "R6_cross_year_context": {
+      "007": {
+        "cause_label": "COVID-19",
+        "years": {
+          "2020": {
+            "O_all_rate": 553.1,
+            "O_all_rate_lo": 518.0,
+            "O_all_rate_hi": 588.2,
+            "I_all_rate": 550.2,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2021": {
+            "O_all_rate": 569.2,
+            "O_all_rate_lo": 538.4,
+            "O_all_rate_hi": 600.0,
+            "I_all_rate": 567.8,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 316.5,
+            "O_all_rate_lo": 295.9,
+            "O_all_rate_hi": 337.1,
+            "I_all_rate": 315.4,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 21,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2023": {
+            "O_all_rate": 86.7,
+            "O_all_rate_lo": 80.8,
+            "O_all_rate_hi": 92.6,
+            "I_all_rate": 86.5,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": -84.32
+      },
+      "045": {
+        "cause_label": "Drug Overdose",
+        "years": {
+          "2020": {
+            "O_all_rate": 42.3,
+            "O_all_rate_lo": 41.8,
+            "O_all_rate_hi": 42.8,
+            "I_all_rate": 41.4,
+            "O_pmr_groups": 0,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 0,
+            "I_rate_groups": 20
+          },
+          "2021": {
+            "O_all_rate": 48.3,
+            "O_all_rate_lo": 47.7,
+            "O_all_rate_hi": 48.9,
+            "I_all_rate": 47.2,
+            "O_pmr_groups": 0,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 0,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 48.4,
+            "O_all_rate_lo": 47.8,
+            "O_all_rate_hi": 49.0,
+            "I_all_rate": 47.3,
+            "O_pmr_groups": 0,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 0,
+            "I_rate_groups": 20
+          },
+          "2023": {
+            "O_all_rate": 46.1,
+            "O_all_rate_lo": 45.5,
+            "O_all_rate_hi": 46.7,
+            "I_all_rate": 44.7,
+            "O_pmr_groups": 0,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 0,
+            "I_rate_groups": 20
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 0,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 0,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": 8.98
+      },
+      "020": {
+        "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+        "years": {
+          "2020": {
+            "O_all_rate": 33.4,
+            "O_all_rate_lo": 32.3,
+            "O_all_rate_hi": 34.5,
+            "I_all_rate": 33.3,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2021": {
+            "O_all_rate": 34.4,
+            "O_all_rate_lo": 33.3,
+            "O_all_rate_hi": 35.5,
+            "I_all_rate": 34.3,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 38.0,
+            "O_all_rate_lo": 36.6,
+            "O_all_rate_hi": 39.4,
+            "I_all_rate": 37.8,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 19
+          },
+          "2023": {
+            "O_all_rate": 35.5,
+            "O_all_rate_lo": 34.2,
+            "O_all_rate_hi": 36.8,
+            "I_all_rate": 35.4,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": 6.29
+      },
+      "002": {
+        "cause_label": "Assault(Homicide)",
+        "years": {
+          "2020": {
+            "O_all_rate": 11.5,
+            "O_all_rate_lo": 11.2,
+            "O_all_rate_hi": 11.8,
+            "I_all_rate": 10.9,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 20,
+            "I_rate_groups": 20
+          },
+          "2021": {
+            "O_all_rate": 11.5,
+            "O_all_rate_lo": 11.3,
+            "O_all_rate_hi": 11.7,
+            "I_all_rate": 11.0,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 20,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 11.3,
+            "O_all_rate_lo": 11.0,
+            "O_all_rate_hi": 11.6,
+            "I_all_rate": 10.8,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 22,
+            "I_pmr_groups": 20,
+            "I_rate_groups": 20
+          },
+          "2023": {
+            "O_all_rate": 9.9,
+            "O_all_rate_lo": 9.7,
+            "O_all_rate_hi": 10.1,
+            "I_all_rate": 9.4,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 20,
+            "I_rate_groups": 20
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": -13.91
+      },
+      "033": {
+        "cause_label": "Motor Vehicle Accidents(Incl V092)",
+        "years": {
+          "2020": {
+            "O_all_rate": 29.6,
+            "O_all_rate_lo": 28.6,
+            "O_all_rate_hi": 30.6,
+            "I_all_rate": 29.5,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2021": {
+            "O_all_rate": 32.5,
+            "O_all_rate_lo": 31.5,
+            "O_all_rate_hi": 33.5,
+            "I_all_rate": 32.2,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 34.3,
+            "O_all_rate_lo": 33.0,
+            "O_all_rate_hi": 35.6,
+            "I_all_rate": 34.0,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 19
+          },
+          "2023": {
+            "O_all_rate": 31.8,
+            "O_all_rate_lo": 30.7,
+            "O_all_rate_hi": 32.9,
+            "I_all_rate": 31.5,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": 7.43
+      },
+      "039": {
+        "cause_label": "All Other + Unspecified Accidents + Adverse Effects",
+        "years": {
+          "2020": {
+            "O_all_rate": 147.6,
+            "O_all_rate_lo": 140.6,
+            "O_all_rate_hi": 154.6,
+            "I_all_rate": 146.5,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2021": {
+            "O_all_rate": 161.3,
+            "O_all_rate_lo": 154.2,
+            "O_all_rate_hi": 168.4,
+            "I_all_rate": 160.0,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          },
+          "2022": {
+            "O_all_rate": 176.3,
+            "O_all_rate_lo": 167.4,
+            "O_all_rate_hi": 185.2,
+            "I_all_rate": 174.6,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 22,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 18
+          },
+          "2023": {
+            "O_all_rate": 162.3,
+            "O_all_rate_lo": 154.4,
+            "O_all_rate_hi": 170.2,
+            "I_all_rate": 160.1,
+            "O_pmr_groups": 24,
+            "O_rate_groups": 23,
+            "I_pmr_groups": 21,
+            "I_rate_groups": 20
+          }
+        },
+        "pooled": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "change_2020_to_2023_pct": 9.96
+      }
+    },
+    "R7_aggregate_rate_equivalence": {
+      "n_causes": 38,
+      "median_abs_diff": 0.3,
+      "mean_abs_diff": 0.97,
+      "max_abs_diff": 6.1,
+      "max_diff_cause": "009",
+      "ci_overlap_count": 36,
+      "non_overlapping": [
+        {
+          "cause_code": "002",
+          "cause_label": "Assault(Homicide)",
+          "all_occupations_rate": 9.9,
+          "all_industries_rate": 9.4,
+          "abs_diff": 0.5
+        },
+        {
+          "cause_code": "045",
+          "cause_label": "Drug Overdose",
+          "all_occupations_rate": 46.1,
+          "all_industries_rate": 44.7,
+          "abs_diff": 1.4
+        }
+      ],
+      "pearson_r": 1.0,
+      "spearman_rho": 1.0
+    }
+  },
+  "external_validation": {
+    "page_quotes": {
+      "quotes": {
+        "pmr_definition": "PMRs are proportion of deaths due to a specific cause for workers in one industry/occupation group divided by the proportion of deaths due to that cause in all workers multiplied by 100",
+        "rate_definition": "Rates are the number of deaths in an industry/occupation group divided by the population of people working in that industry/occupation multiplied by 100,000",
+        "cps_denominator": "The denominator data used to calculate the rates are from the Current Population Survey",
+        "coverage_statement": "Data include all decedents 18-90 years of age for 2020 (46 states and NYC), 2021 (49 states and NYC), and 2022 and after (50 states and the District of Columbia), who had usual industry and/or occupation information available on their death certificate",
+        "suppression_statement": "fewer than 10 deaths in an industry/ occupation group who died of specific outcome, or the relative width of the confidence interval is greater than 160, are not displayed"
+      },
+      "present": {
+        "pmr_definition": true,
+        "rate_definition": true,
+        "cps_denominator": true,
+        "coverage_statement": true,
+        "suppression_statement": true,
+        "age_groups_18_24_to_75_90": true
+      }
+    },
+    "count_table_closure": {
+      "occ_pmr_total_deaths": 2368072,
+      "ind_pmr_total_deaths": 2116628,
+      "occ_minus_ind_pmr_total": 251444,
+      "occ_rate_all_pop": 166316260,
+      "occ_rate_group_pop_sum": 166316260,
+      "ind_rate_all_pop": 257699707,
+      "ind_rate_group_pop_sum": 166316253,
+      "ind_rate_pop_gap": 91383454,
+      "occ_rate_all_suicide_deaths": 38689,
+      "occ_rate_group_suicide_deaths": 38689,
+      "ind_rate_all_suicide_deaths": 38356,
+      "ind_rate_group_suicide_deaths": 38356,
+      "ind_pmr_suicide_deaths_with_military": 39335,
+      "ind_military_suicide_deaths": 979,
+      "ind_pmr_minus_rate_suicide_gap": 979,
+      "occ_all_occupations_suicide_rate": 35.5,
+      "ind_all_industries_suicide_rate": 35.4,
+      "ind_pmr_military_total_deaths": 30238,
+      "industry_housewife_absent": true,
+      "occ_pmr_rows": 24,
+      "occ_rate_rows": 23,
+      "ind_pmr_rows": 21,
+      "ind_rate_rows": 20
+    },
+    "stage1_crosscheck": {
+      "stage1_check_status": "PASS",
+      "stage1_check_assertions": 74,
+      "stage1_check_failed": 0,
+      "occ": {
+        "n_causes": 37,
+        "n_pairs": 802,
+        "n_pmr_high": 224,
+        "n_rate_high": 143,
+        "n_discordant": 221,
+        "discordant_pct": 27.56,
+        "spearman_median": 0.255
+      },
+      "ind": {
+        "n_causes": 37,
+        "n_pairs": 619,
+        "n_pmr_high": 165,
+        "n_rate_high": 138,
+        "n_discordant": 171,
+        "discordant_pct": 27.63,
+        "spearman_median": 0.193
+      }
+    },
+    "refetch_spotcheck": {
+      "queries_total": 6,
+      "queries_fetch_ok": 6,
+      "queries_series_equal": 6,
+      "all_equal": true,
+      "files": [
+        "noms_O_pmr_020_2023.json",
+        "noms_O_rate_020_2023.json",
+        "noms_I_pmr_021_2023.json",
+        "noms_I_rate_027_2023.json",
+        "noms_O_rate_045_2023.json",
+        "noms_O_pmr_039_2020.json"
+      ]
+    },
+    "background_anchors": {
+      "tanksley_2025": {
+        "citation": "Tanksley, Barnes, Blair, Martaindale 2025, Lancet Regional Health Americas, doi:10.1016/j.lana.2025.101270, PMC12549791",
+        "facts": [
+          "NOMS 2020-2023 microdata, ACS denominators, 16-64 year old law enforcement officers",
+          "reported 82,821 decedents missing occupation information and 3,159 missing race/ethnicity (3.28% of full NOMS)",
+          "only rates reported (crude and age-standardized using 2000 US standard population); no PMR comparison"
+        ],
+        "role": "external work anchor for rate-only contemporary NOMS analysis; direct numeric alignment not attempted because age range and occupational grouping differ"
+      },
+      "billock_2023": {
+        "citation": "Billock et al. 2023, NCHS Data Brief / NVSR on drug overdose deaths by usual occupation and industry, 2020",
+        "facts": [
+          "abstract states the report includes PMR by occupation and industry for 2020 drug overdose deaths"
+        ],
+        "role": "supports treating the empty 045 PMR chart as a platform availability gap rather than a methodological inapplicability"
+      },
+      "noms_topic_page": {
+        "url": "https://www.cdc.gov/niosh/topics/NOMS/",
+        "fetched_via": "web_fetch 2026-12-27 HTTP 200",
+        "jurisdiction_2020": "47 Vital Statistics Jurisdictions; not included Iowa, Arizona, North Carolina, Rhode Island, and Washington, D.C.",
+        "jurisdiction_2021": "50 Vital Statistics Jurisdictions; not included Rhode Island, Washington, D.C.",
+        "jurisdiction_2022_forward": "52 Vital Statistics Jurisdictions; includes 50 states, New York City, and Washington, D.C.",
+        "pmr_faq": "PMRs are computed when the population at risk of death for a specific occupation is not known; a PMR greater than 100 indicates a greater proportion of deaths; PMRs may bias risk estimates toward the null; an elevated PMR does not indicate a direct causal relationship."
+      }
+    }
+  },
+  "assertions": [
+    {
+      "name": "meta_inputs_290_files",
+      "pass": true,
+      "value": 290,
+      "got": 290
+    },
+    {
+      "name": "meta_inputs_273_json",
+      "pass": true,
+      "value": 273,
+      "got": 273
+    },
+    {
+      "name": "meta_inputs_17_html",
+      "pass": true,
+      "value": 17,
+      "got": 17
+    },
+    {
+      "name": "panel_sha_pairs_2023_panel.csv",
+      "pass": true,
+      "value": "388f370702e9dcd08dea65b625c01ae678bf4ba19fda3e77af05a674ffb98e8f",
+      "got": "388f370702e9dcd08dea65b625c01ae678bf4ba19fda3e77af05a674ffb98e8f"
+    },
+    {
+      "name": "panel_rows_pairs_2023_panel.csv",
+      "pass": true,
+      "value": 1421,
+      "got": 1421
+    },
+    {
+      "name": "panel_sha_cause_2023_panel.csv",
+      "pass": true,
+      "value": "955cff5318bf8102fd01961de11d61c2090ed1f3435b8d93bb9d9708ec3c3817",
+      "got": "955cff5318bf8102fd01961de11d61c2090ed1f3435b8d93bb9d9708ec3c3817"
+    },
+    {
+      "name": "panel_rows_cause_2023_panel.csv",
+      "pass": true,
+      "value": 74,
+      "got": 74
+    },
+    {
+      "name": "panel_sha_excluded_causes_2023.csv",
+      "pass": true,
+      "value": "cb577de0f4fddf9e3672284b27fa46915496fb849e5e7d2e69b6b7dbdc8dfafd",
+      "got": "cb577de0f4fddf9e3672284b27fa46915496fb849e5e7d2e69b6b7dbdc8dfafd"
+    },
+    {
+      "name": "panel_rows_excluded_causes_2023.csv",
+      "pass": true,
+      "value": 10,
+      "got": 10
+    },
+    {
+      "name": "panel_sha_denominators_2023_panel.csv",
+      "pass": true,
+      "value": "8765dd2d0e7cc6757e15e3b30114b5116cf45cc06d2fe780e91d0a7a1d4ad818",
+      "got": "8765dd2d0e7cc6757e15e3b30114b5116cf45cc06d2fe780e91d0a7a1d4ad818"
+    },
+    {
+      "name": "panel_rows_denominators_2023_panel.csv",
+      "pass": true,
+      "value": 45,
+      "got": 45
+    },
+    {
+      "name": "panel_sha_year_selected_2020_2023.csv",
+      "pass": true,
+      "value": "2b6431068c4626407bad42b6c32d8e65223f828df05f807ebeb68544bfcd5ced",
+      "got": "2b6431068c4626407bad42b6c32d8e65223f828df05f807ebeb68544bfcd5ced"
+    },
+    {
+      "name": "panel_rows_year_selected_2020_2023.csv",
+      "pass": true,
+      "value": 30,
+      "got": 30
+    },
+    {
+      "name": "panel_sha_all_aggregate_rates_2023.csv",
+      "pass": true,
+      "value": "6c30d4c1475e037cf0984f7d4baa141a4d0cfafd3d1912fcce79c8ef09403742",
+      "got": "6c30d4c1475e037cf0984f7d4baa141a4d0cfafd3d1912fcce79c8ef09403742"
+    },
+    {
+      "name": "panel_rows_all_aggregate_rates_2023.csv",
+      "pass": true,
+      "value": 38,
+      "got": 38
+    },
+    {
+      "name": "pairs_total_1421",
+      "pass": true,
+      "value": 1421,
+      "got": 1421
+    },
+    {
+      "name": "pairs_occ_802",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "pairs_ind_619",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "cause_panel_74",
+      "pass": true,
+      "value": 74,
+      "got": 74
+    },
+    {
+      "name": "excluded_rows_10",
+      "pass": true,
+      "value": 10,
+      "got": 10
+    },
+    {
+      "name": "excluded_codes_5",
+      "pass": true,
+      "value": [
+        "022",
+        "023",
+        "037",
+        "042",
+        "045"
+      ],
+      "got": [
+        "022",
+        "023",
+        "037",
+        "042",
+        "045"
+      ]
+    },
+    {
+      "name": "denom_rows_45",
+      "pass": true,
+      "value": 45,
+      "got": 45
+    },
+    {
+      "name": "denom_occ_24",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "denom_ind_21",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "year_rows_30",
+      "pass": true,
+      "value": 30,
+      "got": 30
+    },
+    {
+      "name": "agg_rows_38",
+      "pass": true,
+      "value": 38,
+      "got": 38
+    },
+    {
+      "name": "pairs_no_skip_labels",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "occ_unique_groups_22",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ind_unique_groups_18",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "occ_n_causes_37",
+      "pass": true,
+      "value": 37,
+      "got": 37
+    },
+    {
+      "name": "ind_n_causes_37",
+      "pass": true,
+      "value": 37,
+      "got": 37
+    },
+    {
+      "name": "occ_n_pairs_802",
+      "pass": true,
+      "value": 802,
+      "got": 802
+    },
+    {
+      "name": "ind_n_pairs_619",
+      "pass": true,
+      "value": 619,
+      "got": 619
+    },
+    {
+      "name": "occ_pmr_high_224",
+      "pass": true,
+      "value": 224,
+      "got": 224
+    },
+    {
+      "name": "occ_rate_high_143",
+      "pass": true,
+      "value": 143,
+      "got": 143
+    },
+    {
+      "name": "occ_discordant_221",
+      "pass": true,
+      "value": 221,
+      "got": 221
+    },
+    {
+      "name": "occ_discordant_pct_27_56",
+      "pass": true,
+      "value": 27.56,
+      "got": 27.56
+    },
+    {
+      "name": "occ_discordant_wilson",
+      "pass": true,
+      "value": [
+        24.58,
+        30.75
+      ],
+      "got": [
+        24.58,
+        30.75
+      ]
+    },
+    {
+      "name": "ind_pmr_high_165",
+      "pass": true,
+      "value": 165,
+      "got": 165
+    },
+    {
+      "name": "ind_rate_high_138",
+      "pass": true,
+      "value": 138,
+      "got": 138
+    },
+    {
+      "name": "ind_discordant_171",
+      "pass": true,
+      "value": 171,
+      "got": 171
+    },
+    {
+      "name": "ind_discordant_pct_27_63",
+      "pass": true,
+      "value": 27.63,
+      "got": 27.63
+    },
+    {
+      "name": "ind_discordant_wilson",
+      "pass": true,
+      "value": [
+        24.25,
+        31.28
+      ],
+      "got": [
+        24.25,
+        31.28
+      ]
+    },
+    {
+      "name": "direction_sum_occupation",
+      "pass": true,
+      "value": 802,
+      "got": 802
+    },
+    {
+      "name": "direction_sum_industry",
+      "pass": true,
+      "value": 619,
+      "got": 619
+    },
+    {
+      "name": "occ_direction_counts",
+      "pass": true,
+      "value": null,
+      "got": {
+        "both_high": 73,
+        "pmr_only_high": 151,
+        "rate_only_high": 70,
+        "neither": 508
+      }
+    },
+    {
+      "name": "ind_direction_counts",
+      "pass": true,
+      "value": null,
+      "got": {
+        "both_high": 66,
+        "pmr_only_high": 99,
+        "rate_only_high": 72,
+        "neither": 382
+      }
+    },
+    {
+      "name": "occ_rho_median_0_255",
+      "pass": true,
+      "value": 0.255,
+      "got": 0.255
+    },
+    {
+      "name": "occ_rho_q1_0_130",
+      "pass": true,
+      "value": 0.13,
+      "got": 0.13
+    },
+    {
+      "name": "occ_rho_q3_0_506",
+      "pass": true,
+      "value": 0.506,
+      "got": 0.506
+    },
+    {
+      "name": "occ_rho_mean_0_298",
+      "pass": true,
+      "value": 0.298,
+      "got": 0.298
+    },
+    {
+      "name": "occ_rho_min_neg_0_255",
+      "pass": true,
+      "value": -0.255,
+      "got": -0.255
+    },
+    {
+      "name": "occ_rho_max_0_929",
+      "pass": true,
+      "value": 0.929,
+      "got": 0.929
+    },
+    {
+      "name": "ind_rho_median_0_193",
+      "pass": true,
+      "value": 0.193,
+      "got": 0.193
+    },
+    {
+      "name": "ind_rho_q1_0_043",
+      "pass": true,
+      "value": 0.043,
+      "got": 0.043
+    },
+    {
+      "name": "ind_rho_q3_0_394",
+      "pass": true,
+      "value": 0.394,
+      "got": 0.394
+    },
+    {
+      "name": "ind_rho_mean_0_200",
+      "pass": true,
+      "value": 0.2,
+      "got": 0.2
+    },
+    {
+      "name": "ind_rho_min_neg_0_605",
+      "pass": true,
+      "value": -0.605,
+      "got": -0.605
+    },
+    {
+      "name": "ind_rho_max_0_708",
+      "pass": true,
+      "value": 0.708,
+      "got": 0.708
+    },
+    {
+      "name": "occ_tau_median_0_195",
+      "pass": true,
+      "value": 0.195,
+      "got": 0.195
+    },
+    {
+      "name": "ind_tau_median_0_136",
+      "pass": true,
+      "value": 0.136,
+      "got": 0.136
+    },
+    {
+      "name": "occ_rho_negative_6",
+      "pass": true,
+      "value": 6,
+      "got": 6
+    },
+    {
+      "name": "occ_rho_lt_05_27",
+      "pass": true,
+      "value": 27,
+      "got": 27
+    },
+    {
+      "name": "occ_rho_lt_07_32",
+      "pass": true,
+      "value": 32,
+      "got": 32
+    },
+    {
+      "name": "occ_rho_ge_07_5",
+      "pass": true,
+      "value": 5,
+      "got": 5
+    },
+    {
+      "name": "ind_rho_negative_9",
+      "pass": true,
+      "value": 9,
+      "got": 9
+    },
+    {
+      "name": "ind_rho_lt_05_32",
+      "pass": true,
+      "value": 32,
+      "got": 32
+    },
+    {
+      "name": "ind_rho_lt_07_36",
+      "pass": true,
+      "value": 36,
+      "got": 36
+    },
+    {
+      "name": "ind_rho_ge_07_1",
+      "pass": true,
+      "value": 1,
+      "got": 1
+    },
+    {
+      "name": "occ_top5_mean_1_78",
+      "pass": true,
+      "value": 1.78,
+      "got": 1.78
+    },
+    {
+      "name": "occ_top5_median_1",
+      "pass": true,
+      "value": 1,
+      "got": 1.0
+    },
+    {
+      "name": "ind_top5_mean_2_14",
+      "pass": true,
+      "value": 2.14,
+      "got": 2.14
+    },
+    {
+      "name": "ind_top5_median_2",
+      "pass": true,
+      "value": 2,
+      "got": 2.0
+    },
+    {
+      "name": "occ_top10_mean_5_62",
+      "pass": true,
+      "value": 5.62,
+      "got": 5.62
+    },
+    {
+      "name": "ind_top10_mean_6_38",
+      "pass": true,
+      "value": 6.38,
+      "got": 6.38
+    },
+    {
+      "name": "occ_min_cause_040",
+      "pass": true,
+      "value": null,
+      "got": {
+        "code": "040",
+        "label": "All Other Diseases(Residual)",
+        "rho": -0.255
+      }
+    },
+    {
+      "name": "occ_max_cause_002",
+      "pass": true,
+      "value": null,
+      "got": {
+        "code": "002",
+        "label": "Assault(Homicide)",
+        "rho": 0.929
+      }
+    },
+    {
+      "name": "ind_min_cause_027",
+      "pass": true,
+      "value": null,
+      "got": {
+        "code": "027",
+        "label": "-Malignant Neoplasms Of Colon, Rectum + Anus",
+        "rho": -0.605
+      }
+    },
+    {
+      "name": "ind_max_cause_033",
+      "pass": true,
+      "value": null,
+      "got": {
+        "code": "033",
+        "label": "Motor Vehicle Accidents(Incl V092)",
+        "rho": 0.708
+      }
+    },
+    {
+      "name": "occ_rho_boot_ci",
+      "pass": true,
+      "value": [
+        0.178,
+        0.383
+      ],
+      "got": [
+        0.178,
+        0.383
+      ]
+    },
+    {
+      "name": "ind_rho_boot_ci",
+      "pass": true,
+      "value": [
+        0.101,
+        0.336
+      ],
+      "got": [
+        0.101,
+        0.336
+      ]
+    },
+    {
+      "name": "occ_p_below_05_count",
+      "pass": true,
+      "value": ">=1",
+      "got": 12
+    },
+    {
+      "name": "ind_p_below_05_count",
+      "pass": true,
+      "value": ">=1",
+      "got": 7
+    },
+    {
+      "name": "sens_A_occ_221_27_56",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "sens_A_ind_171_27_63",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "sens_B_occ_222_27_68",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 802,
+        "pmr_high": 224,
+        "rate_high": 128,
+        "discordant": 222,
+        "discordant_pct": 27.68,
+        "discordant_wilson": [
+          24.7,
+          30.88
+        ]
+      }
+    },
+    {
+      "name": "sens_B_ind_162_26_17",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 115,
+        "discordant": 162,
+        "discordant_pct": 26.17,
+        "discordant_wilson": [
+          22.86,
+          29.77
+        ]
+      }
+    },
+    {
+      "name": "sens_C_occ_321_40_02",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 802,
+        "pmr_high": 388,
+        "rate_high": 351,
+        "discordant": 321,
+        "discordant_pct": 40.02,
+        "discordant_wilson": [
+          36.69,
+          43.46
+        ]
+      }
+    },
+    {
+      "name": "sens_C_ind_277_44_75",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 619,
+        "pmr_high": 304,
+        "rate_high": 301,
+        "discordant": 277,
+        "discordant_pct": 44.75,
+        "discordant_wilson": [
+          40.88,
+          48.69
+        ]
+      }
+    },
+    {
+      "name": "sens_D_occ_305_38_03",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 802,
+        "pmr_high": 224,
+        "rate_high": 351,
+        "discordant": 305,
+        "discordant_pct": 38.03,
+        "discordant_wilson": [
+          34.73,
+          41.44
+        ]
+      }
+    },
+    {
+      "name": "sens_D_ind_262_42_33",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 301,
+        "discordant": 262,
+        "discordant_pct": 42.33,
+        "discordant_wilson": [
+          38.49,
+          46.25
+        ]
+      }
+    },
+    {
+      "name": "sens_E_occ_339_42_27",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 802,
+        "pmr_high": 388,
+        "rate_high": 143,
+        "discordant": 339,
+        "discordant_pct": 42.27,
+        "discordant_wilson": [
+          38.9,
+          45.72
+        ]
+      }
+    },
+    {
+      "name": "sens_E_ind_260_42_00",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 619,
+        "pmr_high": 304,
+        "rate_high": 138,
+        "discordant": 260,
+        "discordant_pct": 42.0,
+        "discordant_wilson": [
+          38.18,
+          45.93
+        ]
+      }
+    },
+    {
+      "name": "sens_F_ind_172_27_79",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pairs": 619,
+        "pmr_high": 165,
+        "rate_high": 137,
+        "discordant": 172,
+        "discordant_pct": 27.79,
+        "discordant_wilson": [
+          24.4,
+          31.44
+        ]
+      }
+    },
+    {
+      "name": "ex_suicide_occ_n22",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_occ_all_rate_35_5",
+      "pass": true,
+      "value": null,
+      "got": 35.5
+    },
+    {
+      "name": "ex_suicide_computer_pmr170_rate40_4_ranks",
+      "pass": true,
+      "value": null,
+      "got": {
+        "pmr": 170.0,
+        "pmr_lo": 162.0,
+        "pmr_hi": 177.0,
+        "pmr_rank": 2,
+        "rate": 40.4,
+        "rate_lo": 21.2,
+        "rate_hi": 59.6,
+        "rate_rank": 7,
+        "pmr_high": true,
+        "rate_high": false,
+        "discordant": true,
+        "direction": "pmr_only_high",
+        "condition_deaths": 1041
+      }
+    },
+    {
+      "name": "ex_suicide_arch_pmr170_rate82_4_ranks",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_construction_rate105_3_rank1",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_install_rate104_2_rank2",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_occ_discordant_8",
+      "pass": true,
+      "value": 8,
+      "got": 8
+    },
+    {
+      "name": "ex_neoplasm_legal_pmr115_rank1_rate493_5_rank22",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_neoplasm_all_rate_965_9",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_other_install_pmr88_rank21_rate1951_9_rank3",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_other_all_rate_1023_5",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_colorectal_n17_realestate_pmr113_rank3_rate38_4_rank17",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_colorectal_all_rate_76_9",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_ind_utilities_pmr149_rate100_6",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_ind_mining_rate112_0_rank1",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "ex_suicide_ind_construction_pmr112_rate80_9",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "045_pmr_empty_all_four_years",
+      "pass": true,
+      "value": null,
+      "got": {
+        "2020": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2021": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2022": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2023": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "all_occupations_rate_2023": 46.1,
+        "all_occupations_rate_lo_2023": 45.5,
+        "all_occupations_rate_hi_2023": 46.7,
+        "all_occupations_rate_deaths_2023": 76578,
+        "pmr_page_no_records": true
+      }
+    },
+    {
+      "name": "045_rate_present_all_four_years",
+      "pass": true,
+      "value": null,
+      "got": {
+        "2020": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2021": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2022": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "2023": {
+          "O_pmr_groups": 0,
+          "I_pmr_groups": 0,
+          "O_rate_groups": 23,
+          "I_rate_groups": 20
+        },
+        "all_occupations_rate_2023": 46.1,
+        "all_occupations_rate_lo_2023": 45.5,
+        "all_occupations_rate_hi_2023": 46.7,
+        "all_occupations_rate_deaths_2023": 76578,
+        "pmr_page_no_records": true
+      }
+    },
+    {
+      "name": "045_all_occupations_rate_46_1",
+      "pass": true,
+      "value": null,
+      "got": {
+        "v": 46.1,
+        "lo": 45.5,
+        "hi": 46.7
+      }
+    },
+    {
+      "name": "045_pmr_page_no_records",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "045_all_occupations_deaths_76578",
+      "pass": true,
+      "value": 76578,
+      "got": 76578
+    },
+    {
+      "name": "mech_occ_020_n22_rho0_811",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_groups": 22,
+        "spearman_log_implied_vs_allcause_ratio": 0.811,
+        "p_value": 5e-06,
+        "median_abs_log_difference": 0.242,
+        "mean_abs_log_difference": 0.262,
+        "sign_agreement_pct": 90.91
+      }
+    },
+    {
+      "name": "mech_occ_020_p_0_000005",
+      "pass": true,
+      "value": 5e-06,
+      "got": 5e-06
+    },
+    {
+      "name": "mech_ind_020_n18_rho0_775",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_groups": 18,
+        "spearman_log_implied_vs_allcause_ratio": 0.775,
+        "p_value": 0.000158,
+        "median_abs_log_difference": 0.164,
+        "mean_abs_log_difference": 0.212,
+        "sign_agreement_pct": 83.33
+      }
+    },
+    {
+      "name": "mech_ind_020_p_0_000158",
+      "pass": true,
+      "value": 0.000158,
+      "got": 0.000158
+    },
+    {
+      "name": "mech_occ_021_rho0_684",
+      "pass": true,
+      "value": 0.684,
+      "got": {
+        "n_groups": 22,
+        "spearman_log_implied_vs_allcause_ratio": 0.684,
+        "p_value": 0.00045,
+        "median_abs_log_difference": 0.265,
+        "mean_abs_log_difference": 0.348,
+        "sign_agreement_pct": 72.73
+      }
+    },
+    {
+      "name": "mech_occ_040_rho0_596",
+      "pass": true,
+      "value": 0.596,
+      "got": {
+        "n_groups": 22,
+        "spearman_log_implied_vs_allcause_ratio": 0.596,
+        "p_value": 0.003441,
+        "median_abs_log_difference": 0.298,
+        "mean_abs_log_difference": 0.379,
+        "sign_agreement_pct": 72.73
+      }
+    },
+    {
+      "name": "mech_crude_vs_pub_rho0_559_median26_45",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_groups": 22,
+        "spearman": 0.559,
+        "median_abs_difference_points": 26.45,
+        "min_published_minus_crude": -65.9,
+        "max_published_minus_crude": 57.3,
+        "computer_crude_pmr": 212.9,
+        "computer_published_pmr": 170.0
+      }
+    },
+    {
+      "name": "mech_computer_crude_212_9_vs_170",
+      "pass": true,
+      "value": null,
+      "got": {
+        "layer": "occupation",
+        "group": "Computer and Mathematical",
+        "has_rate_counterpart": true,
+        "is_all_aggregate": false,
+        "is_military": false,
+        "is_housewife": false,
+        "total_deaths_2023": 29935,
+        "condition_deaths_020": 1041,
+        "population": 6600547,
+        "crude_all_cause_per_100k": 453.5,
+        "published_pmr_020": 170.0,
+        "published_rate_020": 40.4,
+        "implied_factor": 1.494,
+        "expected_allcause_ratio": 3.14,
+        "crude_pmr_020_from_counts": 212.9
+      }
+    },
+    {
+      "name": "special_groups_occ_pmr_only_2",
+      "pass": true,
+      "value": 2,
+      "got": [
+        "NIOSH NCHS Military",
+        "NIOSH NCHS Other--Housewife"
+      ]
+    },
+    {
+      "name": "special_groups_ind_pmr_only_3",
+      "pass": true,
+      "value": 3,
+      "got": [
+        "Administrative, Support, Waste Management, and Remediation Services",
+        "Management Of Companies and Enterprises",
+        "NIOSH NCHS Military"
+      ]
+    },
+    {
+      "name": "special_groups_occ_rate_only_1",
+      "pass": true,
+      "value": null,
+      "got": [
+        "All Occupations"
+      ]
+    },
+    {
+      "name": "special_groups_ind_rate_only_2",
+      "pass": true,
+      "value": 2,
+      "got": [
+        "All Industries",
+        "Management, Administrative, and Waste Services"
+      ]
+    },
+    {
+      "name": "special_groups_primary_excludes_all",
+      "pass": true,
+      "value": 0,
+      "got": 0
+    },
+    {
+      "name": "special_groups_occ_above_max_2_causes",
+      "pass": true,
+      "value": 2,
+      "got": {
+        "occupation": 2,
+        "industry": 2
+      }
+    },
+    {
+      "name": "special_groups_ind_above_max_2_causes",
+      "pass": true,
+      "value": 2,
+      "got": {
+        "occupation": 2,
+        "industry": 2
+      }
+    },
+    {
+      "name": "special_groups_details_4",
+      "pass": true,
+      "value": 4,
+      "got": [
+        {
+          "layer": "occupation",
+          "cause_code": "015",
+          "cause_label": "-Cerebrovascular Diseases",
+          "special_group": "NIOSH NCHS Other--Housewife",
+          "special_pmr": 114.0,
+          "civilian_max": 111.0
+        },
+        {
+          "layer": "occupation",
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 212.0,
+          "civilian_max": 170.0
+        },
+        {
+          "layer": "industry",
+          "cause_code": "020",
+          "cause_label": "Intentional Self-Harm(Suicide)(5Years+)",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 203.0,
+          "civilian_max": 149.0
+        },
+        {
+          "layer": "industry",
+          "cause_code": "029",
+          "cause_label": "-Malignant Neoplasms Of Urinary Tract",
+          "special_group": "NIOSH NCHS Military",
+          "special_pmr": 128.0,
+          "civilian_max": 122.0
+        }
+      ]
+    },
+    {
+      "name": "R3_occ_leaf_34_736_196_26_63",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_causes": 34,
+        "n_pairs": 736,
+        "n_pmr_high": 198,
+        "n_rate_high": 134,
+        "n_discordant": 196,
+        "discordant_pct": 26.63,
+        "discordant_wilson": [
+          23.56,
+          29.94
+        ],
+        "direction": {
+          "both_high": 68,
+          "pmr_only_high": 130,
+          "rate_only_high": 66,
+          "neither": 472
+        },
+        "rho_median": 0.254,
+        "rho_q1": 0.132,
+        "rho_q3": 0.51,
+        "rho_mean": 0.305,
+        "rho_min": -0.255,
+        "rho_max": 0.929,
+        "rho_negative": 5,
+        "rho_ge_0_7": 5
+      }
+    },
+    {
+      "name": "R3_ind_leaf_34_568_151_26_58",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_causes": 34,
+        "n_pairs": 568,
+        "n_pmr_high": 145,
+        "n_rate_high": 126,
+        "n_discordant": 151,
+        "discordant_pct": 26.58,
+        "discordant_wilson": [
+          23.12,
+          30.37
+        ],
+        "direction": {
+          "both_high": 60,
+          "pmr_only_high": 85,
+          "rate_only_high": 66,
+          "neither": 357
+        },
+        "rho_median": 0.205,
+        "rho_q1": 0.073,
+        "rho_q3": 0.407,
+        "rho_mean": 0.216,
+        "rho_min": -0.605,
+        "rho_max": 0.708,
+        "rho_negative": 7,
+        "rho_ge_0_7": 1
+      }
+    },
+    {
+      "name": "R3_occ_leaf_rho_median_0_254",
+      "pass": true,
+      "value": 0.2535,
+      "got": 0.254
+    },
+    {
+      "name": "R3_ind_leaf_rho_median_0_205",
+      "pass": true,
+      "value": 0.205,
+      "got": 0.205
+    },
+    {
+      "name": "R3_occ_leaf_dir",
+      "pass": true,
+      "value": null,
+      "got": {
+        "both_high": 68,
+        "pmr_only_high": 130,
+        "rate_only_high": 66,
+        "neither": 472
+      }
+    },
+    {
+      "name": "R3_ind_leaf_dir",
+      "pass": true,
+      "value": null,
+      "got": {
+        "both_high": 60,
+        "pmr_only_high": 85,
+        "rate_only_high": 66,
+        "neither": 357
+      }
+    },
+    {
+      "name": "R4_occ_rate_lt50_203_51_25_12",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 203,
+        "n_pmr_high": 62,
+        "n_rate_high": 33,
+        "n_discordant": 51,
+        "discordant_pct": 25.12,
+        "discordant_wilson": [
+          19.66,
+          31.51
+        ],
+        "complement_pairs": 599,
+        "complement_discordant": 170,
+        "complement_discordant_pct": 28.38,
+        "cause_subset_n_ge8": 7,
+        "cause_subset_rho_median": 0.576,
+        "cause_subset_rho_min": 0.214
+      }
+    },
+    {
+      "name": "R4_ind_rate_lt50_231_64_27_71",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 231,
+        "n_pmr_high": 79,
+        "n_rate_high": 43,
+        "n_discordant": 64,
+        "discordant_pct": 27.71,
+        "discordant_wilson": [
+          22.33,
+          33.81
+        ],
+        "complement_pairs": 388,
+        "complement_discordant": 107,
+        "complement_discordant_pct": 27.58,
+        "cause_subset_n_ge8": 10,
+        "cause_subset_rho_median": 0.237,
+        "cause_subset_rho_min": -0.849
+      }
+    },
+    {
+      "name": "R4_occ_pmr_lt50_756_215_28_44",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 756,
+        "n_pmr_high": 221,
+        "n_rate_high": 140,
+        "n_discordant": 215,
+        "discordant_pct": 28.44,
+        "discordant_wilson": [
+          25.34,
+          31.76
+        ],
+        "complement_pairs": 46,
+        "complement_discordant": 6,
+        "complement_discordant_pct": 13.04,
+        "cause_subset_n_ge8": 36,
+        "cause_subset_rho_median": 0.242,
+        "cause_subset_rho_min": -0.255
+      }
+    },
+    {
+      "name": "R4_ind_pmr_lt50_584_169_28_94",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 584,
+        "n_pmr_high": 164,
+        "n_rate_high": 137,
+        "n_discordant": 169,
+        "discordant_pct": 28.94,
+        "discordant_wilson": [
+          25.41,
+          32.74
+        ],
+        "complement_pairs": 35,
+        "complement_discordant": 2,
+        "complement_discordant_pct": 5.71,
+        "cause_subset_n_ge8": 36,
+        "cause_subset_rho_median": 0.189,
+        "cause_subset_rho_min": -0.66
+      }
+    },
+    {
+      "name": "R4_occ_cond50_66_33_50",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 66,
+        "n_discordant": 33,
+        "discordant_pct": 50.0,
+        "by_cause": {
+          "020": {
+            "n": 22,
+            "discordant": 8
+          },
+          "021": {
+            "n": 22,
+            "discordant": 14
+          },
+          "040": {
+            "n": 22,
+            "discordant": 11
+          }
+        },
+        "causes_with_condition_deaths": [
+          "020",
+          "021",
+          "040"
+        ]
+      }
+    },
+    {
+      "name": "R4_occ_cond50_by_cause",
+      "pass": true,
+      "value": null,
+      "got": {
+        "020": {
+          "n": 22,
+          "discordant": 8
+        },
+        "021": {
+          "n": 22,
+          "discordant": 14
+        },
+        "040": {
+          "n": 22,
+          "discordant": 11
+        }
+      }
+    },
+    {
+      "name": "R4_ind_cond50_18_5_27_78",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_pairs": 18,
+        "n_discordant": 5,
+        "discordant_pct": 27.78,
+        "by_cause": {
+          "020": {
+            "n": 18,
+            "discordant": 5
+          }
+        },
+        "causes_with_condition_deaths": [
+          "020"
+        ]
+      }
+    },
+    {
+      "name": "R4_causes_with_condition_deaths_occ",
+      "pass": true,
+      "value": null,
+      "got": [
+        "020",
+        "021",
+        "040"
+      ]
+    },
+    {
+      "name": "R4_causes_with_condition_deaths_ind",
+      "pass": true,
+      "value": null,
+      "got": [
+        "020"
+      ]
+    },
+    {
+      "name": "R4_occ_highinfo_rho_median_0_576",
+      "pass": true,
+      "value": 0.576,
+      "got": 0.576
+    },
+    {
+      "name": "R4_ind_highinfo_rho_median_0_238",
+      "pass": true,
+      "value": 0.2375,
+      "got": 0.237
+    },
+    {
+      "name": "R5_matched18_pop_158781762",
+      "pass": true,
+      "value": 158781762,
+      "got": 158781762
+    },
+    {
+      "name": "R5_matched18_tot_2016170",
+      "pass": true,
+      "value": 2016170,
+      "got": 2016170
+    },
+    {
+      "name": "R5_matched18_crude_1269_8",
+      "pass": true,
+      "value": 1269.77,
+      "got": 1269.774
+    },
+    {
+      "name": "R5_matched18_mech_rho0_775",
+      "pass": true,
+      "value": 0.775,
+      "got": 0.775
+    },
+    {
+      "name": "R6_007_rates",
+      "pass": true,
+      "value": null,
+      "got": [
+        553.1,
+        569.2,
+        316.5,
+        86.7
+      ]
+    },
+    {
+      "name": "R6_045_rates",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_020_rates",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_002_rates",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_033_rates",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_039_rates",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_pooled_rate_all_zero",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "R6_pooled_pmr_24_except_045",
+      "pass": true,
+      "value": null,
+      "got": {
+        "007": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "045": {
+          "O_pmr_groups": 0,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 0,
+          "I_rate_groups": 0
+        },
+        "020": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "002": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "033": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        },
+        "039": {
+          "O_pmr_groups": 24,
+          "O_rate_groups": 0,
+          "I_pmr_groups": 21,
+          "I_rate_groups": 0
+        }
+      }
+    },
+    {
+      "name": "R6_2022_rate_groups_suppressed",
+      "pass": true,
+      "value": null,
+      "got": {
+        "007": 21,
+        "045": 23,
+        "020": 23,
+        "002": 22,
+        "033": 23,
+        "039": 22
+      }
+    },
+    {
+      "name": "R7_38_causes_median0_3_max6_1",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_causes": 38,
+        "median_abs_diff": 0.3,
+        "mean_abs_diff": 0.97,
+        "max_abs_diff": 6.1,
+        "max_diff_cause": "009",
+        "ci_overlap_count": 36,
+        "non_overlapping": [
+          {
+            "cause_code": "002",
+            "cause_label": "Assault(Homicide)",
+            "all_occupations_rate": 9.9,
+            "all_industries_rate": 9.4,
+            "abs_diff": 0.5
+          },
+          {
+            "cause_code": "045",
+            "cause_label": "Drug Overdose",
+            "all_occupations_rate": 46.1,
+            "all_industries_rate": 44.7,
+            "abs_diff": 1.4
+          }
+        ],
+        "pearson_r": 1.0,
+        "spearman_rho": 1.0
+      }
+    },
+    {
+      "name": "R7_mean_0_97",
+      "pass": true,
+      "value": 0.97,
+      "got": 0.97
+    },
+    {
+      "name": "R7_ci_overlap_36",
+      "pass": true,
+      "value": 36,
+      "got": 36
+    },
+    {
+      "name": "R7_non_overlap_002_045",
+      "pass": true,
+      "value": [
+        "002",
+        "045"
+      ],
+      "got": [
+        {
+          "cause_code": "002",
+          "cause_label": "Assault(Homicide)",
+          "all_occupations_rate": 9.9,
+          "all_industries_rate": 9.4,
+          "abs_diff": 0.5
+        },
+        {
+          "cause_code": "045",
+          "cause_label": "Drug Overdose",
+          "all_occupations_rate": 46.1,
+          "all_industries_rate": 44.7,
+          "abs_diff": 1.4
+        }
+      ]
+    },
+    {
+      "name": "R7_pearson_1_0",
+      "pass": true,
+      "value": null,
+      "got": 1.0
+    },
+    {
+      "name": "R7_spearman_1_0",
+      "pass": true,
+      "value": 1.0,
+      "got": 1.0
+    },
+    {
+      "name": "ext_page_quote_pmr_definition",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "ext_page_quote_rate_definition",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "ext_page_quote_cps_denominator",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "ext_page_quote_coverage_statement",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "ext_page_quote_suppression_statement",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "ext_page_quote_age_groups_18_24_to_75_90",
+      "pass": true,
+      "value": true,
+      "got": true
+    },
+    {
+      "name": "closure_occ_pmr_total_2368072",
+      "pass": true,
+      "value": 2368072,
+      "got": 2368072
+    },
+    {
+      "name": "closure_ind_pmr_total_2116628",
+      "pass": true,
+      "value": 2116628,
+      "got": 2116628
+    },
+    {
+      "name": "closure_diff_251444",
+      "pass": true,
+      "value": 251444,
+      "got": 251444
+    },
+    {
+      "name": "closure_occ_pop_166316260",
+      "pass": true,
+      "value": 166316260,
+      "got": 166316260
+    },
+    {
+      "name": "closure_ind_pop_anomaly_91383454",
+      "pass": true,
+      "value": 91383454,
+      "got": 91383454
+    },
+    {
+      "name": "closure_occ_suicide_deaths_38689",
+      "pass": true,
+      "value": 38689,
+      "got": 38689
+    },
+    {
+      "name": "closure_ind_suicide_38356_military979",
+      "pass": true,
+      "value": 979,
+      "got": 979
+    },
+    {
+      "name": "closure_ind_military_total_30238",
+      "pass": true,
+      "value": 30238,
+      "got": 30238
+    },
+    {
+      "name": "closure_rows_24_23_21_20",
+      "pass": true,
+      "value": [
+        24,
+        23,
+        21,
+        20
+      ],
+      "got": {
+        "occ_pmr_total_deaths": 2368072,
+        "ind_pmr_total_deaths": 2116628,
+        "occ_minus_ind_pmr_total": 251444,
+        "occ_rate_all_pop": 166316260,
+        "occ_rate_group_pop_sum": 166316260,
+        "ind_rate_all_pop": 257699707,
+        "ind_rate_group_pop_sum": 166316253,
+        "ind_rate_pop_gap": 91383454,
+        "occ_rate_all_suicide_deaths": 38689,
+        "occ_rate_group_suicide_deaths": 38689,
+        "ind_rate_all_suicide_deaths": 38356,
+        "ind_rate_group_suicide_deaths": 38356,
+        "ind_pmr_suicide_deaths_with_military": 39335,
+        "ind_military_suicide_deaths": 979,
+        "ind_pmr_minus_rate_suicide_gap": 979,
+        "occ_all_occupations_suicide_rate": 35.5,
+        "ind_all_industries_suicide_rate": 35.4,
+        "ind_pmr_military_total_deaths": 30238,
+        "industry_housewife_absent": true,
+        "occ_pmr_rows": 24,
+        "occ_rate_rows": 23,
+        "ind_pmr_rows": 21,
+        "ind_rate_rows": 20
+      }
+    },
+    {
+      "name": "closure_ind_housewife_absent",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "stage1_check_status_PASS",
+      "pass": true,
+      "value": "PASS",
+      "got": "PASS"
+    },
+    {
+      "name": "stage1_check_74_assertions",
+      "pass": true,
+      "value": 74,
+      "got": 74
+    },
+    {
+      "name": "stage1_occ_values_match",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_causes": 37,
+        "n_pairs": 802,
+        "n_pmr_high": 224,
+        "n_rate_high": 143,
+        "n_discordant": 221,
+        "discordant_pct": 27.56,
+        "spearman_median": 0.255
+      }
+    },
+    {
+      "name": "stage1_ind_values_match",
+      "pass": true,
+      "value": null,
+      "got": {
+        "n_causes": 37,
+        "n_pairs": 619,
+        "n_pmr_high": 165,
+        "n_rate_high": 138,
+        "n_discordant": 171,
+        "discordant_pct": 27.63,
+        "spearman_median": 0.193
+      }
+    },
+    {
+      "name": "stage2_matches_stage1_occ",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "stage2_matches_stage1_ind",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "refetch_6_of_6_equal",
+      "pass": true,
+      "value": null,
+      "got": {
+        "queries_total": 6,
+        "queries_fetch_ok": 6,
+        "queries_series_equal": 6,
+        "all_equal": true,
+        "files": [
+          "noms_O_pmr_020_2023.json",
+          "noms_O_rate_020_2023.json",
+          "noms_I_pmr_021_2023.json",
+          "noms_I_rate_027_2023.json",
+          "noms_O_rate_045_2023.json",
+          "noms_O_pmr_039_2020.json"
+        ]
+      }
+    },
+    {
+      "name": "background_anchor_tanksley_fact",
+      "pass": true,
+      "value": null,
+      "got": null
+    },
+    {
+      "name": "background_anchor_billock_fact",
+      "pass": true,
+      "value": null,
+      "got": null
+    }
+  ],
+  "assertions_total": 192,
+  "assertions_failed": 0,
+  "status": "PASS"
+}

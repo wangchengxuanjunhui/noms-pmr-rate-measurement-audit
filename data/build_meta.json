@@ -1,0 +1,1654 @@
+{
+  "task": "B-21",
+  "stage": 2,
+  "candidate": "美国 NOMS 2020-2023 职业死亡 PMR 与年龄调整死亡率分歧测量审计",
+  "access_date": "2026-12-27",
+  "source": "NIOSH Worker Health Charts NOMS (Cause of Death, NOMS 2020-2023), noms-cod chart API",
+  "endpoint": "https://wwwn.cdc.gov/NIOSH-WHC/chart/noms-cod/illness",
+  "cache_dir": "论文流水线\\_src\\round020_noms\\_cache",
+  "inputs": {
+    "n_files": 290,
+    "n_json": 273,
+    "n_html": 17,
+    "fingerprints": [
+      {
+        "file": "noms_I_pmr_001_2023.json",
+        "bytes": 5699,
+        "sha256": "0cc70078341a325ec73da6318d2caad983ae5cb75710d088cdce66305e97d582"
+      },
+      {
+        "file": "noms_I_pmr_002_2020.json",
+        "bytes": 5407,
+        "sha256": "aec26a5026e8d563eca2f06a7ced6c1965a6c2731f85f2acb759a7898c1d5453"
+      },
+      {
+        "file": "noms_I_pmr_002_2020_2022.json",
+        "bytes": 5691,
+        "sha256": "9a524b86521b27dabc26d81e30103fa09a00622b95ef34d8b78f93ae2febd628"
+      },
+      {
+        "file": "noms_I_pmr_002_2021.json",
+        "bytes": 5400,
+        "sha256": "1fa0f1dde11003ebb265d06f96880f150b477d635f6e51d946586262c2c9df2d"
+      },
+      {
+        "file": "noms_I_pmr_002_2022.json",
+        "bytes": 5406,
+        "sha256": "4c68803d823bf956279795d4f835efef6344e5ce95487d7ebff81678fdcf524a"
+      },
+      {
+        "file": "noms_I_pmr_002_2023.json",
+        "bytes": 5405,
+        "sha256": "12c9907a9eb81ee3d7bbc712859d2e38b70643eb1d5848a735245225ac29d64d"
+      },
+      {
+        "file": "noms_I_pmr_004_2023.json",
+        "bytes": 5712,
+        "sha256": "43b09e93795da754d8ebd9b9ebb2d8c947152f870b152b28d57c6ddd95d6ab64"
+      },
+      {
+        "file": "noms_I_pmr_005_2023.json",
+        "bytes": 5702,
+        "sha256": "31c20a299ff7292947bcce4119fb46629795f4377da4ef26ace1552263e46683"
+      },
+      {
+        "file": "noms_I_pmr_006_2023.json",
+        "bytes": 5417,
+        "sha256": "588e35e46f102c5696b9edfe9ab3969a8adb1f8fba2833a724b902b54f0e02ec"
+      },
+      {
+        "file": "noms_I_pmr_007_2020.json",
+        "bytes": 5693,
+        "sha256": "79efc47cd7794bbe3564962e5817d42c3f32887ce130e5d46d6d93bdcea14025"
+      },
+      {
+        "file": "noms_I_pmr_007_2020_2022.json",
+        "bytes": 5701,
+        "sha256": "f50bdf3e3d991d2ea84b81e29f7acb5ba1c18788ed4586dcc44055e9401d299d"
+      },
+      {
+        "file": "noms_I_pmr_007_2021.json",
+        "bytes": 5706,
+        "sha256": "e77624f7af072333eed65988bc88489575e76ab58e36a2071f14577d08e3cafa"
+      },
+      {
+        "file": "noms_I_pmr_007_2022.json",
+        "bytes": 5701,
+        "sha256": "ac7b1c5cadcec01db3b1ef937917ce26bb1a2a1d2035f5fdf8b6fece2e419f9f"
+      },
+      {
+        "file": "noms_I_pmr_007_2023.json",
+        "bytes": 5701,
+        "sha256": "cf60d4ae7dee1e006a4ef11a178b3c06e9d1d9cb088320aaa7cc1e3dc3b69aab"
+      },
+      {
+        "file": "noms_I_pmr_008_2023.json",
+        "bytes": 5710,
+        "sha256": "9f3a998003f6928c9c213cb51b25de6fd027907dac3c30178205632030a73c8e"
+      },
+      {
+        "file": "noms_I_pmr_009_2023.json",
+        "bytes": 5712,
+        "sha256": "978448efa81c0d0b1a991424e143e342d106319951e3d58c0b43521a4b9770f0"
+      },
+      {
+        "file": "noms_I_pmr_010_2023.json",
+        "bytes": 5715,
+        "sha256": "a64d624d6fbc6fb6215badb483fc769076c10489a6bb0af5a9d8e7c109247953"
+      },
+      {
+        "file": "noms_I_pmr_011_2023.json",
+        "bytes": 5709,
+        "sha256": "06b2569c073ef34e37951b255bdf95c3aba77435444d5fbb95acff9b09b6b3e6"
+      },
+      {
+        "file": "noms_I_pmr_012_2023.json",
+        "bytes": 5718,
+        "sha256": "066c406595d79f9afba7197718d628864e3fa03b339760898dfd1a36db6a6e55"
+      },
+      {
+        "file": "noms_I_pmr_013_2023.json",
+        "bytes": 5708,
+        "sha256": "5fe7a29b1181457c5028e32b9c10aeef720ff7d425cdc92f7605333c7d1cab2f"
+      },
+      {
+        "file": "noms_I_pmr_014_2023.json",
+        "bytes": 5708,
+        "sha256": "992d64ab8ba347635492332e9a17ea2aabbb5bc8cbfe1f72a306021389971d62"
+      },
+      {
+        "file": "noms_I_pmr_015_2023.json",
+        "bytes": 5694,
+        "sha256": "4936fb7ad70dc670620b3d6208aa6ca6323ec85f508d08e4cb7ed1174257b35d"
+      },
+      {
+        "file": "noms_I_pmr_016_2023.json",
+        "bytes": 5417,
+        "sha256": "e7a4be4444ca8f30885c3caf5881bbfb3720e557187eb78cd7ffb0c0be6520e5"
+      },
+      {
+        "file": "noms_I_pmr_017_2023.json",
+        "bytes": 5706,
+        "sha256": "0920aa7302f01a431caf3e527c964d6b54ffd1d722fe101e0f8ec71102f46227"
+      },
+      {
+        "file": "noms_I_pmr_018_2023.json",
+        "bytes": 5410,
+        "sha256": "cb398c701eaa2c8016df5b496d0f29cace2d7765f1d2f1171a3e40256451d9ea"
+      },
+      {
+        "file": "noms_I_pmr_019_2023.json",
+        "bytes": 5703,
+        "sha256": "1dbf6ab47a0c7a937cf083ce1243dcc58a74dd27aa84af2effc63adcf57f3688"
+      },
+      {
+        "file": "noms_I_pmr_020_2020.json",
+        "bytes": 5717,
+        "sha256": "ef766f72fd3a7d1c4a2c09782992a95b91d379cc780a01e18c18e7ea297a723f"
+      },
+      {
+        "file": "noms_I_pmr_020_2020_2022.json",
+        "bytes": 5721,
+        "sha256": "f31c193448f1cde04c984b99e75692be243f47c55b81093809ea0749afe00294"
+      },
+      {
+        "file": "noms_I_pmr_020_2021.json",
+        "bytes": 5715,
+        "sha256": "3cf67135b2e9aba956b0238503ed145b7d7aaad6dec51a67d824d865303666f0"
+      },
+      {
+        "file": "noms_I_pmr_020_2022.json",
+        "bytes": 5720,
+        "sha256": "563bcc8793c80b0f8e2e3cdc0d3d822e185e13f72c4b91f2ee1b66381d873b3c"
+      },
+      {
+        "file": "noms_I_pmr_020_2023.html",
+        "bytes": 247951,
+        "sha256": "2ae791bf08bde8dc5ed232b30ebc6cf766540b82a253b81f3e97983e505faa85"
+      },
+      {
+        "file": "noms_I_pmr_020_2023.json",
+        "bytes": 5720,
+        "sha256": "72f5e35121e3957d64038d93025a259bdeab1ad46fdc6a3775a598a8f01e4ee0"
+      },
+      {
+        "file": "noms_I_pmr_021_2020_2022.json",
+        "bytes": 5708,
+        "sha256": "a9c757d1923dffcf77486aa04dd42066f7cb5bb3ab8ef19aa295c73361b8d11d"
+      },
+      {
+        "file": "noms_I_pmr_021_2023.json",
+        "bytes": 5706,
+        "sha256": "81d624374441b00a441ae42f3fcfce7db5ce8684c685420eadbbb23591682ccf"
+      },
+      {
+        "file": "noms_I_pmr_022_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_023_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_024_2023.json",
+        "bytes": 5702,
+        "sha256": "255dd13e0bfa2d86d8c807e68841c55d385f1953b2b38eb972066c10e4d6f7fe"
+      },
+      {
+        "file": "noms_I_pmr_025_2023.json",
+        "bytes": 5703,
+        "sha256": "734d0fd3fcb2d4fad9b02569bc091526b0aa8ce93393791d1d1f58a55f1db30c"
+      },
+      {
+        "file": "noms_I_pmr_026_2023.json",
+        "bytes": 5417,
+        "sha256": "8074781369c9abe2492de95b04cff92cbcf95d6a96ca049341b97c9bb96f1f15"
+      },
+      {
+        "file": "noms_I_pmr_027_2023.json",
+        "bytes": 5708,
+        "sha256": "857622bdaadbe7ec7aadc67cd1e2f1b6355f8105eec49d4a4a52f4023e072214"
+      },
+      {
+        "file": "noms_I_pmr_028_2023.json",
+        "bytes": 5706,
+        "sha256": "4d9c91a0f2dbe9398b463637f5352e5d86c38d62b83040a64f9c4765751f6c57"
+      },
+      {
+        "file": "noms_I_pmr_029_2023.json",
+        "bytes": 5716,
+        "sha256": "99c05e14e018e5b9bf829415c94f3391b52504a2e2113d10c2147c4439df4109"
+      },
+      {
+        "file": "noms_I_pmr_030_2023.json",
+        "bytes": 5708,
+        "sha256": "200476ed8d82f31278b40daa12de7f7e7c5e76c43d4edf1ee0b106b063c430eb"
+      },
+      {
+        "file": "noms_I_pmr_031_2023.json",
+        "bytes": 5710,
+        "sha256": "add86a709517a934ae0d85fa17b7aa5f242871e1edaf4e10fd4e3b976fd9fb4b"
+      },
+      {
+        "file": "noms_I_pmr_032_2023.json",
+        "bytes": 5715,
+        "sha256": "bca268d0d5317cd5f769b27f05614673b33183a559a015fb807fa404558350fd"
+      },
+      {
+        "file": "noms_I_pmr_033_2020.json",
+        "bytes": 5703,
+        "sha256": "926b6dc9a22457a89878212b2743d250ba4910423d69edea3885e2c35bf8f0ee"
+      },
+      {
+        "file": "noms_I_pmr_033_2020_2022.json",
+        "bytes": 5703,
+        "sha256": "d9ac53f461cfcedf479a74f3f6c90f5266825cc5d08093839a2ad1b1626de127"
+      },
+      {
+        "file": "noms_I_pmr_033_2021.json",
+        "bytes": 5702,
+        "sha256": "8991f03a3945daa21472cf6e478c8b24350ab66521922969935e7a51aa5f52bd"
+      },
+      {
+        "file": "noms_I_pmr_033_2022.json",
+        "bytes": 5702,
+        "sha256": "d9707241a140f4fbb489cb86ea57ce8f07cf21d7da6e3d97bef4f99adb051b73"
+      },
+      {
+        "file": "noms_I_pmr_033_2023.json",
+        "bytes": 5701,
+        "sha256": "531aa7cb548cce6d41a93adbb452826aff1b7a4dd5357560771aabb50ef55603"
+      },
+      {
+        "file": "noms_I_pmr_034_2023.json",
+        "bytes": 5704,
+        "sha256": "bd6df08cadc2b7d75ae218b7fdf6d7d5efef12b2da21371e39c6d6082793234b"
+      },
+      {
+        "file": "noms_I_pmr_035_2023.json",
+        "bytes": 5414,
+        "sha256": "bc50855c18c070df38ffd803284d59f0de860784740c359fb6ba23dec8c33208"
+      },
+      {
+        "file": "noms_I_pmr_036_2023.json",
+        "bytes": 5702,
+        "sha256": "10787c00101406a86ab7e2ac356322069a4d267c893251f58f5da3e6cd618c11"
+      },
+      {
+        "file": "noms_I_pmr_037_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_038_2023.json",
+        "bytes": 3677,
+        "sha256": "0ee151865fb89d5c606e8503804e8a212a5cf1ec4de0814a33c49acb2639880a"
+      },
+      {
+        "file": "noms_I_pmr_039_2020.json",
+        "bytes": 5693,
+        "sha256": "7fc0e40afe227bb633a27bf9a408815a7d740781d23b49104b1d200f138a5a4f"
+      },
+      {
+        "file": "noms_I_pmr_039_2020_2022.json",
+        "bytes": 5687,
+        "sha256": "e0a054e07025ffdfb9caf6716bcc5fbce755f252850492ba01015c43c3cddf4d"
+      },
+      {
+        "file": "noms_I_pmr_039_2021.json",
+        "bytes": 5687,
+        "sha256": "82a51f4e21fd26c05d4bac89f202adc203e867430c3433050dd1920c263ee5f0"
+      },
+      {
+        "file": "noms_I_pmr_039_2022.json",
+        "bytes": 5688,
+        "sha256": "ff6d565b7cd74ac21d95c18d5e310436ee999109fd2b4ca9cdb6ee622fcb82ec"
+      },
+      {
+        "file": "noms_I_pmr_039_2023.json",
+        "bytes": 5689,
+        "sha256": "731a464a53f6531cba6c9e9fb9dc0521ad0503f0a234a7758c48aaafa2f21d51"
+      },
+      {
+        "file": "noms_I_pmr_040_2020_2022.json",
+        "bytes": 5701,
+        "sha256": "a610863f37b17763c35de6e374de044203033ca0194300a479f5098439887abf"
+      },
+      {
+        "file": "noms_I_pmr_040_2023.json",
+        "bytes": 5703,
+        "sha256": "6c613e088e5c5723f86abba7e2ea401264ac2ea3a36a39980ab5fefaa0bbcf4d"
+      },
+      {
+        "file": "noms_I_pmr_041_2023.json",
+        "bytes": 5407,
+        "sha256": "eb817f3c839bd952d484d96b000b40e4147f20c344deee832a8056102b791091"
+      },
+      {
+        "file": "noms_I_pmr_042_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_045_2020.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_045_2020_2022.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_045_2021.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_045_2022.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_pmr_045_2023.html",
+        "bytes": 231796,
+        "sha256": "3bf4ce74883455a77c0aa71832a7b5bf90fab6e4518054381326a02dc424f0bd"
+      },
+      {
+        "file": "noms_I_pmr_045_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_I_rate_001_2023.json",
+        "bytes": 5081,
+        "sha256": "a9263c31cc53ebfd7693d2069a4f88cecc8f788e6afb11de7318520aa6e4db65"
+      },
+      {
+        "file": "noms_I_rate_002_2020.json",
+        "bytes": 5454,
+        "sha256": "5b607fad17a3dc0a1f584a94722486845ba0d3c9e94fbd5a77e1c21fc630794a"
+      },
+      {
+        "file": "noms_I_rate_002_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_002_2021.json",
+        "bytes": 5452,
+        "sha256": "45b914ff1a57ed9bc5d96b49c4aec06618bf815b8776276719e8012b9a1e81d0"
+      },
+      {
+        "file": "noms_I_rate_002_2022.json",
+        "bytes": 5454,
+        "sha256": "89a8c9c797daaaf806c6897eed98e3ec0379d41e4cec47f9332ee1fc0cacb665"
+      },
+      {
+        "file": "noms_I_rate_002_2023.json",
+        "bytes": 5447,
+        "sha256": "dc4ed35bf143b63162075a2cba809c46a6472bc27079390ff0258241590b4188"
+      },
+      {
+        "file": "noms_I_rate_004_2023.json",
+        "bytes": 5500,
+        "sha256": "abc709319eb5b29c9d2ca6537c22d428c21214122f7a6d32efbbbea649a7d2d6"
+      },
+      {
+        "file": "noms_I_rate_005_2023.json",
+        "bytes": 5327,
+        "sha256": "155c650cbde752e42d2b85e1e2de81cbf47111a152961ad17182c9658519ab6f"
+      },
+      {
+        "file": "noms_I_rate_006_2023.json",
+        "bytes": 4947,
+        "sha256": "b67bec5585b2cde9115978f5f83ee9c51438dca18690eb766031c148a6eb5b0e"
+      },
+      {
+        "file": "noms_I_rate_007_2020.json",
+        "bytes": 5106,
+        "sha256": "9b021c63041cf8fd717de1c3e7c2e5c202392411ee08e8e7def7008ace63d80b"
+      },
+      {
+        "file": "noms_I_rate_007_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_007_2021.json",
+        "bytes": 5582,
+        "sha256": "e8876ba37f1597bd9bc9c1ddc71c46212bee96200a452a716b77f3397dfad5d2"
+      },
+      {
+        "file": "noms_I_rate_007_2022.json",
+        "bytes": 5085,
+        "sha256": "8101c2366b1ba82ed3dd00ec6135c3fdbb35dfbe71067589bff9dd2949ecbdbe"
+      },
+      {
+        "file": "noms_I_rate_007_2023.json",
+        "bytes": 5051,
+        "sha256": "9559333cedaa8eca4f34156220388c057842786d051d79d548701c6c7cdda95f"
+      },
+      {
+        "file": "noms_I_rate_008_2023.json",
+        "bytes": 5304,
+        "sha256": "0a79935f2c33da0ec15677c21fb0269e1707cd840a226774d3257de406fc4a19"
+      },
+      {
+        "file": "noms_I_rate_009_2023.json",
+        "bytes": 5395,
+        "sha256": "e869603a81bbb1a219bc5710d7b81cd2df977939813cd2fe894c392acde58235"
+      },
+      {
+        "file": "noms_I_rate_010_2023.json",
+        "bytes": 5379,
+        "sha256": "6358c63124f93ca3985764f9466d3b5120a2a43d69878366cbede83d124b5142"
+      },
+      {
+        "file": "noms_I_rate_011_2023.json",
+        "bytes": 5299,
+        "sha256": "bd2ef1f0c902b882a674f19665761ea68b9975bff9cfb8ff391ec9e4df6d2c81"
+      },
+      {
+        "file": "noms_I_rate_012_2023.json",
+        "bytes": 5349,
+        "sha256": "c3c04cd0e79318f3e532455ae172b061f891468b807c27e52fecb8aea1b57163"
+      },
+      {
+        "file": "noms_I_rate_013_2023.json",
+        "bytes": 5343,
+        "sha256": "e2dad50c8ef5a624c62b21ec044a07223755900e9c180fcc957c9b0d9bfdee88"
+      },
+      {
+        "file": "noms_I_rate_014_2023.json",
+        "bytes": 5036,
+        "sha256": "337a9b92dc24225df94dccedd1c50839d79f1a705c8ef60d2723430d70d8b7f8"
+      },
+      {
+        "file": "noms_I_rate_015_2023.json",
+        "bytes": 5089,
+        "sha256": "b932388a7f5893635227e48f4e912c0dc7d9f3e57ca001bfc5eb45bd1a52810e"
+      },
+      {
+        "file": "noms_I_rate_016_2023.json",
+        "bytes": 4967,
+        "sha256": "512406b025a6716c4a7d306946ceea663264946ef678218c7e328181ca13c4b3"
+      },
+      {
+        "file": "noms_I_rate_017_2023.json",
+        "bytes": 5256,
+        "sha256": "c78ff895809753221123b700200d1c7338bbc708ff055937bbe930b1addcfcb5"
+      },
+      {
+        "file": "noms_I_rate_018_2023.json",
+        "bytes": 4949,
+        "sha256": "2d6de4c7127c89583cc4f0193237326b8ec51e75cfb79942b702e52c60f17e5d"
+      },
+      {
+        "file": "noms_I_rate_019_2023.json",
+        "bytes": 5027,
+        "sha256": "4f61d7315b57b418eb80d8881ba57091314ab35728e7f842adaf6cb3516cebeb"
+      },
+      {
+        "file": "noms_I_rate_020_2020.json",
+        "bytes": 5027,
+        "sha256": "7fe46faa35d2fc2f08c206ceb255e0ea38bcba290bba6bae2023c69ff7dabae3"
+      },
+      {
+        "file": "noms_I_rate_020_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_020_2021.json",
+        "bytes": 5487,
+        "sha256": "9e5d631c2351f12322a6b2fd2a0feffed078cf4587646b7770847618fbf7e9a3"
+      },
+      {
+        "file": "noms_I_rate_020_2022.json",
+        "bytes": 5266,
+        "sha256": "b81728b7761ac6e60888e5d454e3cafa6460841710a0a7e3bdb38b7c69fe9be9"
+      },
+      {
+        "file": "noms_I_rate_020_2023.html",
+        "bytes": 247543,
+        "sha256": "3d3b4a5715ea9f5ec38a130bf81663cacd773ebb7f17251d291577d82f70e0ee"
+      },
+      {
+        "file": "noms_I_rate_020_2023.json",
+        "bytes": 5497,
+        "sha256": "b60a78b2e6ea226bf0d3123190431ee4a1feb7e5654880fa54d16f5765a7625e"
+      },
+      {
+        "file": "noms_I_rate_021_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_021_2023.json",
+        "bytes": 5363,
+        "sha256": "4ba3177353e3a5adf3bdfb731725123ea5fd67cef091c91574602ca1c7a30e9a"
+      },
+      {
+        "file": "noms_I_rate_022_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_023_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_024_2023.json",
+        "bytes": 5265,
+        "sha256": "d8e2598afc788cd16ef581270cd5c19f2af5afd73242f8ffb322b7b3a70e1d31"
+      },
+      {
+        "file": "noms_I_rate_025_2023.json",
+        "bytes": 5282,
+        "sha256": "732fe49536d3de0f658c256e4d31e802f2784565da71d2cc7b58b478b679a7c5"
+      },
+      {
+        "file": "noms_I_rate_026_2023.json",
+        "bytes": 5244,
+        "sha256": "1a6d00b70e4dbe9b906cda7ea29b2136bf98bad412364f46f501c2f13cb9c454"
+      },
+      {
+        "file": "noms_I_rate_027_2023.json",
+        "bytes": 5290,
+        "sha256": "86f360a438ca0e77c9ff966fb89ace34549df629fc126593758d0ff7d4f2f0da"
+      },
+      {
+        "file": "noms_I_rate_028_2023.json",
+        "bytes": 5332,
+        "sha256": "a5023e9529fef15d2b1ee086f634ba0d99a058a02cf59f82f927e332f2881215"
+      },
+      {
+        "file": "noms_I_rate_029_2023.json",
+        "bytes": 5282,
+        "sha256": "ec090112f641f5c8747806931c9ec3e4b47f43bc8506c16ca083363602f5b342"
+      },
+      {
+        "file": "noms_I_rate_030_2023.json",
+        "bytes": 5262,
+        "sha256": "e550c945841f6f4db4aca144b541851b3293db9663aa8743e1a00ba9b531324d"
+      },
+      {
+        "file": "noms_I_rate_031_2023.json",
+        "bytes": 5282,
+        "sha256": "ec090112f641f5c8747806931c9ec3e4b47f43bc8506c16ca083363602f5b342"
+      },
+      {
+        "file": "noms_I_rate_032_2023.json",
+        "bytes": 5331,
+        "sha256": "58cf4884daf6af17973bf3ccd7821485040ba317103987da97a050340682c508"
+      },
+      {
+        "file": "noms_I_rate_033_2020.json",
+        "bytes": 5019,
+        "sha256": "78aee1d239a6faa3401e40726aeb1cab665af4c99cc709e39474fb5a77b3b2df"
+      },
+      {
+        "file": "noms_I_rate_033_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_033_2021.json",
+        "bytes": 5496,
+        "sha256": "5823ba3fa0edde1c19abfceebb49e41761266a4014e14b7d77a6f8c3486d3d02"
+      },
+      {
+        "file": "noms_I_rate_033_2022.json",
+        "bytes": 5256,
+        "sha256": "d632c398d6d5b9c71e6bbcebe168fd51b0654fc5c51de284ca14f4fd0d8e26f2"
+      },
+      {
+        "file": "noms_I_rate_033_2023.json",
+        "bytes": 5498,
+        "sha256": "b9812b831aeb935e88cab39b6423f8d117561dcd457d0b6e42762b87b1e25b8e"
+      },
+      {
+        "file": "noms_I_rate_034_2023.json",
+        "bytes": 5047,
+        "sha256": "2590ea5dcc2790dd23212f9baf7750219eee3810b84c8b9409e1410faaa1acfa"
+      },
+      {
+        "file": "noms_I_rate_035_2023.json",
+        "bytes": 4966,
+        "sha256": "5fd675abab3306735734365f8969d0f63b3316712fb86f019a2b0d4367480e3c"
+      },
+      {
+        "file": "noms_I_rate_036_2023.json",
+        "bytes": 5028,
+        "sha256": "69a70ada2649320ab1ab1939925ea39891952133c568ff0eb809762cfac319d4"
+      },
+      {
+        "file": "noms_I_rate_037_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_038_2023.json",
+        "bytes": 3913,
+        "sha256": "1d6a8ec05930edb8ed7d2ce34598f766f96e6602aea68d0085af39adba312656"
+      },
+      {
+        "file": "noms_I_rate_039_2020.json",
+        "bytes": 5080,
+        "sha256": "cf5737f1b2a98a6995627b9b0bbcfb5db498d3134860663b9065d6072dd71a72"
+      },
+      {
+        "file": "noms_I_rate_039_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_039_2021.json",
+        "bytes": 5548,
+        "sha256": "d4683f215b6b4ebf68e25b297a6191eb92e70bc220ac040586c978862c5447fc"
+      },
+      {
+        "file": "noms_I_rate_039_2022.json",
+        "bytes": 5090,
+        "sha256": "7b21f236dd8e30c1beb457dbf9e25a8430565b871f5ba38236c5213b59d0c047"
+      },
+      {
+        "file": "noms_I_rate_039_2023.json",
+        "bytes": 5557,
+        "sha256": "4627b643291a3cc3e9c20487302856e45d69ea38a230bfb6afd52e0a8cc8960b"
+      },
+      {
+        "file": "noms_I_rate_040_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_040_2023.json",
+        "bytes": 5382,
+        "sha256": "27c5b09b960bf21690ca1302f2b0b22d7d9096d25312d4a7a58ba0de97dd404e"
+      },
+      {
+        "file": "noms_I_rate_041_2023.json",
+        "bytes": 5422,
+        "sha256": "e3acb8adece2eeecc2cc8ab4dd269286872b500f1584b3c74aaa7228ada81940"
+      },
+      {
+        "file": "noms_I_rate_042_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_045_2020.json",
+        "bytes": 5488,
+        "sha256": "869ab9d7f585a109dc5832ee1bc3c6a8e59f75cf684fd97099f01d03bad8260c"
+      },
+      {
+        "file": "noms_I_rate_045_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_I_rate_045_2021.json",
+        "bytes": 5495,
+        "sha256": "04c86010c85625f286c58fc34ac97565eebf5ee988cbb85d70d199ef2e792066"
+      },
+      {
+        "file": "noms_I_rate_045_2022.json",
+        "bytes": 5502,
+        "sha256": "75e7a1dd244506a831b4c526bc0ed10c03e2e5110b3167735cb56c7cd682eac9"
+      },
+      {
+        "file": "noms_I_rate_045_2023.html",
+        "bytes": 247444,
+        "sha256": "80b1b92c79cba64e294ef8bfa7f2575ebd195c1bfc8f6453d704f397226a562b"
+      },
+      {
+        "file": "noms_I_rate_045_2023.json",
+        "bytes": 5503,
+        "sha256": "c2cecf57d6c2531ab7afd7940f5a6795427ba508bd108e2809d441d87f914a61"
+      },
+      {
+        "file": "noms_O_pmr_001_2023.json",
+        "bytes": 6528,
+        "sha256": "55d0d09c8868c35b61b9da2599255ce6f8fed7f02b70c0e9f4927dbfd6ff3fc3"
+      },
+      {
+        "file": "noms_O_pmr_002_2020.json",
+        "bytes": 6514,
+        "sha256": "9b70bc4ec47cc5c6b44c071cbf1e2015c0b262193201009a86ea3a5b8b6cf9f3"
+      },
+      {
+        "file": "noms_O_pmr_002_2020_2022.json",
+        "bytes": 6514,
+        "sha256": "b28a984a9307b0a3fe205dd40964c509c7f5b65e08305084a5c87ebeab724625"
+      },
+      {
+        "file": "noms_O_pmr_002_2021.json",
+        "bytes": 6512,
+        "sha256": "64161ecc347f3ed768a983a84b92eb77317213415edb3295859371f2af8575a6"
+      },
+      {
+        "file": "noms_O_pmr_002_2022.json",
+        "bytes": 6515,
+        "sha256": "26c2be6e82ef39beda66f27f603cc393e7a53a4f3435c16fef6825bd0c4bb059"
+      },
+      {
+        "file": "noms_O_pmr_002_2023.json",
+        "bytes": 6515,
+        "sha256": "796917152411bca32fc63cbb5c72ddc34607de66fcce18527dcafe710a59232a"
+      },
+      {
+        "file": "noms_O_pmr_004_2023.json",
+        "bytes": 6535,
+        "sha256": "2acbf5da8f534f5944baff921ae2b51d8aa4a85d356af073f2b20dfa3a1ce9d3"
+      },
+      {
+        "file": "noms_O_pmr_005_2023.json",
+        "bytes": 6534,
+        "sha256": "2d67f7ade8bbad4352f54add4b498bc88fa73700c2299a31c2b8b6829d8fbeba"
+      },
+      {
+        "file": "noms_O_pmr_006_2023.json",
+        "bytes": 6543,
+        "sha256": "cce97ac0d7dcec08c17e6ed0c4376e0b21df2d66be04091f3440022b857d1370"
+      },
+      {
+        "file": "noms_O_pmr_007_2020.json",
+        "bytes": 6526,
+        "sha256": "2492f14e76e047e4c35aaa1a69c97bf376beca8e5a5967c442992c6cdfe93dff"
+      },
+      {
+        "file": "noms_O_pmr_007_2020_2022.json",
+        "bytes": 6526,
+        "sha256": "8360ec9b593e17eaeb214a45fc0c1f2ac3b90211fb1febb20c72d46bb6822ea2"
+      },
+      {
+        "file": "noms_O_pmr_007_2021.json",
+        "bytes": 6529,
+        "sha256": "25079be94f25fc6d04ceaf1a198c0b4a8e73f3805ce79ecd37df87855bcf5e2e"
+      },
+      {
+        "file": "noms_O_pmr_007_2022.json",
+        "bytes": 6530,
+        "sha256": "db11765bd7563134aea5b6c1647cb181980f06330d98aad489c0fa07a1fda48f"
+      },
+      {
+        "file": "noms_O_pmr_007_2023.json",
+        "bytes": 6537,
+        "sha256": "19afe16d0f087b18225c45e1da0c5c099b34dfa44bc39747b0a02f6143725626"
+      },
+      {
+        "file": "noms_O_pmr_008_2023.json",
+        "bytes": 6534,
+        "sha256": "457f015c27f345f1edd8303e2c9ba668556bc2dd750596f268d37a4146416168"
+      },
+      {
+        "file": "noms_O_pmr_009_2023.json",
+        "bytes": 6533,
+        "sha256": "22cc4bb47e24d01d483d53be1722f323af60399f4cb8ae31332258547e2974b0"
+      },
+      {
+        "file": "noms_O_pmr_010_2023.json",
+        "bytes": 6534,
+        "sha256": "ba1463902b26dcda0d5a6a32a8a445b1b7b030e1cd3e1db2016b7a3d02dfe2b0"
+      },
+      {
+        "file": "noms_O_pmr_011_2023.json",
+        "bytes": 6534,
+        "sha256": "0673e5758ed3ed382fcb9f072851fce2baf82c92eb3d60d9bfa26167e8980aab"
+      },
+      {
+        "file": "noms_O_pmr_012_2023.json",
+        "bytes": 6541,
+        "sha256": "9745a63d701f760f3f789aea88c483ebbde4afe74962c247e3be06c5757092de"
+      },
+      {
+        "file": "noms_O_pmr_013_2023.json",
+        "bytes": 6528,
+        "sha256": "1d04305ec0692ec23b4d1f4fa3c7252f06b1674ef824a7bf7884144417d78547"
+      },
+      {
+        "file": "noms_O_pmr_014_2023.json",
+        "bytes": 6535,
+        "sha256": "3afecb81f3e8d229b6dc8299862ef20b198ce0a1437b1447a218927e0f5f93dc"
+      },
+      {
+        "file": "noms_O_pmr_015_2023.json",
+        "bytes": 6529,
+        "sha256": "a632d012bdb9643b84521318d44bd627470245ffb923e24a015c8a82719a3424"
+      },
+      {
+        "file": "noms_O_pmr_016_2023.json",
+        "bytes": 6535,
+        "sha256": "00275d49c080bc3c6b5d6da1da5a992edd2cb582fee1a013ca736a8ca1c1ef14"
+      },
+      {
+        "file": "noms_O_pmr_017_2023.json",
+        "bytes": 6536,
+        "sha256": "ce91f695977ceb87888bade38b89fc64fbec3a54404aaca002da7ae433fc07a5"
+      },
+      {
+        "file": "noms_O_pmr_018_2023.json",
+        "bytes": 6532,
+        "sha256": "b24163a13914f077bb68a543ad4fed7bd5405d3a4648ce71e5b40dbf0d0d9c00"
+      },
+      {
+        "file": "noms_O_pmr_019_2023.json",
+        "bytes": 6532,
+        "sha256": "5d68d37603da62402f2d283b117514ca472d1b1fdc6dc580ffd1a02bc4ecb454"
+      },
+      {
+        "file": "noms_O_pmr_020_2020.json",
+        "bytes": 6540,
+        "sha256": "3d7fc7a7bdd7074d82ca37a27c2009981b5773264a04ec297c40ae59ef409167"
+      },
+      {
+        "file": "noms_O_pmr_020_2020_2022.json",
+        "bytes": 6540,
+        "sha256": "87d3adf2821b41a430b3df126e1f953418e3da0d47fd83c354f0fcd19d16601a"
+      },
+      {
+        "file": "noms_O_pmr_020_2021.json",
+        "bytes": 6542,
+        "sha256": "1ef90911edf9abb2198739a1ee5acfb94018e34c26f02be87abc67e28782b1dd"
+      },
+      {
+        "file": "noms_O_pmr_020_2022.json",
+        "bytes": 6540,
+        "sha256": "1b53dd13482860b0bb7b0669d5d0c5ce35978673f43d3c91338fbeca0494d788"
+      },
+      {
+        "file": "noms_O_pmr_020_2023.json",
+        "bytes": 6542,
+        "sha256": "a13877923be19f54ed61ccb08bc2d1c9625b30561b03895ca8cc5657f1017110"
+      },
+      {
+        "file": "noms_O_pmr_021_2020_2022.json",
+        "bytes": 6538,
+        "sha256": "e2e1347d321cc5ba4fb231dd1ce3ddd2d3b5c9424c2ef009c30c23c13fa09b32"
+      },
+      {
+        "file": "noms_O_pmr_021_2023.json",
+        "bytes": 6540,
+        "sha256": "0601a762aac7cddcb767ec56bf346afabe7664535456a6f001f5588d2dd34f29"
+      },
+      {
+        "file": "noms_O_pmr_022_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_023_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_024_2023.json",
+        "bytes": 6520,
+        "sha256": "27caff09f42a34ea004c2175e2c7612c8f1e49754f283c13aaab8c877f9616dd"
+      },
+      {
+        "file": "noms_O_pmr_025_2023.json",
+        "bytes": 6538,
+        "sha256": "9354eb26364a85608a5a3cd45947eb2ba8c797bcca4ac80e3bb38866acd9b625"
+      },
+      {
+        "file": "noms_O_pmr_026_2023.json",
+        "bytes": 6539,
+        "sha256": "ce24b2535816e632f4d80f4ff42e1e2be3022a93ed2b4cae24348d0082ad8a07"
+      },
+      {
+        "file": "noms_O_pmr_027_2023.json",
+        "bytes": 6535,
+        "sha256": "ea25b6ba2a2cfdf6cf67acae4a8d32477f878e4860a1ec80d423219552e8a71a"
+      },
+      {
+        "file": "noms_O_pmr_028_2023.json",
+        "bytes": 6531,
+        "sha256": "97054d564f4fbc290f74e7cbe453e516e2a1c433578d83af4b5ae42af04ad2ab"
+      },
+      {
+        "file": "noms_O_pmr_029_2023.json",
+        "bytes": 6544,
+        "sha256": "5876db67fcf703c653a22c540605ab1aee0d658529e89825c1bc79f0a15d1ec3"
+      },
+      {
+        "file": "noms_O_pmr_030_2023.json",
+        "bytes": 6536,
+        "sha256": "c5e051908da2c2a1fc734e85aa805babd2d27d669ef474e641d2480aad8899bd"
+      },
+      {
+        "file": "noms_O_pmr_031_2023.json",
+        "bytes": 6539,
+        "sha256": "a8eff8f90d18bb1805dfa4eb82851a7ccd75a20f5ae720e16a79db336f969dc1"
+      },
+      {
+        "file": "noms_O_pmr_032_2023.json",
+        "bytes": 6543,
+        "sha256": "079413889ca7a9d70f6f7f1758a91a90afe44328f9b841cb31bbadc67193c432"
+      },
+      {
+        "file": "noms_O_pmr_033_2020.json",
+        "bytes": 6525,
+        "sha256": "0395689c9d12614e9fe161231d8a160ba648749f1fff981c99439c679d48e15b"
+      },
+      {
+        "file": "noms_O_pmr_033_2020_2022.json",
+        "bytes": 6528,
+        "sha256": "781d9ee05dc6e7830923b76cad456ea82d00a43ff652b25cf432a1ecdc4d3011"
+      },
+      {
+        "file": "noms_O_pmr_033_2021.json",
+        "bytes": 6525,
+        "sha256": "6f684850f9de812c6d27adf75f6d8984ab86893c1fb7f612fa6a1fddce4e210c"
+      },
+      {
+        "file": "noms_O_pmr_033_2022.json",
+        "bytes": 6529,
+        "sha256": "56ea0d0e49d6762d6ea50ea2c87486fe1dcf2b35e5c712ecfd4e14fa9fe45d27"
+      },
+      {
+        "file": "noms_O_pmr_033_2023.json",
+        "bytes": 6525,
+        "sha256": "887369c6f242c0898e59c41baa4296c71d78dfb56c1ea22277b8129d990ae5a1"
+      },
+      {
+        "file": "noms_O_pmr_034_2023.json",
+        "bytes": 6531,
+        "sha256": "006b1d69349ca98270a9c47e69abd1ef53199bf2ac09576153853f24b7f118ef"
+      },
+      {
+        "file": "noms_O_pmr_035_2023.json",
+        "bytes": 6535,
+        "sha256": "b1c1dd5f42a0698d49702f13b8a8aa1349630386135149ab6f50019b527b637c"
+      },
+      {
+        "file": "noms_O_pmr_036_2023.json",
+        "bytes": 6539,
+        "sha256": "837efa7854aaaed7ba9743b59eae15cf20441419bf30f13a4e4028245754a258"
+      },
+      {
+        "file": "noms_O_pmr_037_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_038_2023.json",
+        "bytes": 4426,
+        "sha256": "bd0eb329c226f821f786317c4ba14ad77dc4e228914906d1087ab9b3472b5bf1"
+      },
+      {
+        "file": "noms_O_pmr_039_2020.json",
+        "bytes": 6521,
+        "sha256": "4bb4d960aa913d8c195452b030bf7d9ae23fb03de51625564aed63f8bb6797e9"
+      },
+      {
+        "file": "noms_O_pmr_039_2020_2022.json",
+        "bytes": 6518,
+        "sha256": "af647538c360a8249934d06fc30e713bef0194218a98bfccc749887e012eb625"
+      },
+      {
+        "file": "noms_O_pmr_039_2021.json",
+        "bytes": 6519,
+        "sha256": "35f491e7a38ff90caa0d8cdae976902ce37877aa2a57282a03252697e58f1868"
+      },
+      {
+        "file": "noms_O_pmr_039_2022.json",
+        "bytes": 6518,
+        "sha256": "c4662b51162af4606623830c3491a1d2127cc02e6dd4b010902e35185eea3df1"
+      },
+      {
+        "file": "noms_O_pmr_039_2023.json",
+        "bytes": 6518,
+        "sha256": "888b27183d0d593978f6e47088971a649c4e9185ab939aaa6f237f8d0746354c"
+      },
+      {
+        "file": "noms_O_pmr_040_2020_2022.json",
+        "bytes": 6544,
+        "sha256": "cbc227e46f5cb684febfa1ed67f60a98687dc43245a9bc38cf4072d96f36b3ae"
+      },
+      {
+        "file": "noms_O_pmr_040_2023.json",
+        "bytes": 6540,
+        "sha256": "b63d3cc146ecc69b12176860bfdce89ef524137ac6c5dc389379b08bd7ee6872"
+      },
+      {
+        "file": "noms_O_pmr_041_2023.json",
+        "bytes": 6526,
+        "sha256": "9b280de0ae83eb5114e5700a2722e439a482bd3f45a60e374dcb907580ff2c67"
+      },
+      {
+        "file": "noms_O_pmr_042_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_045_2020.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_045_2020_2022.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_045_2021.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_045_2022.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_pmr_045_2023.html",
+        "bytes": 231802,
+        "sha256": "a82d0293ec2fc02ba8c451810ea34c38dbb2b515596d24d0add1bb1eb5ac9ccb"
+      },
+      {
+        "file": "noms_O_pmr_045_2023.json",
+        "bytes": 135,
+        "sha256": "df69e03b53e10987c52af67cafd2475d84abddfaf830da7bc7c1e74ae37ba942"
+      },
+      {
+        "file": "noms_O_rate_001_2023.json",
+        "bytes": 6482,
+        "sha256": "424c925789fefedce15dca53ea30998ec64cbbd81460a034390f85d45be44147"
+      },
+      {
+        "file": "noms_O_rate_002_2020.json",
+        "bytes": 6362,
+        "sha256": "830523ef52ef542aee7e8771c79e1648d949e65dc8c38e51b3c8c5e8fc51d024"
+      },
+      {
+        "file": "noms_O_rate_002_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_002_2021.json",
+        "bytes": 6356,
+        "sha256": "425d703edf1b8477e3e8f1ab7b54ef8e06efd1003f4cc6a103cdfb4105e55bbd"
+      },
+      {
+        "file": "noms_O_rate_002_2022.json",
+        "bytes": 6095,
+        "sha256": "f909d00bac1809cf0392dbfd0bc1a5bc196b8f6275450073c1cd679bcf95dd9b"
+      },
+      {
+        "file": "noms_O_rate_002_2023.json",
+        "bytes": 6350,
+        "sha256": "b10e5bdcfe0ec6aad4089f168ec32fc88dfa66751e785d53351dbc206a430905"
+      },
+      {
+        "file": "noms_O_rate_004_2023.json",
+        "bytes": 6414,
+        "sha256": "75024de55322aaf917acb30bdd30e072fd7ae2f9eb7ef3161d10be5348576644"
+      },
+      {
+        "file": "noms_O_rate_005_2023.json",
+        "bytes": 6488,
+        "sha256": "eab5d3fd34158428f9a1027f87de5172a58dff7139e30f8f20f10f5dae2e2b7f"
+      },
+      {
+        "file": "noms_O_rate_006_2023.json",
+        "bytes": 6324,
+        "sha256": "0ae4cd22cca62042f51a5ff36c87aa152917038762d3139a9d31ca5530ac8f2f"
+      },
+      {
+        "file": "noms_O_rate_007_2020.json",
+        "bytes": 6510,
+        "sha256": "b6e91cc7e77b33b1ab575fda0676bf62ab5fb82f6729d282d3f083c47e338fef"
+      },
+      {
+        "file": "noms_O_rate_007_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_007_2021.json",
+        "bytes": 6516,
+        "sha256": "e1572e08d578e749f2ce937a656e4e4983f7f04c3dcc05a5ab79718a73b05700"
+      },
+      {
+        "file": "noms_O_rate_007_2022.json",
+        "bytes": 5943,
+        "sha256": "b37f56da9f7c696b0a90a574ceac803a946b4f69a768c43f4819627dc7dfacf3"
+      },
+      {
+        "file": "noms_O_rate_007_2023.json",
+        "bytes": 6433,
+        "sha256": "e0ee92c1273a1f247afb27f6920c2a54fef70859d96cb6a6a5e5c2a211251450"
+      },
+      {
+        "file": "noms_O_rate_008_2023.json",
+        "bytes": 6464,
+        "sha256": "8202ffffd61a878ff2067577cc6164181008823ab69307761ee64da6e27bfbae"
+      },
+      {
+        "file": "noms_O_rate_009_2023.json",
+        "bytes": 6584,
+        "sha256": "5598249a51c76a9e051482fdae4c5a2603fd63e65c3a3fbbd1316dbd0526240c"
+      },
+      {
+        "file": "noms_O_rate_010_2023.json",
+        "bytes": 6551,
+        "sha256": "aa73e9d6c872b027d8e3279d4dfb3f0fc9f756fd1255f5455607fdc9aa172614"
+      },
+      {
+        "file": "noms_O_rate_011_2023.json",
+        "bytes": 6465,
+        "sha256": "5f4dbf0f7b512a57bcb6401b5a955f5892d0dc21fe552aa4fe26df09f14b50ab"
+      },
+      {
+        "file": "noms_O_rate_012_2023.json",
+        "bytes": 6521,
+        "sha256": "d763185afcdbae32f2417ea26cbc49c5a8d895fa18d1012a98dc643964f69524"
+      },
+      {
+        "file": "noms_O_rate_013_2023.json",
+        "bytes": 6503,
+        "sha256": "abda7cdd3280202ed0a940b3fb2fd7337b15a4f5288ee6debaf17f8f99338a85"
+      },
+      {
+        "file": "noms_O_rate_014_2023.json",
+        "bytes": 6421,
+        "sha256": "19dbd9e9adcef708973cb91e2d7c96903500652e96f82bb136e0d824c31acb90"
+      },
+      {
+        "file": "noms_O_rate_015_2023.json",
+        "bytes": 6503,
+        "sha256": "73d2ed00b6a4cce24bc502db547e158d758828212cbdf657c0e940ae872f22cd"
+      },
+      {
+        "file": "noms_O_rate_016_2023.json",
+        "bytes": 6061,
+        "sha256": "e78c8f0a0a147608f6acfb8225c30b50504e1e3a840673daf7bf745220b98cc4"
+      },
+      {
+        "file": "noms_O_rate_017_2023.json",
+        "bytes": 6408,
+        "sha256": "2b12d05cf9615c9f7cc4d38114fb9585a120d71c911c3ef0c4a3a0e028c78185"
+      },
+      {
+        "file": "noms_O_rate_018_2023.json",
+        "bytes": 6043,
+        "sha256": "ccaa23a1ce4f72774d67b5f1eef881dc51f9366fcc685231d35172799a9a32d5"
+      },
+      {
+        "file": "noms_O_rate_019_2023.json",
+        "bytes": 6422,
+        "sha256": "af4c3d5b1286ff60ff6e13a6bbdde059748a2035465a15d9ab88803653b34785"
+      },
+      {
+        "file": "noms_O_rate_020_2020.json",
+        "bytes": 6425,
+        "sha256": "d66f5879554a0f3554279544d5dd94e0b3b4d492b4a203d7cc674c27944fd64f"
+      },
+      {
+        "file": "noms_O_rate_020_2020_2022.html",
+        "bytes": 231786,
+        "sha256": "cd7c1b69103a87073a5731f9d4646fb76e63d5cf0493eeb0527b16eec4ab3224"
+      },
+      {
+        "file": "noms_O_rate_020_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_020_2021.json",
+        "bytes": 6413,
+        "sha256": "15ed0b46899c51011498a500334d76ca2b93add6eb695b3398133c4bb962df8d"
+      },
+      {
+        "file": "noms_O_rate_020_2022.json",
+        "bytes": 6419,
+        "sha256": "180ff1fdb16f37f4b1e66b682127dc6b2c3151c1999e08fc56dcfa23a34beb37"
+      },
+      {
+        "file": "noms_O_rate_020_2023.json",
+        "bytes": 6427,
+        "sha256": "bbddb350a23ce484848a238554c21e2a69454c347b94a049b91f24c0a6a02b7d"
+      },
+      {
+        "file": "noms_O_rate_021_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_021_2023.json",
+        "bytes": 6548,
+        "sha256": "c1ba8c40c9c6008ec5bb57040b2f65e424c34abdcd440f94d61346b2b1f3793c"
+      },
+      {
+        "file": "noms_O_rate_022_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_023_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_024_2023.json",
+        "bytes": 6407,
+        "sha256": "3bec973b253db72f1544ce59a87833b2c389014192b3b8c2efc76e1be2954171"
+      },
+      {
+        "file": "noms_O_rate_025_2023.json",
+        "bytes": 6432,
+        "sha256": "3a7f92b686dc716e6c9639fd6d736e70e65f5f6c402afd07d7db9f3431a61c98"
+      },
+      {
+        "file": "noms_O_rate_026_2023.json",
+        "bytes": 6380,
+        "sha256": "7b2c8af7c3ce39510c4fe76557baf2460406a028666ff0f732bae1d7c48f2487"
+      },
+      {
+        "file": "noms_O_rate_027_2023.json",
+        "bytes": 6433,
+        "sha256": "e09e527449f40ba6012264753717612ff72a5ca154744bb560fbf7ed876435d3"
+      },
+      {
+        "file": "noms_O_rate_028_2023.json",
+        "bytes": 6485,
+        "sha256": "53284e1c88d421b4df41ebb853caa1f0723d84bf80a8be9bb2204b1d82a48d4e"
+      },
+      {
+        "file": "noms_O_rate_029_2023.json",
+        "bytes": 6435,
+        "sha256": "219e5600337faf8bbb2ab0cda3b118817cbfe31ce08ba67b625aaf13abc0823e"
+      },
+      {
+        "file": "noms_O_rate_030_2023.json",
+        "bytes": 6411,
+        "sha256": "a077ce04912f51ff61c1666fea64eb07d4243c8350efbaea774a8c0ac27ef45e"
+      },
+      {
+        "file": "noms_O_rate_031_2023.json",
+        "bytes": 6435,
+        "sha256": "219e5600337faf8bbb2ab0cda3b118817cbfe31ce08ba67b625aaf13abc0823e"
+      },
+      {
+        "file": "noms_O_rate_032_2023.json",
+        "bytes": 6502,
+        "sha256": "1f3a2726d39454625c1a49763cc7d0a4ca336eb8f018a204f9a9013ac4bff88e"
+      },
+      {
+        "file": "noms_O_rate_033_2020.json",
+        "bytes": 6405,
+        "sha256": "26caa43d9eb9a17fd6bdc2bf6e774a0c85dc1ca01eb7d2c8f08683dbc384f76c"
+      },
+      {
+        "file": "noms_O_rate_033_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_033_2021.json",
+        "bytes": 6409,
+        "sha256": "727acccef82a71fe8ee8c57bf2241925870222dd62f7f5fb2512d127e71fe113"
+      },
+      {
+        "file": "noms_O_rate_033_2022.json",
+        "bytes": 6415,
+        "sha256": "10b4e684b37762976ba6558eff770afdf97d28497ed79b2c7fd2be2369b68fc8"
+      },
+      {
+        "file": "noms_O_rate_033_2023.json",
+        "bytes": 6415,
+        "sha256": "c5ed58c65e4bb5e015857ade6ecec3bfc3f9a0355d36e7eadee9a5104ad0ac08"
+      },
+      {
+        "file": "noms_O_rate_034_2023.json",
+        "bytes": 6440,
+        "sha256": "0e7e9e233453717398e2a0576d6691f3159d8c2d9ccdd858e4160404a687cea6"
+      },
+      {
+        "file": "noms_O_rate_035_2023.json",
+        "bytes": 6067,
+        "sha256": "e233ed9a40a89d1ad0bd82b0116ce9b97ff00cf154861fa60938d233add3d926"
+      },
+      {
+        "file": "noms_O_rate_036_2023.json",
+        "bytes": 6411,
+        "sha256": "fd24bc6f84438d2cdc376639c3a8258839e59c32e5f333ca41606279bf416235"
+      },
+      {
+        "file": "noms_O_rate_037_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_038_2023.json",
+        "bytes": 3859,
+        "sha256": "22e0830b9bd978b3a2e702b4594ddeded25a7a4f22ea1ee1b98abe7e5b5a87c4"
+      },
+      {
+        "file": "noms_O_rate_039_2020.json",
+        "bytes": 6469,
+        "sha256": "680097cea0659dfcea9d039fda1fb13ae89904200f0b5cd1768ddb7e232c71d7"
+      },
+      {
+        "file": "noms_O_rate_039_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_039_2021.json",
+        "bytes": 6484,
+        "sha256": "853b8a939179699e24027ae3f7f8bba9a554452105ff95833981ad39e1079aef"
+      },
+      {
+        "file": "noms_O_rate_039_2022.json",
+        "bytes": 6224,
+        "sha256": "627ac235295a10872392b04cdf77d8771cb67d3cf8b60887afa2962c8c9bd0bb"
+      },
+      {
+        "file": "noms_O_rate_039_2023.json",
+        "bytes": 6483,
+        "sha256": "ab0ac9ca5baa6219464fb10228cd63d53cd1e7e079ce99f360e15ccbdf326e1d"
+      },
+      {
+        "file": "noms_O_rate_040_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_040_2023.json",
+        "bytes": 6551,
+        "sha256": "78d3b6f0529cde2bc99f018a3f5e579aa83537ec3be871c34da9d274bb9a4892"
+      },
+      {
+        "file": "noms_O_rate_041_2023.json",
+        "bytes": 6325,
+        "sha256": "42232cc8aee43bdf9011acd55e74fa68d330d310d6bfbb27d9ebc8a23326a5b0"
+      },
+      {
+        "file": "noms_O_rate_042_2023.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_045_2020.json",
+        "bytes": 6417,
+        "sha256": "13bd79aa8ddcf5d0bceb2b22e3f6e2bbc07c4bcf850242b6bf5ed271edb1ad63"
+      },
+      {
+        "file": "noms_O_rate_045_2020_2022.json",
+        "bytes": 136,
+        "sha256": "4382f8abced243af3e0fe43a00dd8991db3d11b6d4d181c720104be74a3dab61"
+      },
+      {
+        "file": "noms_O_rate_045_2021.json",
+        "bytes": 6419,
+        "sha256": "a764c1e09f0db99d9f9037cb9e99de987465453eeeeef0b061648012fdbcfe0e"
+      },
+      {
+        "file": "noms_O_rate_045_2022.json",
+        "bytes": 6422,
+        "sha256": "970f2138223b502a79200e72314c2b819f90c1bf5ff5eb519473d468dd6e45ce"
+      },
+      {
+        "file": "noms_O_rate_045_2023.html",
+        "bytes": 248684,
+        "sha256": "fd3f8b7bde89ba4dd19e406f623ba551043e55f9bc0eb837562054b12365ac65"
+      },
+      {
+        "file": "noms_O_rate_045_2023.json",
+        "bytes": 6407,
+        "sha256": "5fbe3b06f4390b3a3ecf428ddef4c4fe336bfaf2761640abf50095984706865b"
+      },
+      {
+        "file": "noms_about.html",
+        "bytes": 32606,
+        "sha256": "7c90c56352f66b53617fdcff2c8ed155b8f0a68160039f94feddb8baf1d2fb14"
+      },
+      {
+        "file": "noms_causes.json",
+        "bytes": 3150,
+        "sha256": "dd4e1ee1cfb7a617898c62b954c3916458ce33a6422f3b08beebfbeafcef9bbe"
+      },
+      {
+        "file": "noms_page.html",
+        "bytes": 247869,
+        "sha256": "e6d69893e402b9acbe37ca0a429cc4554a8d75733097b3d474e811cf0223452f"
+      },
+      {
+        "file": "noms_pmr_020_2023.html",
+        "bytes": 249098,
+        "sha256": "7a2dd56d64380abedb443fabdedb4bd7a2b298907a72a43f355490229a8e2678"
+      },
+      {
+        "file": "noms_pmr_021_2023.html",
+        "bytes": 249077,
+        "sha256": "c5c2c4fc63092876ae0cafa1c8586a626c3971426f514f7af0be442ebd9a2642"
+      },
+      {
+        "file": "noms_pmr_040_2023.html",
+        "bytes": 249084,
+        "sha256": "9765350168c797c0dd563f63eea136dd866da85ef69d2a14e367afa038398c66"
+      },
+      {
+        "file": "noms_rate_020_2023.html",
+        "bytes": 248788,
+        "sha256": "e1278c5db55409192e02b801234cd832eb0b35a8464787bc4f9bc04a89d20324"
+      },
+      {
+        "file": "noms_rate_021_2023.html",
+        "bytes": 248881,
+        "sha256": "93a5c3f9c6bcb8af877172d2366248d5d5f70c5b55c12d30f0fbc7f776f72652"
+      },
+      {
+        "file": "noms_rate_040_2023.html",
+        "bytes": 248889,
+        "sha256": "fd6db5b6ebd9d4172fb34694293cc26405d8e157a8fbc5aeb33dacf9bb1f8262"
+      },
+      {
+        "file": "noms_source.html",
+        "bytes": 55208,
+        "sha256": "d3ab4b2de07088593e760953ec7c751d21136c0958c94f97d8758a19871c61a2"
+      },
+      {
+        "file": "whc_faq.html",
+        "bytes": 55604,
+        "sha256": "95e42e6cd0f6da1cf18534d55a07578d155e7b68420aeb4c641ab1ba55e929a2"
+      }
+    ]
+  },
+  "constants": {
+    "skip_labels": [
+      "All Industries",
+      "All Occupations",
+      "NIOSH NCHS Military",
+      "NIOSH NCHS Other--Housewife"
+    ],
+    "all_labels": {
+      "O": "All Occupations",
+      "I": "All Industries"
+    },
+    "group_causes": [
+      "009",
+      "010",
+      "021"
+    ],
+    "selected_causes": [
+      "007",
+      "045",
+      "020",
+      "002",
+      "033",
+      "039"
+    ],
+    "min_groups_per_cause": 8
+  },
+  "panels": {
+    "pairs_2023_panel.csv": {
+      "rows": 1421,
+      "bytes": 340489,
+      "sha256": "388f370702e9dcd08dea65b625c01ae678bf4ba19fda3e77af05a674ffb98e8f",
+      "fields": [
+        "layer",
+        "cause_code",
+        "cause_label",
+        "group",
+        "pmr",
+        "pmr_lo",
+        "pmr_hi",
+        "pmr_rank",
+        "rate",
+        "rate_lo",
+        "rate_hi",
+        "rate_rank",
+        "n_groups",
+        "all_rate",
+        "all_rate_lo",
+        "all_rate_hi",
+        "pmr_high",
+        "rate_high",
+        "discordant",
+        "direction",
+        "pmr_high_strict",
+        "rate_high_strict",
+        "pmr_high_point",
+        "rate_high_point",
+        "discordant_strict",
+        "discordant_point",
+        "rate_high_alt_ref",
+        "pmr_rel_width",
+        "rate_rel_width",
+        "high_info_pmr_lt50",
+        "high_info_rate_lt50",
+        "high_info_both_lt50",
+        "is_leaf_cause",
+        "is_group_cause",
+        "condition_deaths",
+        "condition_deaths_ge50"
+      ]
+    },
+    "cause_2023_panel.csv": {
+      "rows": 74,
+      "bytes": 12095,
+      "sha256": "955cff5318bf8102fd01961de11d61c2090ed1f3435b8d93bb9d9708ec3c3817",
+      "fields": [
+        "layer",
+        "cause_code",
+        "cause_label",
+        "is_leaf_cause",
+        "is_group_cause",
+        "n_groups",
+        "spearman_rho",
+        "kendall_tau",
+        "top5_overlap",
+        "top10_overlap",
+        "n_pmr_high",
+        "n_rate_high",
+        "n_discordant",
+        "discordant_pct",
+        "n_discordant_strict",
+        "n_discordant_point",
+        "pmr_only_high",
+        "rate_only_high",
+        "both_high",
+        "neither",
+        "max_pmr_group",
+        "max_pmr_value",
+        "max_rate_group",
+        "max_rate_value"
+      ]
+    },
+    "excluded_causes_2023.csv": {
+      "rows": 10,
+      "bytes": 786,
+      "sha256": "cb577de0f4fddf9e3672284b27fa46915496fb849e5e7d2e69b6b7dbdc8dfafd",
+      "fields": [
+        "layer",
+        "cause_code",
+        "cause_label",
+        "n_pmr_groups",
+        "n_rate_groups",
+        "n_matched_groups",
+        "reason"
+      ]
+    },
+    "denominators_2023_panel.csv": {
+      "rows": 45,
+      "bytes": 5350,
+      "sha256": "8765dd2d0e7cc6757e15e3b30114b5116cf45cc06d2fe780e91d0a7a1d4ad818",
+      "fields": [
+        "layer",
+        "group",
+        "has_rate_counterpart",
+        "is_all_aggregate",
+        "is_military",
+        "is_housewife",
+        "total_deaths_2023",
+        "condition_deaths_020",
+        "population",
+        "crude_all_cause_per_100k",
+        "published_pmr_020",
+        "published_rate_020",
+        "implied_factor",
+        "expected_allcause_ratio",
+        "crude_pmr_020_from_counts"
+      ]
+    },
+    "year_selected_2020_2023.csv": {
+      "rows": 30,
+      "bytes": 2509,
+      "sha256": "2b6431068c4626407bad42b6c32d8e65223f828df05f807ebeb68544bfcd5ced",
+      "fields": [
+        "cause_code",
+        "cause_label",
+        "period",
+        "O_pmr_groups",
+        "O_rate_groups",
+        "I_pmr_groups",
+        "I_rate_groups",
+        "O_all_rate",
+        "O_all_rate_lo",
+        "O_all_rate_hi",
+        "I_all_rate",
+        "I_all_rate_lo",
+        "I_all_rate_hi"
+      ]
+    },
+    "all_aggregate_rates_2023.csv": {
+      "rows": 38,
+      "bytes": 3153,
+      "sha256": "6c30d4c1475e037cf0984f7d4baa141a4d0cfafd3d1912fcce79c8ef09403742",
+      "fields": [
+        "cause_code",
+        "cause_label",
+        "all_occupations_rate",
+        "all_occupations_lo",
+        "all_occupations_hi",
+        "all_industries_rate",
+        "all_industries_lo",
+        "all_industries_hi",
+        "abs_diff",
+        "ci_overlap"
+      ]
+    }
+  },
+  "panel_order": [
+    "pairs_2023_panel.csv",
+    "cause_2023_panel.csv",
+    "excluded_causes_2023.csv",
+    "denominators_2023_panel.csv",
+    "year_selected_2020_2023.csv",
+    "all_aggregate_rates_2023.csv"
+  ],
+  "build_script": {
+    "file": "build_stage2_noms_panels.py",
+    "bytes": 23845,
+    "sha256": "f22e255c99fd22c67cc4961ef07fa402cc470ffa62656ccaa348fc03a5f56301"
+  }
+}

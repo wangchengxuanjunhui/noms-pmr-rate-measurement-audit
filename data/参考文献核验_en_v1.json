@@ -1,0 +1,503 @@
+{
+  "date": "2026-12-27",
+  "reference_verify_summary": {
+    "total": 27,
+    "verified": 25,
+    "check": 2,
+    "not_found": 0,
+    "explanation": "25 DOI-indexed journal/report references returned VERIFIED. The two NIOSH web pages are official non-DOI sources; reference_verify matched unrelated records because no DOI exists, so they are recorded separately as official web sources with retrieval URLs and cached pages."
+  },
+  "doi_references": [
+    {
+      "doi": "10.1002/ajim.22408",
+      "status": "VERIFIED",
+      "title": "Overview of the National Occupational Mortality Surveillance (NOMS) system: Leukemia and acute myocardial infarction risk by industry and occupation in 30 US states 1985–1999, 2003–2004, and 2007",
+      "journal": "American Journal of Industrial Medicine",
+      "year": 2015,
+      "volume": "58",
+      "issue": "2",
+      "page": "123-137",
+      "authors": [
+        "Robinson Cynthia F.",
+        "Walker James T.",
+        "Sweeney Marie H.",
+        "Shen Rui",
+        "Calvert Geoffrey M.",
+        "Schumacher Pam K.",
+        "Ju Jun",
+        "Nowlin Susan"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/ajim.4700110309",
+      "status": "VERIFIED",
+      "title": "Death certificate‐based occupational mortality surveillance in the united states",
+      "journal": "American Journal of Industrial Medicine",
+      "year": 1987,
+      "volume": "11",
+      "issue": "3",
+      "page": "329-342",
+      "authors": [
+        "Dubrow Robert",
+        "Sestito John P.",
+        "Lalich Nina R.",
+        "Burnett Carol A.",
+        "Salg Joyce A."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/ajim.4700140203",
+      "status": "VERIFIED",
+      "title": "Comparison of Death Certificate Occupation and Industry Data With Lifetime Occupational Histories Obtained by Interview: Variations in the Accuracy of Death Certificate Entries",
+      "journal": "American Journal of Industrial Medicine",
+      "year": 1988,
+      "volume": "14",
+      "issue": "2",
+      "page": "121-136",
+      "authors": [
+        "Schade William J.",
+        "Swanson G. Marie"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1093/oxfordjournals.aje.a112895",
+      "status": "VERIFIED",
+      "title": "COMPARISON OF THE PROPORTIONATE MORTALITY RATIO AND STANDARDIZED MORTALITY RATIO RISK MEASURES",
+      "journal": "American Journal of Epidemiology",
+      "year": 1980,
+      "volume": "111",
+      "issue": "3",
+      "page": "263-269",
+      "authors": [
+        "DECOUFLÉ PIERRE",
+        "THOMAS TERRY L.",
+        "PICKLE LINDA W."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1093/oxfordjournals.aje.a113161",
+      "status": "VERIFIED",
+      "title": "AN ALTERNATIVE TO THE PROPORTIONATE MORTALITY RATIO",
+      "journal": "American Journal of Epidemiology",
+      "year": 1981,
+      "volume": "114",
+      "issue": "1",
+      "page": "144-148",
+      "authors": [
+        "MIETTINEN OLLI S.",
+        "WANG JUNG-DER"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/ajim.4700140312",
+      "status": "VERIFIED",
+      "title": "Mortality odds ratio, proportionate mortality ratio, and healthy worker effect",
+      "journal": "American Journal of Industrial Medicine",
+      "year": 1988,
+      "volume": "14",
+      "issue": "3",
+      "page": "345-353",
+      "authors": [
+        "Stewart Walter",
+        "Hunting Katherine"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/sim.4780020404",
+      "status": "VERIFIED",
+      "title": "Methods for age‐adjustment of rates",
+      "journal": "Statistics in Medicine",
+      "year": 1983,
+      "volume": "2",
+      "issue": "4",
+      "page": "455-466",
+      "authors": [
+        "Inskip Hazel",
+        "Beral Valerie",
+        "Fraser Patricia",
+        "Haskey John"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1097/00001648-199403000-00009",
+      "status": "VERIFIED",
+      "title": "The Evolving Concept of the Healthy Worker Survivor Effect",
+      "journal": "Epidemiology",
+      "year": 1994,
+      "volume": "5",
+      "issue": "2",
+      "page": "189-196",
+      "authors": [
+        "Arrighi H. Michael",
+        "Hertz-Picciotto Irva"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1097/JOM.0000000000002435",
+      "status": "VERIFIED",
+      "title": "Occupational Differences in Deaths of Despair in the United States, Using Data From the Using the National Occupational Mortality Surveillance System",
+      "journal": "Journal of Occupational &amp; Environmental Medicine",
+      "year": 2021,
+      "volume": "64",
+      "issue": "4",
+      "page": "356-360",
+      "authors": [
+        "Rayhall Cherish",
+        "Hawkins Devan"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1108/PIJPSM-09-2019-0157",
+      "status": "VERIFIED",
+      "title": "Law enforcement worker suicide: an updated national assessment",
+      "journal": "Policing: An International Journal",
+      "year": 2020,
+      "volume": "44",
+      "issue": "1",
+      "page": "18-31",
+      "authors": [
+        "Violanti John M.",
+        "Steege Andrea"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1016/j.lana.2025.101270",
+      "status": "VERIFIED",
+      "title": "Mortality among law enforcement officers in the United States: a population-wide analysis of the National Occupational Mortality Surveillance data, 2020–2023",
+      "journal": "The Lancet Regional Health - Americas",
+      "year": 2025,
+      "volume": "52",
+      "issue": null,
+      "page": "101270",
+      "authors": [
+        "Tanksley Peter T.",
+        "Barnes J.C.",
+        "Blair J. Pete",
+        "Martaindale M. Hunter"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1016/j.jsr.2025.10.025",
+      "status": "VERIFIED",
+      "title": "Mortality of American Indian and Alaska Native workers by occupation and industry, 2020–2022",
+      "journal": "Journal of Safety Research",
+      "year": 2025,
+      "volume": "95",
+      "issue": null,
+      "page": "455-467",
+      "authors": [
+        "Wingate Kaitlin C.",
+        "McCanlies Erin",
+        "Steege Andrea L.",
+        "Sieber W. Karl",
+        "Dalsey Elizabeth"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.15620/cdc:120292",
+      "status": "VERIFIED",
+      "title": "COVID-19 Mortality by Usual Occupation and Industry: 46 States and New York City, United States, 2020",
+      "journal": "",
+      "year": 2022,
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "authors": [
+        "Billock Rachael",
+        "Steege Andrea",
+        "Miniño Arialdi"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.15620/cdc:128631",
+      "status": "VERIFIED",
+      "title": "Drug Overdose Mortality by Usual Occupation and Industry: 46 States and New York City, United States, 2020",
+      "journal": "",
+      "year": 2023,
+      "volume": null,
+      "issue": null,
+      "page": null,
+      "authors": [
+        "Billock Rachael",
+        "Steege Andrea",
+        "Miniño Arialdi"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.15585/mmwr.mm7407a1",
+      "status": "VERIFIED",
+      "title": "Idiopathic Pulmonary Fibrosis Mortality by Industry and Occupation — United States, 2020–2022",
+      "journal": "MMWR. Morbidity and Mortality Weekly Report",
+      "year": 2025,
+      "volume": "74",
+      "issue": "7",
+      "page": "109-115",
+      "authors": [
+        "Mazurek Jacek M.",
+        "Syamlal Girija",
+        "Weissman David N."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.15585/mmwr.mm7441a1",
+      "status": "VERIFIED",
+      "title": "Coal Workers’ Pneumoconiosis–Associated Deaths — United States, 2020–2023",
+      "journal": "MMWR. Morbidity and Mortality Weekly Report",
+      "year": 2025,
+      "volume": "74",
+      "issue": "41",
+      "page": "627-633",
+      "authors": [
+        "Mazurek Jacek M.",
+        "Dodd Katelynn E.",
+        "Syamlal Girija",
+        "Blackley David J.",
+        "Weissman David N."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.15585/mmwr.mm7149a3",
+      "status": "VERIFIED",
+      "title": "Chronic Obstructive Pulmonary Disease Mortality by Industry and Occupation — United States, 2020",
+      "journal": "MMWR. Morbidity and Mortality Weekly Report",
+      "year": 2022,
+      "volume": "71",
+      "issue": "49",
+      "page": "1550-1554",
+      "authors": [
+        "Syamlal Girija",
+        "Kurth Laura M.",
+        "Dodd Katelynn E.",
+        "Blackley David J.",
+        "Hall Noemi B.",
+        "Mazurek Jacek M."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1016/S1470-2045(25)00593-5",
+      "status": "VERIFIED",
+      "title": "Cancer mortality rates by detailed occupation among US working-age adults between 2020 and 2023: a population-based study",
+      "journal": "The Lancet Oncology",
+      "year": 2026,
+      "volume": "27",
+      "issue": "1",
+      "page": "79-89",
+      "authors": [
+        "Lesinski Jacob D",
+        "Yi Jingbo",
+        "Ghias Elizabeth",
+        "Fisher James L",
+        "Baker Marissa G",
+        "Llanos Adana A M",
+        "Rogers Charles R",
+        "Quist Arbor J L",
+        "Felix Ashley S",
+        "Paskett Electra D",
+        "Elsaid Mohamed I",
+        "Richardson David",
+        "Hajat Anjum",
+        "Sundi Debasish",
+        "Eisfeld Ann-Kathrin",
+        "Rosko Ashley E",
+        "Pawlik Timothy M",
+        "Obeng-Gyasi Samilia",
+        "Cruz-Monserrate Zobeida",
+        "Carson William E",
+        "Bittoni Marisa",
+        "Plascak Jesse J"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/1348-9585.12215",
+      "status": "VERIFIED",
+      "title": "Mortality risks among blue- and white-collar workers: A time series study among Japanese men aged 25-64 years from 1980 to 2015",
+      "journal": "Journal of Occupational Health",
+      "year": 2021,
+      "volume": "63",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Dhungel Bibha",
+        "Murakami Tomoe",
+        "Wada Koji",
+        "Gilmour Stuart"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/1348-9585.12233",
+      "status": "VERIFIED",
+      "title": "Occupation, work-related stress, and personal characteristics among suicide deaths with occupation-related compensation claims in Korea",
+      "journal": "Journal of Occupational Health",
+      "year": 2021,
+      "volume": "63",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Jang Jungwon",
+        "Kim Yangwoo",
+        "Song Jaechul",
+        "Kim Inah"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1002/1348-9585.12216",
+      "status": "VERIFIED",
+      "title": "Social participation and mortality according to company size of the longest-held job among older men in Japan: A 6-year follow-up study from the JAGES",
+      "journal": "Journal of Occupational Health",
+      "year": 2021,
+      "volume": "63",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Kanamori Satoru",
+        "Kondo Naoki",
+        "Takamiya Tomoko",
+        "Kikuchi Hiroyuki",
+        "Inoue Shigeru",
+        "Tsuji Taishi",
+        "Kai Yuko",
+        "Muto Go",
+        "Kondo Katsunori"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1093/joccuh/uiae040",
+      "status": "VERIFIED",
+      "title": "Global, regional, and national burden of cancers attributable to occupational risks from 1990 to 2019",
+      "journal": "Journal of Occupational Health",
+      "year": 2024,
+      "volume": "66",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Ling Shiliang",
+        "Zhou Lihong",
+        "Wu Yanfeng",
+        "Zhang Xiaoling",
+        "Han Wulong",
+        "Cui Lihua",
+        "Luan Zhiyu"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1093/joccuh/uiae078",
+      "status": "VERIFIED",
+      "title": "Suicide deaths by occupation skill level and educational attainment in the United States",
+      "journal": "Journal of Occupational Health",
+      "year": 2024,
+      "volume": "67",
+      "issue": "1",
+      "page": null,
+      "authors": [
+        "Messias Erick",
+        "Azasu Enoch K",
+        "Nayeem Nawar",
+        "Lin Ping-I",
+        "Grucza Richard"
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1371/journal.pmed.0040296",
+      "status": "VERIFIED",
+      "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) Statement: Guidelines for Reporting Observational Studies",
+      "journal": "PLoS Medicine",
+      "year": 2007,
+      "volume": "4",
+      "issue": "10",
+      "page": "e296",
+      "authors": [
+        "von Elm Erik",
+        "Altman Douglas G",
+        "Egger Matthias",
+        "Pocock Stuart J",
+        "Gøtzsche Peter C",
+        "Vandenbroucke Jan P",
+        ""
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    },
+    {
+      "doi": "10.1080/01621459.1927.10502953",
+      "status": "VERIFIED",
+      "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+      "journal": "Journal of the American Statistical Association",
+      "year": 1927,
+      "volume": "22",
+      "issue": "158",
+      "page": "209-212",
+      "authors": [
+        "Wilson Edwin B."
+      ],
+      "crossref_ok": true,
+      "reference_verify": "VERIFIED"
+    }
+  ],
+  "official_web_sources": [
+    {
+      "ref_no": 1,
+      "type": "official_web_source",
+      "title": "Worker Health Charts: National Occupational Mortality Surveillance (NOMS)",
+      "url": "https://wwwn.cdc.gov/NIOSH-WHC/chart/noms",
+      "publisher": "National Institute for Occupational Safety and Health",
+      "accessed": "2026-12-27",
+      "verification": "Official NIOSH page; data source and table pages cached in stage 1/2 (_cache: noms_page.html, noms_I_pmr_020_2023.html etc.). reference_verify returned CHECK because this page is not a DOI-indexed scholarly record; treated as an official web source, not a journal article."
+    },
+    {
+      "ref_no": 2,
+      "type": "official_web_source",
+      "title": "National Occupational Mortality Surveillance (NOMS)",
+      "url": "https://www.cdc.gov/niosh/topics/NOMS/",
+      "publisher": "National Institute for Occupational Safety and Health",
+      "accessed": "2026-12-27",
+      "verification": "Official NIOSH topic page; PMR definition and coverage statements quoted in stage 1/2 (_cache: noms_about.html, noms_page.html). reference_verify returned CHECK because this page is not a DOI-indexed scholarly record; treated as an official web source, not a journal article."
+    }
+  ],
+  "retraction_watch_note": "Stage 1 ran retraction_watch on 18 DOIs with 0 state changes and 2 unknown; 3 key DOIs were clear on retraction_check. clear means no registered retraction notice, not proof of validity. The present Stage 3 list adds JOH self-citation articles and other references; no retraction notice was found in the Crossref records retrieved."
+}

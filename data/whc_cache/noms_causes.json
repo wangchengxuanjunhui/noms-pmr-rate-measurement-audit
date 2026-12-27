@@ -1,0 +1,170 @@
+[
+ {
+  "code": "001",
+  "label": "Alzheimer’s Disease"
+ },
+ {
+  "code": "002",
+  "label": "Assault(Homicide)"
+ },
+ {
+  "code": "004",
+  "label": "Chronic Liver Disease + Cirrhosis"
+ },
+ {
+  "code": "005",
+  "label": "Chronic Lower Respiratory Diseases"
+ },
+ {
+  "code": "006",
+  "label": "Congenital Malformations, Deformations + Chromosomal Abnormalities"
+ },
+ {
+  "code": "007",
+  "label": "COVID-19"
+ },
+ {
+  "code": "008",
+  "label": "Diabetes Mellitus(28Days+)"
+ },
+ {
+  "code": "009",
+  "label": "Major Cardiovascular Diseases(Group)"
+ },
+ {
+  "code": "010",
+  "label": "-Diseases Of Heart(Group)"
+ },
+ {
+  "code": "011",
+  "label": "--Hypertensive Heart Disease With or Without Renal Disease"
+ },
+ {
+  "code": "012",
+  "label": "--Ischemic Heart Diseases"
+ },
+ {
+  "code": "013",
+  "label": "--Other Diseases of Heart"
+ },
+ {
+  "code": "014",
+  "label": "-Essential(Primary) Hypertension + Hypertensive Renal Disease"
+ },
+ {
+  "code": "015",
+  "label": "-Cerebrovascular Diseases"
+ },
+ {
+  "code": "016",
+  "label": "-Atherosclerosis"
+ },
+ {
+  "code": "017",
+  "label": "-Other Diseases of Circulatory System"
+ },
+ {
+  "code": "018",
+  "label": "Human Immunodeficiency Virus(HIV) Disease"
+ },
+ {
+  "code": "019",
+  "label": "Influenza + Pneumonia"
+ },
+ {
+  "code": "020",
+  "label": "Intentional Self-Harm(Suicide)(5Years+)"
+ },
+ {
+  "code": "021",
+  "label": "Malignant Neoplasms(Group)"
+ },
+ {
+  "code": "022",
+  "label": "-(Female) Malignant Neoplasms of Cervix Uteri, Corpus Uteri and Ovary"
+ },
+ {
+  "code": "023",
+  "label": "-(Male) Malignant Neoplasm of Prostate"
+ },
+ {
+  "code": "024",
+  "label": "-Malignant Neoplasm Of Breast"
+ },
+ {
+  "code": "025",
+  "label": "-Malignant Neoplasm Of Pancreas"
+ },
+ {
+  "code": "026",
+  "label": "-Malignant Neoplasm Of Stomach"
+ },
+ {
+  "code": "027",
+  "label": "-Malignant Neoplasms Of Colon, Rectum + Anus"
+ },
+ {
+  "code": "028",
+  "label": "-Malignant Neoplasms Of Trachea, Bronchus + Lung"
+ },
+ {
+  "code": "029",
+  "label": "-Malignant Neoplasms Of Urinary Tract"
+ },
+ {
+  "code": "030",
+  "label": "-Non-Hodgkin Lymphoma"
+ },
+ {
+  "code": "031",
+  "label": "-Leukemia"
+ },
+ {
+  "code": "032",
+  "label": "-Other Malignant Neoplasms"
+ },
+ {
+  "code": "033",
+  "label": "Motor Vehicle Accidents(Incl V092)"
+ },
+ {
+  "code": "034",
+  "label": "Nephritis, Nephrotic Syndrome, + Nephrosis"
+ },
+ {
+  "code": "035",
+  "label": "Peptic Ulcer"
+ },
+ {
+  "code": "036",
+  "label": "Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)"
+ },
+ {
+  "code": "037",
+  "label": "Syphilis"
+ },
+ {
+  "code": "038",
+  "label": "Tuberculosis"
+ },
+ {
+  "code": "039",
+  "label": "All Other + Unspecified Accidents + Adverse Effects"
+ },
+ {
+  "code": "040",
+  "label": "All Other Diseases(Residual)"
+ },
+ {
+  "code": "041",
+  "label": "All Other External Causes"
+ },
+ {
+  "code": "042",
+  "label": "(Female/10Years+) Pregnancy, Childbirth and the Puerperium"
+ },
+ {
+  "code": "045",
+  "label": "Drug Overdose"
+ }
+]

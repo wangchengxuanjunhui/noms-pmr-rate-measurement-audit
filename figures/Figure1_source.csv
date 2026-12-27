@@ -1,0 +1,130 @@
+panel,layer_or_cause,variable,value
+A,occupation,n_pairs,802
+A,occupation,direction_pct_pmr_only_high,18.83
+A,occupation,direction_n_pmr_only_high,151
+A,occupation,direction_pct_rate_only_high,8.73
+A,occupation,direction_n_rate_only_high,70
+A,occupation,direction_pct_both_high,9.1
+A,occupation,direction_n_both_high,73
+A,occupation,direction_pct_neither,63.34
+A,occupation,direction_n_neither,508
+A,industry,n_pairs,619
+A,industry,direction_pct_pmr_only_high,15.99
+A,industry,direction_n_pmr_only_high,99
+A,industry,direction_pct_rate_only_high,11.63
+A,industry,direction_n_rate_only_high,72
+A,industry,direction_pct_both_high,10.66
+A,industry,direction_n_both_high,66
+A,industry,direction_pct_neither,61.71
+A,industry,direction_n_neither,382
+B,001,spearman_rho_occupation,-0.048
+B,001,spearman_rho_industry,0.243
+B,001,cause_label,Alzheimer’s Disease
+B,002,spearman_rho_occupation,0.929
+B,002,spearman_rho_industry,0.697
+B,002,cause_label,Assault(Homicide)
+B,004,spearman_rho_occupation,0.296
+B,004,spearman_rho_industry,0.162
+B,004,cause_label,Chronic Liver Disease + Cirrhosis
+B,005,spearman_rho_occupation,0.572
+B,005,spearman_rho_industry,0.184
+B,005,cause_label,Chronic Lower Respiratory Diseases
+B,006,spearman_rho_occupation,0.137
+B,006,spearman_rho_industry,0.336
+B,006,cause_label,"Congenital Malformations, Deformations + Chromosomal Abnormalities"
+B,007,spearman_rho_occupation,0.255
+B,007,spearman_rho_industry,0.359
+B,007,cause_label,COVID-19
+B,008,spearman_rho_occupation,0.382
+B,008,spearman_rho_industry,0.388
+B,008,cause_label,Diabetes Mellitus(28Days+)
+B,009,spearman_rho_occupation,0.321
+B,009,spearman_rho_industry,-0.075
+B,009,cause_label,Major Cardiovascular Diseases(Group)
+B,010,spearman_rho_occupation,0.474
+B,010,spearman_rho_industry,0.215
+B,010,cause_label,-Diseases Of Heart(Group)
+B,011,spearman_rho_occupation,0.238
+B,011,spearman_rho_industry,0.043
+B,011,cause_label,--Hypertensive Heart Disease With or Without Renal Disease
+B,012,spearman_rho_occupation,0.506
+B,012,spearman_rho_industry,0.101
+B,012,cause_label,--Ischemic Heart Diseases
+B,013,spearman_rho_occupation,0.499
+B,013,spearman_rho_industry,0.492
+B,013,cause_label,--Other Diseases of Heart
+B,014,spearman_rho_occupation,-0.186
+B,014,spearman_rho_industry,0.084
+B,014,cause_label,-Essential(Primary) Hypertension + Hypertensive Renal Disease
+B,015,spearman_rho_occupation,-0.25
+B,015,spearman_rho_industry,-0.01
+B,015,cause_label,-Cerebrovascular Diseases
+B,016,spearman_rho_occupation,0.178
+B,016,spearman_rho_industry,0.287
+B,016,cause_label,-Atherosclerosis
+B,017,spearman_rho_occupation,0.324
+B,017,spearman_rho_industry,-0.135
+B,017,cause_label,-Other Diseases of Circulatory System
+B,018,spearman_rho_occupation,0.383
+B,018,spearman_rho_industry,0.173
+B,018,cause_label,Human Immunodeficiency Virus(HIV) Disease
+B,019,spearman_rho_occupation,0.13
+B,019,spearman_rho_industry,-0.123
+B,019,cause_label,Influenza + Pneumonia
+B,020,spearman_rho_occupation,0.512
+B,020,spearman_rho_industry,0.451
+B,020,cause_label,Intentional Self-Harm(Suicide)(5Years+)
+B,021,spearman_rho_occupation,-0.135
+B,021,spearman_rho_industry,-0.101
+B,021,cause_label,Malignant Neoplasms(Group)
+B,024,spearman_rho_occupation,0.805
+B,024,spearman_rho_industry,0.673
+B,024,cause_label,-Malignant Neoplasm Of Breast
+B,025,spearman_rho_occupation,0.146
+B,025,spearman_rho_industry,0.294
+B,025,cause_label,-Malignant Neoplasm Of Pancreas
+B,026,spearman_rho_occupation,0.08
+B,026,spearman_rho_industry,-0.084
+B,026,cause_label,-Malignant Neoplasm Of Stomach
+B,027,spearman_rho_occupation,-0.161
+B,027,spearman_rho_industry,-0.605
+B,027,cause_label,"-Malignant Neoplasms Of Colon, Rectum + Anus"
+B,028,spearman_rho_occupation,0.565
+B,028,spearman_rho_industry,0.394
+B,028,cause_label,"-Malignant Neoplasms Of Trachea, Bronchus + Lung"
+B,029,spearman_rho_occupation,0.602
+B,029,spearman_rho_industry,0.412
+B,029,cause_label,-Malignant Neoplasms Of Urinary Tract
+B,030,spearman_rho_occupation,0.219
+B,030,spearman_rho_industry,0.193
+B,030,cause_label,-Non-Hodgkin Lymphoma
+B,031,spearman_rho_occupation,0.098
+B,031,spearman_rho_industry,-0.167
+B,031,cause_label,-Leukemia
+B,032,spearman_rho_occupation,0.193
+B,032,spearman_rho_industry,0.11
+B,032,cause_label,-Other Malignant Neoplasms
+B,033,spearman_rho_occupation,0.832
+B,033,spearman_rho_industry,0.708
+B,033,cause_label,Motor Vehicle Accidents(Incl V092)
+B,034,spearman_rho_occupation,0.252
+B,034,spearman_rho_industry,0.425
+B,034,cause_label,"Nephritis, Nephrotic Syndrome, + Nephrosis"
+B,035,spearman_rho_occupation,0.301
+B,035,spearman_rho_industry,-0.391
+B,035,cause_label,Peptic Ulcer
+B,036,spearman_rho_occupation,0.054
+B,036,spearman_rho_industry,0.146
+B,036,cause_label,"Symptoms, Signs + Abnormal Clinical + Laboratory Findings, NEC(Excluding SIDS)"
+B,038,spearman_rho_occupation,0.787
+B,038,spearman_rho_industry,0.655
+B,038,cause_label,Tuberculosis
+B,039,spearman_rho_occupation,0.208
+B,039,spearman_rho_industry,0.069
+B,039,cause_label,All Other + Unspecified Accidents + Adverse Effects
+B,040,spearman_rho_occupation,-0.255
+B,040,spearman_rho_industry,0.217
+B,040,cause_label,All Other Diseases(Residual)
+B,041,spearman_rho_occupation,0.799
+B,041,spearman_rho_industry,0.579
+B,041,cause_label,All Other External Causes

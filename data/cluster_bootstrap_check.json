@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27",
+  "seed": 20261227,
+  "resamples": 10000,
+  "layers": {
+    "occupation": {
+      "n_causes": 37,
+      "n_pairs": 802,
+      "discordant_n": 221,
+      "discordant_pct": 27.56,
+      "cluster_bootstrap_ci": [
+        23.46,
+        32.03
+      ],
+      "cluster_bootstrap_median": 27.54,
+      "definition_B_direction": {
+        "both_high": 65,
+        "pmr_only_high": 159,
+        "rate_only_high": 63,
+        "neither": 515
+      },
+      "top5_expected_mean": 1.16,
+      "top5_observed_mean": 1.78,
+      "top10_expected_mean": 4.65,
+      "top10_observed_mean": 5.62
+    },
+    "industry": {
+      "n_causes": 37,
+      "n_pairs": 619,
+      "discordant_n": 171,
+      "discordant_pct": 27.63,
+      "cluster_bootstrap_ci": [
+        23.62,
+        31.57
+      ],
+      "cluster_bootstrap_median": 27.61,
+      "definition_B_direction": {
+        "both_high": 59,
+        "pmr_only_high": 106,
+        "rate_only_high": 56,
+        "neither": 398
+      },
+      "top5_expected_mean": 1.5,
+      "top5_observed_mean": 2.14,
+      "top10_expected_mean": 6.0,
+      "top10_observed_mean": 6.38
+    }
+  }
+}

@@ -1,0 +1,1684 @@
+{
+  "task": "B-21",
+  "stage": 2,
+  "document": "结果.md",
+  "checks_total": 279,
+  "checks_failed": 0,
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "cache_290",
+      "token": "290",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "json_273",
+      "token": "273",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "html_17",
+      "token": "17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "pairs_1421",
+      "token": "1,421",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_panel_74",
+      "token": "74",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_10",
+      "token": "10",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "denom_45",
+      "token": "45",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "year_30",
+      "token": "30",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "agg_38",
+      "token": "38",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "causes_42",
+      "token": "42",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "causes_37",
+      "token": "37",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "pairs_802",
+      "token": "802",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "pairs_619",
+      "token": "619",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_codes",
+      "token": "022、023、037、042",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_total",
+      "token": "2,368,072",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_total",
+      "token": "2,116,628",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "pmr_diff_251444",
+      "token": "251,444",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pop_166316260",
+      "token": "166,316,260",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_all_pop_257699707",
+      "token": "257,699,707",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_group_pop_166316253",
+      "token": "166,316,253",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "pop_gap_91383454",
+      "token": "91,383,454",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "suicide_occ_38689",
+      "token": "38,689",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "suicide_ind_38356",
+      "token": "38,356",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "suicide_pmr_sum_39335",
+      "token": "39,335",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "military_979",
+      "token": "979",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "military_total_30238",
+      "token": "30,238",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "045_rate_46_1",
+      "token": "46.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "045_rate_lo_45_5",
+      "token": "45.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "045_rate_hi_46_7",
+      "token": "46.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "045_deaths_76578",
+      "token": "76,578",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "top5_correction_2_11",
+      "token": "2.11",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "top5_correction_2_14",
+      "token": "2.14",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_high_224",
+      "token": "224",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_pct_27_93",
+      "token": "27.93",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_ci",
+      "token": "24.94 至 31.13",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_high_165",
+      "token": "165",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_pct_26_66",
+      "token": "26.66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_ci",
+      "token": "23.32 至 30.28",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_high_143",
+      "token": "143",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_pct_17_83",
+      "token": "17.83",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_ci",
+      "token": "15.34 至 20.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_high_138",
+      "token": "138",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_pct_22_29",
+      "token": "22.29",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_ci",
+      "token": "19.19 至 25.74",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_221",
+      "token": "221",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_pct_27_56",
+      "token": "27.56",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_ci",
+      "token": "24.58 至 30.75",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_171",
+      "token": "171",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_pct_27_63",
+      "token": "27.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_ci",
+      "token": "24.25 至 31.28",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_both_73",
+      "token": "73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_only_151",
+      "token": "151",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_only_70",
+      "token": "70",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_neither_508",
+      "token": "508",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_both_66",
+      "token": "66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_only_99",
+      "token": "99",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_only_72",
+      "token": "72",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_neither_382",
+      "token": "382",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_dir_pcts",
+      "token": "18.83",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_dir_pcts",
+      "token": "15.99",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_both_pct_9_1",
+      "token": "9.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_neither_pct_63_34",
+      "token": "63.34",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_both_pct_10_66",
+      "token": "10.66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_neither_pct_61_71",
+      "token": "61.71",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_median",
+      "token": "0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_median",
+      "token": "0.193",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_iqr",
+      "token": "0.130 至 0.506",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_iqr",
+      "token": "0.043 至 0.394",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_mean",
+      "token": "0.298",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_mean",
+      "token": "0.200",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_min",
+      "token": "−0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_min",
+      "token": "−0.605",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_max",
+      "token": "0.929",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_max",
+      "token": "0.708",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_boot_ci",
+      "token": "0.178 至 0.383",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_boot_ci",
+      "token": "0.101 至 0.336",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_tau_median",
+      "token": "0.195",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_tau_median",
+      "token": "0.136",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_top5",
+      "token": "1.78",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_top5",
+      "token": "2.14",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_top10",
+      "token": "5.62",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_top10",
+      "token": "6.38",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_negative_6",
+      "token": "6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_lt05_27",
+      "token": "27",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_lt07_32",
+      "token": "32",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_ge07_5",
+      "token": "5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_negative_9",
+      "token": "9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_lt05_32",
+      "token": "32",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_lt07_36",
+      "token": "36",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_ge07_1",
+      "token": "1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_p_lt05_12",
+      "token": "12",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_p_lt05_7",
+      "token": "7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_040_occ_rho",
+      "token": "-0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_040_ind_rho",
+      "token": "0.217",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_027_occ_rho",
+      "token": "-0.161",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_027_ind_rho",
+      "token": "-0.605",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_020_occ_rho",
+      "token": "0.512",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_020_ind_rho",
+      "token": "0.451",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_002_occ_rho",
+      "token": "0.929",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_002_ind_rho",
+      "token": "0.697",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_033_occ_rho",
+      "token": "0.832",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_033_ind_rho",
+      "token": "0.708",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_007_occ_rho",
+      "token": "0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_007_ind_rho",
+      "token": "0.359",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_040_p",
+      "token": "0.252304",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_027_p",
+      "token": "0.010142",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "cause_033_p",
+      "token": "0.001001",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_B_strictCI_disc",
+      "token": "222",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_B_strictCI_pct",
+      "token": "27.68",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_B_strictCI_ci",
+      "token": "24.7 至 30.88",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_C_point_disc",
+      "token": "321",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_C_point_pct",
+      "token": "40.02",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_C_point_ci",
+      "token": "36.69 至 43.46",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_D_pmrCI_ratePoint_disc",
+      "token": "305",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_D_pmrCI_ratePoint_pct",
+      "token": "38.03",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_D_pmrCI_ratePoint_ci",
+      "token": "34.73 至 41.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_E_pmrPoint_rateCI_disc",
+      "token": "339",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_E_pmrPoint_rateCI_pct",
+      "token": "42.27",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_occ_E_pmrPoint_rateCI_ci",
+      "token": "38.9 至 45.72",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_B_strictCI_disc",
+      "token": "162",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_B_strictCI_pct",
+      "token": "26.17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_B_strictCI_ci",
+      "token": "22.86 至 29.77",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_C_point_disc",
+      "token": "277",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_C_point_pct",
+      "token": "44.75",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_C_point_ci",
+      "token": "40.88 至 48.69",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_D_pmrCI_ratePoint_disc",
+      "token": "262",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_D_pmrCI_ratePoint_pct",
+      "token": "42.33",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_D_pmrCI_ratePoint_ci",
+      "token": "38.49 至 46.25",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_E_pmrPoint_rateCI_disc",
+      "token": "260",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_E_pmrPoint_rateCI_pct",
+      "token": "42",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_ind_E_pmrPoint_rateCI_ci",
+      "token": "38.18 至 45.93",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_B_occ_222_27_68",
+      "token": "222",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_B_occ_ci",
+      "token": "24.7 至 30.88",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_B_ind_162_26_17",
+      "token": "162",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_B_ind_ci",
+      "token": "22.86 至 29.77",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_occ_321_40_02",
+      "token": "321",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_occ_ci",
+      "token": "36.69 至 43.46",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_ind_277_44_75",
+      "token": "277",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_ind_ci",
+      "token": "40.88 至 48.69",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_D_occ_305_38_03",
+      "token": "305",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_D_occ_ci",
+      "token": "34.73 至 41.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_D_ind_262_42_33",
+      "token": "262",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_D_ind_ci",
+      "token": "38.49 至 46.25",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_E_occ_339_42_27",
+      "token": "339",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_E_occ_ci",
+      "token": "38.9 至 45.72",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_E_ind_260_42_0",
+      "token": "260",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_E_ind_ci",
+      "token": "38.18 至 45.93",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_F_ind_172_27_79",
+      "token": "172",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_F_ind_ci",
+      "token": "24.4 至 31.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_B_rate_high",
+      "token": "128",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_pmr_rate_high",
+      "token": "388",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "sens_C_rate_high",
+      "token": "351",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_occ_all_rate",
+      "token": "35.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_occ_ci",
+      "token": "34.2 至 36.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_occ_disc_8",
+      "token": "8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_computer",
+      "token": "Computer and Mathematical",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_computer_ci",
+      "token": "162 至 177",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_computer_rate_ci",
+      "token": "21.2 至 59.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_arch",
+      "token": "82.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_arch_ci",
+      "token": "43.9 至 120.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_construction",
+      "token": "105.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_construction_ci",
+      "token": "87.7 至 123.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_install",
+      "token": "104.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_install_ci",
+      "token": "70.5 至 137.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_top5",
+      "token": "Architecture and Engineering、Computer and Mathematical",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_neoplasm_all",
+      "token": "965.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_neoplasm_ci",
+      "token": "909.0 至 1022.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_legal",
+      "token": "493.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_legal_ci",
+      "token": "293.8 至 693.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_other_all",
+      "token": "1023.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_other_ci",
+      "token": "956.8 至 1090.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_other_install",
+      "token": "1951.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_other_ci2",
+      "token": "976.9 至 2927.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_colorectal_all",
+      "token": "76.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_realestate",
+      "token": "38.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_realestate_ci",
+      "token": "27.7 至 49.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_ind_all",
+      "token": "35.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_suicide_ind_ci",
+      "token": "34.1 至 36.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_utilities",
+      "token": "100.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_utilities_ci",
+      "token": "43.0 至 158.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_mining",
+      "token": "112.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_mining_ci",
+      "token": "49.9 至 174.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_ind_construction",
+      "token": "80.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ex_ind_construction_ci",
+      "token": "69.1 至 92.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_020_rho",
+      "token": "0.811",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_020_p",
+      "token": "0.000005",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_020_med",
+      "token": "0.242",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_020_mean",
+      "token": "0.262",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_020_sign",
+      "token": "90.91",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_020_rho",
+      "token": "0.775",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_020_p",
+      "token": "0.000158",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_020_med",
+      "token": "0.164",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_020_mean",
+      "token": "0.212",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_020_sign",
+      "token": "83.33",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_021_rho",
+      "token": "0.684",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_021_p",
+      "token": "0.00045",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_021_med",
+      "token": "0.265",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_021_mean",
+      "token": "0.348",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_021_sign",
+      "token": "72.73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_040_rho",
+      "token": "0.596",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_040_p",
+      "token": "0.003441",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_040_med",
+      "token": "0.298",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_040_mean",
+      "token": "0.379",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_crude_rho",
+      "token": "0.559",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_crude_median",
+      "token": "26.45",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_crude_min",
+      "token": "−65.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_crude_max",
+      "token": "57.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_computer_crude",
+      "token": "212.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_computer_pub",
+      "token": "170",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_occ_only_2",
+      "token": "NIOSH NCHS Military 与 NIOSH NCHS Other--Housewife",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_ind_only_3",
+      "token": "3 个",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_housewife_114",
+      "token": "114",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_military_212",
+      "token": "212",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_ind_military_203",
+      "token": "203",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_ind_029_128",
+      "token": "128",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R2_zero",
+      "token": "0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_pairs_736",
+      "token": "736",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_disc_196",
+      "token": "196",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_ci",
+      "token": "23.56 至 29.94",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_rho",
+      "token": "0.254",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_rho_iqr",
+      "token": "0.132",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_dir",
+      "token": "130",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_pairs_568",
+      "token": "568",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_disc_151",
+      "token": "151",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_ci",
+      "token": "23.12 至 30.37",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_rho",
+      "token": "0.205",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_rho_iqr",
+      "token": "0.073",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_occ_rate_203_51_25_12",
+      "token": "25.12",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_occ_rate_ci",
+      "token": "19.66 至 31.51",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_occ_pmr_756_215_28_44",
+      "token": "28.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_occ_pmr_ci",
+      "token": "25.34 至 31.76",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_ind_rate_231_64_27_71",
+      "token": "27.71",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_ind_rate_ci",
+      "token": "22.33 至 33.81",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_ind_pmr_584_169_28_94",
+      "token": "28.94",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_ind_pmr_ci",
+      "token": "25.41 至 32.74",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_occ_comp_599_170_28_38",
+      "token": "28.38",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_ind_comp_388_107_27_58",
+      "token": "27.58",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_cond_occ_66_33_50",
+      "token": "50.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_cond_ind_18_5_27_78",
+      "token": "27.78",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_subset_rho_occ_0_576",
+      "token": "0.576",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_subset_rho_ind_0_237",
+      "token": "0.237",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4_cond_by_cause_020",
+      "token": "22 对 8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_primary_pop",
+      "token": "2,086,390",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_primary_crude",
+      "token": "1254.472",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_18_pop",
+      "token": "158,781,762",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_18_tot",
+      "token": "2,016,170",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_18_crude",
+      "token": "1269.774",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_18_med",
+      "token": "0.17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_18_sign",
+      "token": "88.89",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_007_553_1",
+      "token": "553.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_007_86_7",
+      "token": "86.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_007_84_32",
+      "token": "-84.32",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_045_42_3",
+      "token": "42.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_045_8_98",
+      "token": "8.98",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_020_33_4",
+      "token": "33.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_020_6_29",
+      "token": "6.29",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_002_11_5",
+      "token": "11.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_002_neg13_91",
+      "token": "-13.91",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_033_29_6",
+      "token": "29.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_033_7_43",
+      "token": "7.43",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_039_147_6",
+      "token": "147.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_039_9_96",
+      "token": "9.96",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R6_pooled_pmr_24_21",
+      "token": "24 / 21",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_median_0_3",
+      "token": "0.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_mean_0_97",
+      "token": "0.97",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_max_6_1",
+      "token": "6.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_overlap_36",
+      "token": "36",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_non_overlap_002",
+      "token": "9.9 对 9.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_non_overlap_045",
+      "token": "46.1 对 44.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "page_5_quotes",
+      "token": "18–90",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "page_age_groups",
+      "token": "75–90",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "refetch_6_6",
+      "token": "6/6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "verify_2496",
+      "token": "2,496",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "verify_pair_2040",
+      "token": "2,040",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "main_assertions_192",
+      "token": "192",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "stage1_crosscheck_present",
+      "token": "802 配对",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "background_tanksley_82821",
+      "token": "82,821",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "background_billock",
+      "token": "Billock",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "verdict_GO",
+      "token": "GO 进入阶段 3",
+      "present_in_doc": true,
+      "pass": true
+    }
+  ]
+}

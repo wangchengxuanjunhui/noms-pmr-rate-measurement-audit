@@ -1,0 +1,1451 @@
+{
+  "date": "2026-12-27",
+  "manuscript": "Manuscript_en_v1_JOH.md",
+  "assertions_total": 219,
+  "assertions_failed": 0,
+  "status": "PASS",
+  "word_counts": {
+    "abstract": 238,
+    "keypoints": 133,
+    "main_text": 3919,
+    "limits": {
+      "abstract": 250,
+      "keypoints": 250,
+      "main_text": 4000
+    }
+  },
+  "display_items": {
+    "tables": 3,
+    "figures": 3,
+    "limit": 6
+  },
+  "references": {
+    "count": 27,
+    "limit": 40,
+    "target_journal_self_citations": 5
+  },
+  "stage2_verification_assertions": 2496,
+  "stage2_verification_failed": 0,
+  "checks": [
+    {
+      "name": "abstract_word_count_le250",
+      "token": "238",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": 238
+    },
+    {
+      "name": "keypoints_word_count_le250",
+      "token": "133",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": 133
+    },
+    {
+      "name": "main_word_count_le4000",
+      "token": "3919",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": 3919
+    },
+    {
+      "name": "title_word_count_matches",
+      "token": "3,919 words",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": 3919
+    },
+    {
+      "name": "display_items_le6",
+      "token": "3 tables + 3 figures",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": {
+        "tables": 3,
+        "figures": 3
+      }
+    },
+    {
+      "name": "references_le40",
+      "token": "27",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": {
+        "count": 27,
+        "numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      }
+    },
+    {
+      "name": "refs_numbered_consecutively",
+      "token": "1..27",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "self_citations_ge3",
+      "token": "5",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": [
+        "10.1002/1348-9585.12215",
+        "10.1002/1348-9585.12233",
+        "10.1002/1348-9585.12216",
+        "10.1093/joccuh/uiae040",
+        "10.1093/joccuh/uiae078"
+      ]
+    },
+    {
+      "name": "no_placeholder",
+      "token": "MAINWORDCOUNT/TODO",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "no_causal_overclaim_phrase",
+      "token": "caused by",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "all_refs_cited",
+      "token": "1..27",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "no_missing_citations",
+      "token": "none",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "keypoints_3_to_5_sentences",
+      "token": "3",
+      "present_in_doc": true,
+      "pass": true,
+      "detail": 3
+    },
+    {
+      "name": "cache_290",
+      "token": "290",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "json_273",
+      "token": "273",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "html_17",
+      "token": "17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "causes_42",
+      "token": "42",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "causes_37",
+      "token": "37",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pairs_802",
+      "token": "802",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pairs_619",
+      "token": "619",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_groups_22",
+      "token": "22",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_groups_18",
+      "token": "18",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "leaf_34",
+      "token": "34",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "group_3",
+      "token": "3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_codes_022_023_037_042",
+      "token": "022",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_code_045",
+      "token": "045",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_045_rate_46_1",
+      "token": "46.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_045_lo_45_5",
+      "token": "45.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_045_hi_46_7",
+      "token": "46.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "excluded_045_deaths_76578",
+      "token": "76,578",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_224",
+      "token": "224",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_27_93",
+      "token": "27.93",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_ci",
+      "token": "24.94–31.13",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_165",
+      "token": "165",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_26_66",
+      "token": "26.66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_ci",
+      "token": "23.32–30.28",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_143",
+      "token": "143",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_17_83",
+      "token": "17.83",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_ci",
+      "token": "15.34–20.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_138",
+      "token": "138",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_22_29",
+      "token": "22.29",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_ci",
+      "token": "19.19–25.74",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_221",
+      "token": "221",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_27_56",
+      "token": "27.56",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_disc_ci",
+      "token": "24.58–30.75",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_171",
+      "token": "171",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_27_63",
+      "token": "27.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_disc_ci",
+      "token": "24.25–31.28",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_both_73",
+      "token": "73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_only_151",
+      "token": "151",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_only_70",
+      "token": "70",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_neither_508",
+      "token": "508",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_both_66",
+      "token": "66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_only_99",
+      "token": "99",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_only_72",
+      "token": "72",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_neither_382",
+      "token": "382",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_both_pct_9_10",
+      "token": "9.10",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_pmr_only_pct_18_83",
+      "token": "18.83",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rate_only_pct_8_73",
+      "token": "8.73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_neither_pct_63_34",
+      "token": "63.34",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_both_pct_10_66",
+      "token": "10.66",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_pmr_only_pct_15_99",
+      "token": "15.99",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rate_only_pct_11_63",
+      "token": "11.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_neither_pct_61_71",
+      "token": "61.71",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_med_0_255",
+      "token": "0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_med_0_193",
+      "token": "0.193",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_q1_q3",
+      "token": "0.130–0.506",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_q1_q3",
+      "token": "0.043–0.394",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_mean_0_298",
+      "token": "0.298",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_mean_0_200",
+      "token": "0.200",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_min",
+      "token": "−0.255",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_max",
+      "token": "0.929",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_min",
+      "token": "−0.605",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_max",
+      "token": "0.708",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_boot_ci",
+      "token": "0.178–0.383",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_boot_ci",
+      "token": "0.101–0.336",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_top5_1_78",
+      "token": "1.78",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_top5_2_14",
+      "token": "2.14",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_top10_5_62",
+      "token": "5.62",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_top10_6_38",
+      "token": "6.38",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_negative_6",
+      "token": "6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_negative_9",
+      "token": "9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_lt05_27",
+      "token": "27",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_lt05_32",
+      "token": "32",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_rho_ge07_5",
+      "token": "5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_rho_ge07_1",
+      "token": "1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_B_n_222",
+      "token": "222",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_B_pct_27.68",
+      "token": "27.68",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_B_ci",
+      "token": "24.70–30.88",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_C_n_321",
+      "token": "321",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_C_pct_40.02",
+      "token": "40.02",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_C_ci",
+      "token": "36.69–43.46",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_D_n_305",
+      "token": "305",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_D_pct_38.03",
+      "token": "38.03",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_D_ci",
+      "token": "34.73–41.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_E_n_339",
+      "token": "339",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_E_pct_42.27",
+      "token": "42.27",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "occ_E_ci",
+      "token": "38.90–45.72",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_B_n_162",
+      "token": "162",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_B_pct_26.17",
+      "token": "26.17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_B_ci",
+      "token": "22.86–29.77",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_C_n_277",
+      "token": "277",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_C_pct_44.75",
+      "token": "44.75",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_C_ci",
+      "token": "40.88–48.69",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_D_n_262",
+      "token": "262",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_D_pct_42.33",
+      "token": "42.33",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_D_ci",
+      "token": "38.49–46.25",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_E_n_260",
+      "token": "260",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_E_pct_42.00",
+      "token": "42.00",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_E_ci",
+      "token": "38.18–45.93",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_F_172",
+      "token": "172",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_F_27_79",
+      "token": "27.79",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "ind_F_ci",
+      "token": "24.40–31.44",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_170",
+      "token": "170",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_162–177",
+      "token": "162–177",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_40.4",
+      "token": "40.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_21.2–59.6",
+      "token": "21.2–59.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_35.5",
+      "token": "35.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_34.2–36.8",
+      "token": "34.2–36.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Computer and Mathematical_values",
+      "token": "Computer and",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_115",
+      "token": "115",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_112–117",
+      "token": "112–117",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_105.3",
+      "token": "105.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_87.7–123.0",
+      "token": "87.7–123.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_35.5",
+      "token": "35.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_34.2–36.8",
+      "token": "34.2–36.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_occupation_Construction and Extraction_values",
+      "token": "Construction",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_115",
+      "token": "115",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_113–118",
+      "token": "113–118",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_493.5",
+      "token": "493.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_293.8–693.1",
+      "token": "293.8–693.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_965.9",
+      "token": "965.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_909.0–1022.8",
+      "token": "909.0–1022.8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_neoplasm_occupation_Legal_values",
+      "token": "Legal",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_88",
+      "token": "88",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_87–90",
+      "token": "87–90",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_1951.9",
+      "token": "1951.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_976.9–2927.0",
+      "token": "976.9–2927.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_1023.5",
+      "token": "1023.5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_956.8–1090.2",
+      "token": "956.8–1090.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_other_diseases_occupation_Installation, Maintenance, and Repair_values",
+      "token": "Installation",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_113",
+      "token": "113",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_105–122",
+      "token": "105–122",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_38.4",
+      "token": "38.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_27.7–49.2",
+      "token": "27.7–49.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_76.9",
+      "token": "76.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_72.4–81.4",
+      "token": "72.4–81.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_colorectal_industry_Real Estate, Rental, and Leasing_values",
+      "token": "Real Estate,",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_149",
+      "token": "149",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_136–162",
+      "token": "136–162",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_100.6",
+      "token": "100.6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_43.0–158.2",
+      "token": "43.0–158.2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_35.4",
+      "token": "35.4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_34.1–36.7",
+      "token": "34.1–36.7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_industry_Utilities_values",
+      "token": "Utilities",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_mining_pmr_131",
+      "token": "131",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_suicide_mining_rate_112",
+      "token": "Mining",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_legal_rate_rank_22",
+      "token": "22",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_computer_rank_2",
+      "token": "2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_computer_rate_rank_7",
+      "token": "7",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_construction_rate_rank_1",
+      "token": "1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_installation_rate_rank_3",
+      "token": "3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_realestate_rate_rank_17",
+      "token": "17",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "example_utilities_rate_rank_2",
+      "token": "2",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_n",
+      "token": "196",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_pct",
+      "token": "26.63",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_occ_ci",
+      "token": "23.56–29.94",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_n",
+      "token": "151",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_pct",
+      "token": "26.58",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R3_ind_ci",
+      "token": "23.12–30.37",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4rate_occ",
+      "token": "51 of 203",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4rate_ind",
+      "token": "64 of 231",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4death_occ_33_66",
+      "token": "33",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4death_occ_8_22",
+      "token": "8",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4death_occ_14_22",
+      "token": "14",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4death_occ_11_22",
+      "token": "11",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R4death_ind_5_18",
+      "token": "5",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_primary_166316253",
+      "token": "166,316,253",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_corr_0_775",
+      "token": "0.775",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R5_sign_88_89",
+      "token": "88.89",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_median_0_3",
+      "token": "0.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_max_6_1",
+      "token": "6.1",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_overlap_36_38",
+      "token": "36/38",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "R7_max_cause_009",
+      "token": "009",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_suicide_0_811",
+      "token": "0.811",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_suicide_n22",
+      "token": "22",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_suicide_p",
+      "token": "5.0×10−6",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_suicide_median_0_242",
+      "token": "0.242",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_occ_suicide_sign_90_91",
+      "token": "90.91",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_suicide_0_775",
+      "token": "0.775",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_suicide_n18",
+      "token": "18",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_suicide_p",
+      "token": "1.58×10−4",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_suicide_median_0_164",
+      "token": "0.164",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_ind_suicide_sign_83_33",
+      "token": "83.33",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_neoplasm_0_684",
+      "token": "0.684",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_neoplasm_median_0_265",
+      "token": "0.265",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_neoplasm_sign_72_73",
+      "token": "72.73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_other_0_596",
+      "token": "0.596",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_other_p_0_003441",
+      "token": "0.003441",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_other_median_0_298",
+      "token": "0.298",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "mech_other_sign_72_73",
+      "token": "72.73",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_0_559",
+      "token": "0.559",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_26_45",
+      "token": "26.45",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_min_65_9",
+      "token": "65.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_max_57_3",
+      "token": "57.3",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_computer_212_9",
+      "token": "212.9",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "age_adj_computer_170_0",
+      "token": "170.0",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_occ_total_2368072",
+      "token": "2,368,072",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_ind_total_2116628",
+      "token": "2,116,628",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_diff_251444",
+      "token": "251,444",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_occ_pop_166316260",
+      "token": "166,316,260",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_ind_all_pop_257699707",
+      "token": "257,699,707",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_ind_group_pop_166316253",
+      "token": "166,316,253",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_pop_gap_91383454",
+      "token": "91,383,454",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_suicide_occ_38689",
+      "token": "38,689",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_suicide_ind_38356",
+      "token": "38,356",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_suicide_pmr_39335",
+      "token": "39,335",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_military_979",
+      "token": "979",
+      "present_in_doc": true,
+      "pass": true
+    },
+    {
+      "name": "closure_military_total_30238",
+      "token": "30,238",
+      "present_in_doc": true,
+      "pass": true
+    }
+  ]
+}

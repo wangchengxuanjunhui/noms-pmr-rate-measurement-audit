@@ -1,0 +1,11 @@
+﻿layer,cause_code,cause_label,n_pmr_groups,n_rate_groups,n_matched_groups,reason
+occupation,022,"-(Female) Malignant Neoplasms of Cervix Uteri, Corpus Uteri and Ovary",0,0,0,pmr_empty
+occupation,023,-(Male) Malignant Neoplasm of Prostate,0,0,0,pmr_empty
+occupation,037,Syphilis,0,0,0,pmr_empty
+occupation,042,"(Female/10Years+) Pregnancy, Childbirth and the Puerperium",0,0,0,pmr_empty
+occupation,045,Drug Overdose,0,23,0,pmr_empty
+industry,022,"-(Female) Malignant Neoplasms of Cervix Uteri, Corpus Uteri and Ovary",0,0,0,pmr_empty
+industry,023,-(Male) Malignant Neoplasm of Prostate,0,0,0,pmr_empty
+industry,037,Syphilis,0,0,0,pmr_empty
+industry,042,"(Female/10Years+) Pregnancy, Childbirth and the Puerperium",0,0,0,pmr_empty
+industry,045,Drug Overdose,0,20,0,pmr_empty
