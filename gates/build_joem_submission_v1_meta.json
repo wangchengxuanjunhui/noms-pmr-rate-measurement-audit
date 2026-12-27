@@ -1,0 +1,557 @@
+{
+ "generated": "2026-12-27 18:06:11",
+ "sources": {
+  "manuscript": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v1_JOEM.md",
+   "bytes": 38265,
+   "sha256": "8649d3aef9f58cf2af5d396636b4ab5c074311b2604c6245307f1b0d8713a6db"
+  },
+  "title_page": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Title_Page_JOEM.md",
+   "bytes": 3372,
+   "sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8"
+  },
+  "clinical": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Clinical_Relevance_JOEM.md",
+   "bytes": 357,
+   "sha256": "c62008aca38b3684b57c2fd8192bbf5f8d00765038a5a8fc81db783628bb79b1"
+  },
+  "table1": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Table1_JOEM.md",
+   "bytes": 1723,
+   "sha256": "84003f8a5687b195b563ad1524e1c07319626b410e51da259f396d0035662df4"
+  },
+  "table2": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Table2_JOEM.md",
+   "bytes": 1179,
+   "sha256": "f8192f634b30dafa8f8891d3d16349b15ef01dcfb018892c71b217befdf4e550"
+  },
+  "table3": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Table3_JOEM.md",
+   "bytes": 1626,
+   "sha256": "22d6945493e7b197c68735dccf1e9acc333cc71dfcb2b1f1171ec070c9e6be73"
+  },
+  "appendix": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Appendix_en_v1_JOEM.md",
+   "bytes": 32481,
+   "sha256": "56bf7fba1e347da6761c854abd2366cb2d34ca8b0c752884e5f2ac2af014d205"
+  },
+  "strobe": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v1_JOEM.md",
+   "bytes": 16013,
+   "sha256": "aae071e485eca5e1ca2b66b0089f1f94302792afeccc7a76c34231b25ee91c57"
+  }
+ },
+ "outputs": {
+  "main": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Submission_Manuscript_v1.docx",
+   "docx_bytes": 51382,
+   "docx_sha256": "e3b2d41e21026cb62b952fab8f0d2a7170e9fbe91bb3b5ebc7a4275893d2f0cd",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Submission_Manuscript_v1.pdf",
+   "pdf_bytes": 173177,
+   "pdf_sha256": "8b4727ad812d8b5016a7fab31a9d179814e6a2db602e9ac2063dd28c1a10ae31",
+   "pdf_pages": 12,
+   "docx_tables": 0,
+   "docx_table_shapes": [],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 2527,
+     "head": "Divergence between proportionate mortality ratios and age-adjusted mortality rates in US occupational mortality surveill"
+    },
+    {
+     "page": 2,
+     "chars": 3682,
+     "head": "public health monitoring and occupational comparisons, how they classify groups and order causes is a measurement questi"
+    },
+    {
+     "page": 3,
+     "chars": 3376,
+     "head": "implied by the published counts account for part of the pattern, and what data-availability gaps condition the compariso"
+    },
+    {
+     "page": 4,
+     "chars": 3473,
+     "head": "(or All Industries) point estimate. A pair was discordant when one metric classified the group as high and the other did"
+    },
+    {
+     "page": 5,
+     "chars": 3225,
+     "head": "description of six causes (007, 045, 020, 002, 033 and 039); and comparison of All Occupations and All Industries aggreg"
+    },
+    {
+     "page": 6,
+     "chars": 3553,
+     "head": "Table 3 and Figure 2 show six illustrative pairs. For occupation suicide (020), Computer and Mathematical had a PMR of 1"
+    },
+    {
+     "page": 7,
+     "chars": 3366,
+     "head": "algebraic identity and are not independent hypothesis tests. The industry all-cause reference was robust to restricting "
+    },
+    {
+     "page": 8,
+     "chars": 3650,
+     "head": "The pattern is consistent with what PMR measures. A PMR compares the cause-specific share of deaths in a group with the "
+    },
+    {
+     "page": 9,
+     "chars": 2071,
+     "head": "Although this audit uses US NOMS tables, the framework applies to any surveillance system that publishes PMRs and rates "
+    },
+    {
+     "page": 10,
+     "chars": 2323,
+     "head": "References 1. National Institute for Occupational Safety and Health. Worker Health Charts: National Occupational Mortali"
+    },
+    {
+     "page": 11,
+     "chars": 2236,
+     "head": "12. Violanti JM, Steege A. Law enforcement worker suicide: an updated national assessment. Policing. 2021;44(1):18-31. d"
+    },
+    {
+     "page": 12,
+     "chars": 3394,
+     "head": "22. Rosenman KD, Reilly MJ. Work-related asthma mortality, Michigan 2003–2023. J Occup Environ Med. 2025;67(6):459-461. "
+    }
+   ]
+  },
+  "title_page": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Title_Page_v1.docx",
+   "docx_bytes": 37964,
+   "docx_sha256": "13d47240a34e9c1fe5f9156dd007d9a3362d25bf0f184a08ab2012361c12b7ea",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Title_Page_v1.pdf",
+   "pdf_bytes": 102368,
+   "pdf_sha256": "f21e6fe6937675a20e9dc51c55bb21b0cd5c65b57af5ab7296cee22342d6f494",
+   "pdf_pages": 1,
+   "docx_tables": 0,
+   "docx_table_shapes": [],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 3254,
+     "head": "Title Page Manuscript title: Divergence between proportionate mortality ratios and age-adjusted mortality rates in US oc"
+    }
+   ]
+  },
+  "clinical": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Clinical_Relevance_v1.docx",
+   "docx_bytes": 36392,
+   "docx_sha256": "caa4b24d12834962e1627d7af520ec1f21763ed6f922c4d76f7662d09ff22e18",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Clinical_Relevance_v1.pdf",
+   "pdf_bytes": 60748,
+   "pdf_sha256": "daf2566029365907704d982de9eefe25cb08243413bde904ba0847addcd0a425",
+   "pdf_pages": 1,
+   "docx_tables": 0,
+   "docx_table_shapes": [],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 353,
+     "head": "Clinical Relevance Occupational clinicians who cite occupational mortality data should not treat a high proportionate mo"
+    }
+   ]
+  },
+  "table1": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table1_v1.docx",
+   "docx_bytes": 37844,
+   "docx_sha256": "95aaa218e4baf598eefc54afd671e61f29718dd3b97b0433162739c97636eaa4",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table1_v1.pdf",
+   "pdf_bytes": 100681,
+   "pdf_sha256": "da543a9c22d2c593be92e3dca4182e822777f03ea7d56e60a6542a61d63bb10a",
+   "pdf_pages": 1,
+   "docx_tables": 1,
+   "docx_table_shapes": [
+    [
+     20,
+     3
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 1512,
+     "head": "Table 1. PMR and age-adjusted rate classifications for 37 analysable causes, NOMS 2023 Measure Occupation layer Industry"
+    }
+   ]
+  },
+  "table2": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table2_v1.docx",
+   "docx_bytes": 37268,
+   "docx_sha256": "6763c5c1c20e348fab5c74c1f1bdb53d3e61ba9aae695de9bf145cd0513940c2",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table2_v1.pdf",
+   "pdf_bytes": 87638,
+   "pdf_sha256": "2141c65b522e311c5fff5af6a161e9d1246ab0e841d9e2c8ce65e80881fbc053",
+   "pdf_pages": 1,
+   "docx_tables": 1,
+   "docx_table_shapes": [
+    [
+     7,
+     3
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 1078,
+     "head": "Table 2. Discordance under alternative classification definitions Definition Occupation discordant, n (%) (95% CI) Indus"
+    }
+   ]
+  },
+  "table3": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table3_v1.docx",
+   "docx_bytes": 37828,
+   "docx_sha256": "5d195418af401ce9978d5cae4d7a8e3e2715d6ead97b1540817e486a26e8e570",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Table3_v1.pdf",
+   "pdf_bytes": 98281,
+   "pdf_sha256": "cff4d0d373e5e658cd9a571b9a166a0301a7605098fed6777db6e7ed8afbfc3e",
+   "pdf_pages": 1,
+   "docx_tables": 1,
+   "docx_table_shapes": [
+    [
+     7,
+     8
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 1419,
+     "head": "Table 3. Illustrative cause-group pairs with discordant or high-agreement classifications Layer and cause Group PMR (95%"
+    }
+   ]
+  },
+  "appendix": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Appendix_SDC2_v1.docx",
+   "docx_bytes": 64963,
+   "docx_sha256": "c28b2d973a57981bc821afa18773b21e897d2554aadc36c49d4cf078fcbc593a",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Appendix_SDC2_v1.pdf",
+   "pdf_bytes": 491274,
+   "pdf_sha256": "4fcd6600da2c3eeab31d0a273179f334c5ea3a5395aecbf8cce9c8c90c0567fe",
+   "pdf_pages": 8,
+   "docx_tables": 11,
+   "docx_table_shapes": [
+    [
+     43,
+     8
+    ],
+    [
+     38,
+     14
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     23,
+     10
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     31,
+     9
+    ],
+    [
+     39,
+     6
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 2993,
+     "head": "Supplementary Appendix (SDC 2) Measurement audit of proportionate mortality ratios and age-adjusted mortality rates in t"
+    },
+    {
+     "page": 2,
+     "chars": 4049,
+     "head": "Code Cause label (NOMS) Occ PMR groups Occ rate groups Ind PMR groups Ind rate groups Analysable Reason if excluded 036 "
+    },
+    {
+     "page": 3,
+     "chars": 3719,
+     "head": "Code Cause label (NOMS) Occ n Occ ρ Occ τ-b Occ top-5 overlap Occ top-10 overlap Occ discordant n (%) Ind n Ind ρ Ind τ-"
+    },
+    {
+     "page": 4,
+     "chars": 4037,
+     "head": "Table A4. Robustness checks Check Layer Units (n) Discordant / total Discordant % (95% CI) Other result R3 leaf causes o"
+    },
+    {
+     "page": 5,
+     "chars": 3953,
+     "head": "A5.2 Crude PMR from death counts versus published age-adjusted PMR, occupation suicide (020) Occupation group All-cause "
+    },
+    {
+     "page": 6,
+     "chars": 3502,
+     "head": "Excluded causes and unmatched labels Layer Code Cause label PMR groups Rate groups Matched groups Reason occupation 022 "
+    },
+    {
+     "page": 7,
+     "chars": 3783,
+     "head": "Code Cause Period Occ PMR groups Occ rate groups Ind PMR groups Ind rate groups All Occupations rate (95% CI) All Indust"
+    },
+    {
+     "page": 8,
+     "chars": 1642,
+     "head": "Code Cause All Occupations rate (95% CI) All Industries rate (95% CI) Absolute difference CI overlap 027 -Malignant Neop"
+    }
+   ]
+  },
+  "strobe": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_STROBE_SDC1_v1.docx",
+   "docx_bytes": 44986,
+   "docx_sha256": "aa9f5af238f28daee09d04e9ed37586c1e84311d24c61c647bd0efbbb7875f0e",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_STROBE_SDC1_v1.pdf",
+   "pdf_bytes": 231819,
+   "pdf_sha256": "dbe5266a0d7e10350097103ca48123f6da894df06fa77881263b51f82cb870ce",
+   "pdf_pages": 3,
+   "docx_tables": 2,
+   "docx_table_shapes": [
+    [
+     35,
+     5
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 7380,
+     "head": "STROBE checklist · Manuscript_en_v1_JOEM.md Date: 2026-12-27 ｜ Manuscript: Manuscript_en_v1_JOEM.md (162 lines, 4,079 ma"
+    },
+    {
+     "page": 2,
+     "chars": 6766,
+     "head": "# STROBE item Manuscript location Status Explanation 12b Describe any methods used to examine subgroups and interactions"
+    },
+    {
+     "page": 3,
+     "chars": 1257,
+     "head": "Summary Status Items Count Reported 1a 1b 2 3 4 5 6a 7 8 9 10 11 12a 12b 12c 12d 12e 13a 13b 13c 14a 14b 14c 15 16a 16b "
+    }
+   ]
+  }
+ },
+ "pdf_word_pages": {
+  "main": 12,
+  "title_page": 1,
+  "clinical": 1,
+  "table1": 1,
+  "table2": 1,
+  "table3": 1,
+  "appendix": 8,
+  "strobe": 3
+ },
+ "parity": [
+  {
+   "file": "manuscript",
+   "lines_checked": 95,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "title_page",
+   "lines_checked": 23,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "clinical",
+   "lines_checked": 2,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "table1",
+   "tables": 1,
+   "cells_checked": 60,
+   "cells_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "table2",
+   "tables": 1,
+   "cells_checked": 21,
+   "cells_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "table3",
+   "tables": 1,
+   "cells_checked": 56,
+   "cells_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "appendix",
+   "lines_checked": 23,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "appendix",
+   "tables": 11,
+   "cells_checked": 1955,
+   "cells_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "strobe",
+   "lines_checked": 9,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "strobe",
+   "tables": 2,
+   "cells_checked": 190,
+   "cells_missing": 0,
+   "missing_sample": []
+  }
+ ],
+ "structure_checks": [
+  {
+   "name": "abstract_words_le_135",
+   "pass": true,
+   "detail": 133
+  },
+  {
+   "name": "keywords_5_to_7",
+   "pass": true,
+   "detail": 6
+  },
+  {
+   "name": "learning_outcomes_2_to_3",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "name": "refs_1_to_26",
+   "pass": true,
+   "detail": 26
+  },
+  {
+   "name": "main_no_embedded_tables",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "main_blinded",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "doi_hyperlinks",
+   "pass": true,
+   "detail": {
+    "hyperlinks": 24,
+    "doi_links_in_source": 24
+   }
+  },
+  {
+   "name": "no_markdown_residue",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "title_page_fields",
+   "pass": true,
+   "detail": {
+    "missing": [],
+    "running_head_chars": 38
+   }
+  },
+  {
+   "name": "clinical_relevance_le_50_words",
+   "pass": true,
+   "detail": 43
+  },
+  {
+   "name": "table_shapes_match_source",
+   "pass": true,
+   "detail": {
+    "table1": {
+     "expected": [
+      20,
+      3
+     ],
+     "got": [
+      20,
+      3
+     ]
+    },
+    "table2": {
+     "expected": [
+      7,
+      3
+     ],
+     "got": [
+      7,
+      3
+     ]
+    },
+    "table3": {
+     "expected": [
+      7,
+      8
+     ],
+     "got": [
+      7,
+      8
+     ]
+    }
+   }
+  },
+  {
+   "name": "appendix_11_tables",
+   "pass": true,
+   "detail": 11
+  },
+  {
+   "name": "strobe_2_tables",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "name": "source_hash_unchanged",
+   "pass": true,
+   "detail": {
+    "manuscript": "8649d3aef9f58cf2af5d396636b4ab5c074311b2604c6245307f1b0d8713a6db",
+    "title_page": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8",
+    "clinical": "c62008aca38b3684b57c2fd8192bbf5f8d00765038a5a8fc81db783628bb79b1",
+    "table1": "84003f8a5687b195b563ad1524e1c07319626b410e51da259f396d0035662df4",
+    "table2": "f8192f634b30dafa8f8891d3d16349b15ef01dcfb018892c71b217befdf4e550",
+    "table3": "22d6945493e7b197c68735dccf1e9acc333cc71dfcb2b1f1171ec070c9e6be73",
+    "appendix": "56bf7fba1e347da6761c854abd2366cb2d34ca8b0c752884e5f2ac2af014d205",
+    "strobe": "aae071e485eca5e1ca2b66b0089f1f94302792afeccc7a76c34231b25ee91c57"
+   }
+  }
+ ],
+ "problems": [],
+ "all_pass": true
+}

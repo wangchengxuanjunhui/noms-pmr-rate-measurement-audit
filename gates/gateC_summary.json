@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-27 18:30:30",
+  "results": [
+    {
+      "file": "JOEM_Submission_Manuscript_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "36874"
+    },
+    {
+      "file": "JOEM_Title_Page_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "3254"
+    },
+    {
+      "file": "JOEM_Clinical_Relevance_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "353"
+    },
+    {
+      "file": "JOEM_Table1_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "653"
+    },
+    {
+      "file": "JOEM_Table2_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "410"
+    },
+    {
+      "file": "JOEM_Table3_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "569"
+    },
+    {
+      "file": "JOEM_Appendix_SDC2_v1_1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "6399"
+    },
+    {
+      "file": "JOEM_STROBE_SDC1_v1_1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "2685"
+    },
+    {
+      "file": "Cover_Letter_JOEM_v1.docx",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "4443"
+    },
+    {
+      "file": "Manuscript_en_v1_JOEM.md",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "38144"
+    },
+    {
+      "file": "Appendix_en_v1_1_JOEM.md",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "32025"
+    },
+    {
+      "file": "STROBE_checklist_en_v1_1_JOEM.md",
+      "returncode": 0,
+      "FAIL": 0,
+      "WARN": 0,
+      "conclusion": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+      "chars": "15888"
+    }
+  ]
+}

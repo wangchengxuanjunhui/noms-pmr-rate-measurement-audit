@@ -1,0 +1,42 @@
+{
+  "built_from": "Manuscript_en_v2_JOH.md",
+  "source_sha256": "7da702eaf3456ea35668fe5dc4f1aaaff1ec9ca41a194a1d078e99d26fd9b85f",
+  "abstract_words": 133,
+  "learning_words": 76,
+  "learning_bullets": 3,
+  "main_words": 4079,
+  "clinical_words": 43,
+  "keywords": 6,
+  "references": 26,
+  "tables": 3,
+  "outputs": {
+    "Manuscript_en_v1_JOEM.md": {
+      "bytes": 38265,
+      "sha256": "8649d3aef9f58cf2af5d396636b4ab5c074311b2604c6245307f1b0d8713a6db"
+    },
+    "Title_Page_JOEM.md": {
+      "bytes": 3372,
+      "sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8"
+    },
+    "Clinical_Relevance_JOEM.md": {
+      "bytes": 357,
+      "sha256": "c62008aca38b3684b57c2fd8192bbf5f8d00765038a5a8fc81db783628bb79b1"
+    },
+    "Table1_JOEM.md": {
+      "bytes": 1723,
+      "sha256": "84003f8a5687b195b563ad1524e1c07319626b410e51da259f396d0035662df4"
+    },
+    "Table2_JOEM.md": {
+      "bytes": 1179,
+      "sha256": "f8192f634b30dafa8f8891d3d16349b15ef01dcfb018892c71b217befdf4e550"
+    },
+    "Table3_JOEM.md": {
+      "bytes": 1626,
+      "sha256": "22d6945493e7b197c68735dccf1e9acc333cc71dfcb2b1f1171ec070c9e6be73"
+    },
+    "Appendix_en_v1_JOEM.md": {
+      "bytes": 32481,
+      "sha256": "56bf7fba1e347da6761c854abd2366cb2d34ca8b0c752884e5f2ac2af014d205"
+    }
+  }
+}

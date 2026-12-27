@@ -1,0 +1,278 @@
+{
+ "generated": "2026-12-27 18:10:48",
+ "sources": {
+  "appendix": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Appendix_en_v1_1_JOEM.md",
+   "bytes": 32472,
+   "sha256": "f53fe8412bc2be04a4c5944df9598df4e50bc308aec5784714c8c4e0b4227525"
+  },
+  "strobe": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v1_1_JOEM.md",
+   "bytes": 16019,
+   "sha256": "b3dec43fcd36acb611d018d1d55697fdec4f1b6f84b89bd49c9e30189b3b3a5e"
+  }
+ },
+ "outputs": {
+  "appendix": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Appendix_SDC2_v1_1.docx",
+   "docx_bytes": 64906,
+   "docx_sha256": "a70310e40b88840bb8462470db8c734500889eb456fa31695afba68768fc5626",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_Appendix_SDC2_v1_1.pdf",
+   "pdf_bytes": 480725,
+   "pdf_sha256": "a646e1850824f53b635dc644a7d4beffe852c755029018f30704e6910a75d357",
+   "pdf_pages": 8,
+   "pdf_word_pages": 8,
+   "tables": 11,
+   "docx_table_shapes": [
+    [
+     43,
+     8
+    ],
+    [
+     38,
+     14
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     23,
+     10
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     31,
+     9
+    ],
+    [
+     39,
+     6
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 2993,
+     "head": "Supplementary Appendix (SDC 2) Measurement audit of proportionate mortality ratios and age-adjusted mortality rates in t"
+    },
+    {
+     "page": 2,
+     "chars": 4049,
+     "head": "Code Cause label (NOMS) Occ PMR groups Occ rate groups Ind PMR groups Ind rate groups Analysable Reason if excluded 036 "
+    },
+    {
+     "page": 3,
+     "chars": 3719,
+     "head": "Code Cause label (NOMS) Occ n Occ ρ Occ τ-b Occ top-5 overlap Occ top-10 overlap Occ discordant n (%) Ind n Ind ρ Ind τ-"
+    },
+    {
+     "page": 4,
+     "chars": 4047,
+     "head": "Table A4. Robustness checks Check Layer Units (n) Discordant / total Discordant % (95% CI) Other result R3 leaf causes o"
+    },
+    {
+     "page": 5,
+     "chars": 3953,
+     "head": "A5.2 Crude PMR from death counts versus published age-adjusted PMR, occupation suicide (020) Occupation group All-cause "
+    },
+    {
+     "page": 6,
+     "chars": 3502,
+     "head": "Excluded causes and unmatched labels Layer Code Cause label PMR groups Rate groups Matched groups Reason occupation 022 "
+    },
+    {
+     "page": 7,
+     "chars": 3783,
+     "head": "Code Cause Period Occ PMR groups Occ rate groups Ind PMR groups Ind rate groups All Occupations rate (95% CI) All Indust"
+    },
+    {
+     "page": 8,
+     "chars": 1642,
+     "head": "Code Cause All Occupations rate (95% CI) All Industries rate (95% CI) Absolute difference CI overlap 027 -Malignant Neop"
+    }
+   ]
+  },
+  "strobe": {
+   "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_STROBE_SDC1_v1_1.docx",
+   "docx_bytes": 44991,
+   "docx_sha256": "d96b09561bcdc7c5f46efd8a1f8e368b057a90cc7b67a95a4d5e3d53b2f4a2ac",
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\JOEM_STROBE_SDC1_v1_1.pdf",
+   "pdf_bytes": 231857,
+   "pdf_sha256": "01947f417fd422520891542694527168d92f2f37296888d291c549bfec4a15ab",
+   "pdf_pages": 3,
+   "pdf_word_pages": 3,
+   "tables": 2,
+   "docx_table_shapes": [
+    [
+     35,
+     5
+    ],
+    [
+     5,
+     3
+    ]
+   ],
+   "page_map": [
+    {
+     "page": 1,
+     "chars": 7382,
+     "head": "STROBE checklist · Manuscript_en_v1_JOEM.md Date: 2026-12-27 ｜ Manuscript: Manuscript_en_v1_JOEM.md (162 lines, 4,079 ma"
+    },
+    {
+     "page": 2,
+     "chars": 6766,
+     "head": "# STROBE item Manuscript location Status Explanation 12b Describe any methods used to examine subgroups and interactions"
+    },
+    {
+     "page": 3,
+     "chars": 1261,
+     "head": "Summary Status Items Count Reported 1a 1b 2 3 4 5 6a 7 8 9 10 11 12a 12b 12c 12d 12e 13a 13b 13c 14a 14b 14c 15 16a 16b "
+    }
+   ]
+  }
+ },
+ "parity": [
+  {
+   "file": "appendix",
+   "lines_checked": 23,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "appendix",
+   "tables": 11,
+   "cells_checked": 1955,
+   "cells_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "strobe",
+   "lines_checked": 9,
+   "lines_missing": 0,
+   "missing_sample": []
+  },
+  {
+   "file": "strobe",
+   "tables": 2,
+   "cells_checked": 190,
+   "cells_missing": 0,
+   "missing_sample": []
+  }
+ ],
+ "structure_checks": [
+  {
+   "name": "appendix_table_shapes",
+   "pass": true,
+   "detail": [
+    [
+     43,
+     8
+    ],
+    [
+     38,
+     14
+    ],
+    [
+     12,
+     8
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     23,
+     10
+    ],
+    [
+     12,
+     3
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     31,
+     9
+    ],
+    [
+     39,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "strobe_table_shapes",
+   "pass": true,
+   "detail": [
+    [
+     35,
+     5
+    ],
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "appendix_no_internal_path_docx",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "strobe_no_internal_path_docx",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no_markdown_residue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "source_hash_unchanged",
+   "pass": true,
+   "detail": {
+    "appendix": "f53fe8412bc2be04a4c5944df9598df4e50bc308aec5784714c8c4e0b4227525",
+    "strobe": "b3dec43fcd36acb611d018d1d55697fdec4f1b6f84b89bd49c9e30189b3b3a5e"
+   }
+  },
+  {
+   "name": "v1_files_untouched",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "problems": [],
+ "all_pass": true
+}

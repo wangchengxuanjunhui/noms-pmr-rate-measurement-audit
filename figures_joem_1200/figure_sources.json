@@ -1,0 +1,42 @@
+{
+  "generated": "2026-12-27",
+  "script": "make_figures_noms_joem1200.py",
+  "files": {
+    "Figure1.png": {
+      "bytes": 877475,
+      "sha256": "2c74fd86bac0368eed107b5630788b8f355c2ffadb985f55668959f4b1deb1ee"
+    },
+    "Figure1.tif": {
+      "bytes": 3428762,
+      "sha256": "59cb19f24f7ea27c3e1eb287082e42bdd982e4eacedfbbf280e9fbb5420ce465"
+    },
+    "Figure1_source.csv": {
+      "bytes": 5384,
+      "sha256": "496297474ea7b75784c3e7cbf9a767d5252ff1fb4d7d89462d0976fefd284e84"
+    },
+    "Figure2.png": {
+      "bytes": 1180053,
+      "sha256": "e4b1573b59dcce0868a18764225724696e39ece1fcc754cf535c0cf26d2fb9d4"
+    },
+    "Figure2.tif": {
+      "bytes": 3945224,
+      "sha256": "40b18dfa54a11d659f27ac7f34e79257469a6392c3ad8755ddd512665317ec93"
+    },
+    "Figure2_source.csv": {
+      "bytes": 16945,
+      "sha256": "1c209abba91b53821cc7cd86547a891b3a5eaa6037322286ba77e1ca34abefc4"
+    },
+    "Figure3.png": {
+      "bytes": 1462131,
+      "sha256": "574a9cbde87088d734fb5281589c64e315b235c841d29a2272863dce44a17d93"
+    },
+    "Figure3.tif": {
+      "bytes": 4154678,
+      "sha256": "77dcd9e84961c4292de078441333cade15d824278a29527cd761eedfeb41d673"
+    },
+    "Figure3_source.csv": {
+      "bytes": 3206,
+      "sha256": "58ad521f59088598a9924b920af01802616f45b62d64d73dccccd95f6286ed4a"
+    }
+  }
+}

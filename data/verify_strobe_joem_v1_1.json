@@ -1,0 +1,242 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v1_1_JOEM.md",
+ "sha256": "b3dec43fcd36acb611d018d1d55697fdec4f1b6f84b89bd49c9e30189b3b3a5e",
+ "manuscript_sha256": "8649d3aef9f58cf2af5d396636b4ab5c074311b2604c6245307f1b0d8713a6db",
+ "appendix_sha256": "f53fe8412bc2be04a4c5944df9598df4e50bc308aec5784714c8c4e0b4227525",
+ "title_page_sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8",
+ "checks_total": 46,
+ "checks_failed": 0,
+ "passed": true,
+ "checks": [
+  {
+   "id": "file_sha_strobe",
+   "pass": true,
+   "detail": "b3dec43fcd36acb611d018d1d55697fdec4f1b6f84b89bd49c9e30189b3b3a5e"
+  },
+  {
+   "id": "ms_lines_162",
+   "pass": true,
+   "detail": "lines=162"
+  },
+  {
+   "id": "app_lines_297",
+   "pass": true,
+   "detail": "lines=297"
+  },
+  {
+   "id": "tp_lines_45",
+   "pass": true,
+   "detail": "lines=45"
+  },
+  {
+   "id": "refs_26",
+   "pass": true,
+   "detail": "count=26"
+  },
+  {
+   "id": "strobe_is_ref25",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "wilson_is_ref26",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "joem_selfcites_11_21_24",
+   "pass": true,
+   "detail": "joem_refs=[11, 21, 22, 23, 24]"
+  },
+  {
+   "id": "no_joh_refs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "row_count_34",
+   "pass": true,
+   "detail": "rows=34"
+  },
+  {
+   "id": "item_order_exact",
+   "pass": true,
+   "detail": "ids=['1a', '1b', '2', '3', '4', '5', '6a', '6b', '7', '8', '9', '10', '11', '12a', '12b', '12c', '12d', '12e', '13a', '13b', '13c', '14a', '14b', '14c', '15', '16a', '16b', '16c', '17', '18', '19', '20', '21', '22']"
+  },
+  {
+   "id": "reported_33",
+   "pass": true,
+   "detail": "reported=33"
+  },
+  {
+   "id": "na_1_6b",
+   "pass": true,
+   "detail": "na=['6b']"
+  },
+  {
+   "id": "no_partial_pending",
+   "pass": true,
+   "detail": "partial=[] pending=[]"
+  },
+  {
+   "id": "summary_text_33_100",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_a1_a8_present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "anchors_in_range",
+   "pass": true,
+   "detail": "bad=[]"
+  },
+  {
+   "id": "keyword_anchors",
+   "pass": true,
+   "detail": "missing=[]"
+  },
+  {
+   "id": "item22_ms_ethics",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "item22_tp_funding",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "item22_tp_data_repo",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "item22_tp_ai",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_token_A8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "abstract_words_133",
+   "pass": true,
+   "detail": "wc=133"
+  },
+  {
+   "id": "abstract_sections",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "learning_outcomes_3_bullets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "keywords_6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_lines_162",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_words_4079",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_abstract_133",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_refs_26",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_a1_a8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_title_page",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "verification_basis",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "sdc1_reference",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "strobe_refs_v1_1_appendix",
+   "pass": true,
+   "detail": "count=3"
+  },
+  {
+   "id": "appendix_no_internal_path",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v1_appendix_hash_unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v1_strobe_hash_unchanged",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

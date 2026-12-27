@@ -40,6 +40,14 @@
    "bytes": 35719,
    "sha256": "2d1a6bb6f94617a7ae1fc6f45d8e625de8aa32df21ebd056ecb3dd75fb5ec44c"
   },
+  "data/verify_cover_letter_joem_v1.json": {
+   "bytes": 3121,
+   "sha256": "5fc2753b4e6c1b640018acc900371e459d107ed8564e5537bf311041d2745788"
+  },
+  "data/verify_joem_v1_result.json": {
+   "bytes": 37753,
+   "sha256": "8c00969038188084548f77f7c2bf8f0fcb2fcbfe3900a449aba1888a6ce6ea1a"
+  },
   "data/verify_numbers_en_v1_result.json": {
    "bytes": 31929,
    "sha256": "dbd00688add54e1b669032b4a3dc325d916b53045c8d2c92af3fb125cb8c5580"
@@ -51,6 +59,14 @@
   "data/verify_stage2_result.json": {
    "bytes": 355473,
    "sha256": "421f3ff98dbecad8827839a02965a1f6fda637e0516dc35426e644849eb49269"
+  },
+  "data/verify_strobe_joem_v1_1.json": {
+   "bytes": 4511,
+   "sha256": "abc66f9d970197519e1dfa38fa9c63e6e0c0134ececb0f4a70d2acb3bd05b165"
+  },
+  "data/verify_submission_package_joem_v1.json": {
+   "bytes": 17195,
+   "sha256": "f2c14f40854d3056061a2d81caf5d457606ac329244254a16922a9c537615ec6"
   },
   "data/whc_cache/noms_about.html": {
    "bytes": 32606,
@@ -1268,6 +1284,70 @@
    "bytes": 4115,
    "sha256": "67ab724379aa2b86100078c993efea658450164b2c0d749d29fe56a6d0d1620b"
   },
+  "figures_joem_1200/Figure1.png": {
+   "bytes": 877475,
+   "sha256": "2c74fd86bac0368eed107b5630788b8f355c2ffadb985f55668959f4b1deb1ee"
+  },
+  "figures_joem_1200/Figure1.tif": {
+   "bytes": 3428762,
+   "sha256": "59cb19f24f7ea27c3e1eb287082e42bdd982e4eacedfbbf280e9fbb5420ce465"
+  },
+  "figures_joem_1200/Figure1_source.csv": {
+   "bytes": 5384,
+   "sha256": "496297474ea7b75784c3e7cbf9a767d5252ff1fb4d7d89462d0976fefd284e84"
+  },
+  "figures_joem_1200/Figure2.png": {
+   "bytes": 1180053,
+   "sha256": "e4b1573b59dcce0868a18764225724696e39ece1fcc754cf535c0cf26d2fb9d4"
+  },
+  "figures_joem_1200/Figure2.tif": {
+   "bytes": 3945224,
+   "sha256": "40b18dfa54a11d659f27ac7f34e79257469a6392c3ad8755ddd512665317ec93"
+  },
+  "figures_joem_1200/Figure2_source.csv": {
+   "bytes": 16945,
+   "sha256": "1c209abba91b53821cc7cd86547a891b3a5eaa6037322286ba77e1ca34abefc4"
+  },
+  "figures_joem_1200/Figure3.png": {
+   "bytes": 1462131,
+   "sha256": "574a9cbde87088d734fb5281589c64e315b235c841d29a2272863dce44a17d93"
+  },
+  "figures_joem_1200/Figure3.tif": {
+   "bytes": 4154678,
+   "sha256": "77dcd9e84961c4292de078441333cade15d824278a29527cd761eedfeb41d673"
+  },
+  "figures_joem_1200/Figure3_source.csv": {
+   "bytes": 3206,
+   "sha256": "58ad521f59088598a9924b920af01802616f45b62d64d73dccccd95f6286ed4a"
+  },
+  "figures_joem_1200/figure_sources.json": {
+   "bytes": 1320,
+   "sha256": "e93d8f15f663ee775f662244e0b6f803970393abc49056917ce18ecc9990b876"
+  },
+  "gates/B22改投选刊三档重列_20261227.md": {
+   "bytes": 17391,
+   "sha256": "6bc3d631a6469bb34de4c87304ae826c8889168941da3230d89c162d22db07b8"
+  },
+  "gates/B22改投选刊核验_JOEM_20261227.md": {
+   "bytes": 9687,
+   "sha256": "94a2746dcae0d00e721a5faca0a7c85f8390aaa934494d8c74c1af2621382735"
+  },
+  "gates/build_joem_sdc_v1_1_meta.json": {
+   "bytes": 6150,
+   "sha256": "deaf179a86733874125b0ffb583a998655afb0128e55dc5f3cf393edef02548b"
+  },
+  "gates/build_joem_submission_v1_meta.json": {
+   "bytes": 16516,
+   "sha256": "1151132dcdf43b897688de526d13125fc560face7175ebff6d0ac2d0d9cc4d25"
+  },
+  "gates/build_joem_v1_meta.json": {
+   "bytes": 1344,
+   "sha256": "c03fbeadb2bdb56349b2115677b38f296ff5c4929aa0cce285e861b4aee6d5e3"
+  },
+  "gates/cover_letter_joem_v1_meta.json": {
+   "bytes": 1044,
+   "sha256": "36215c8a6ff914d441640ad0b7ed25864c43f2e577ed976e36a0a335eacf7d82"
+  },
   "gates/GateA_proof_Appendix_en_v2_JOH.docx": {
    "bytes": 63615,
    "sha256": "2c2d0afc24dcd150e0a6369b928fc038339c227e89ed893c5eb34bd93ebd6189"
@@ -1312,13 +1392,61 @@
    "bytes": 3875,
    "sha256": "1ce16bfa767168b6e5354469665b7a1ac14c7a1b48e608506230e0bce72d32a7"
   },
+  "gates/gateB_joem_v1_deepseek_raw.json": {
+   "bytes": 5422,
+   "sha256": "c77c1036e3b51989d7c1f7e0ddebdd2dfc0cfa8b5bc3081523bc9035e4c288cf"
+  },
+  "gates/gateB_joem_v1_kimi_raw.json": {
+   "bytes": 9712,
+   "sha256": "92666ea027ff3b9c6a4db3d80401b23027473bf41762acb5fe8bb9a460a0f48d"
+  },
+  "gates/gateB_joem_v1_seed_raw.json": {
+   "bytes": 3582,
+   "sha256": "df5475650b88b16fcb44b2ec006861de5f9ac4adccf63606c7547f201d18dbbc"
+  },
+  "gates/gateB_joem_v1_zhipu_raw.json": {
+   "bytes": 4154,
+   "sha256": "597850fcb54ed4c602c73ae68812557d44ec139f70fb1a38bceeec03031a2625"
+  },
+  "gates/gateC_summary.json": {
+   "bytes": 2817,
+   "sha256": "e03681cc6b112059461add071f0b0e45bf2ac1671c06d50e0f021c30de02be4d"
+  },
+  "gates/JOEM_Appendix_v1_1清理与STROBE同步核验记录_20261227.md": {
+   "bytes": 6028,
+   "sha256": "f9dc02a039cad5ed5323d2e705d0493d99af3d822bd28d4b06fb39daec713300"
+  },
+  "gates/JOEM_CoverLetter_v1与投稿包制作核验记录_20261227.md": {
+   "bytes": 10956,
+   "sha256": "57cd2f8bf16074a66d7848ea2725f1decffd43ccb54f685a9c1b9a235f5771de"
+  },
+  "gates/joem_lock_ledger_check.json": {
+   "bytes": 709,
+   "sha256": "55df9a7e555177133bd0332d285beab3e49627360beaed0048a753ce63746dcc"
+  },
+  "gates/JOEM_STROBE_v1制作核验记录_20261227.md": {
+   "bytes": 6602,
+   "sha256": "6f70989f858bd833c784594f73a930d239adb1399a32eb6090e651d179647e64"
+  },
+  "gates/JOEM官方Scope与作者须知直读核验_20261227.md": {
+   "bytes": 18255,
+   "sha256": "a922b8c19fc4eddc39b15c11629d1895e996b8f1c22710c77b78bca26489f19e"
+  },
+  "gates/JOEM投稿Word与PDF制作及门A逐页目检记录_20261227.md": {
+   "bytes": 10031,
+   "sha256": "0e43fdd62e964e58f8a638a34e207b27e188c64cc7971eeb5552bc5e51179119"
+  },
+  "gates/JOEM转换稿v1制作与核验记录_20261227.md": {
+   "bytes": 8291,
+   "sha256": "eeca1811c8220bb044aa4c1af94f326d99eb61033e21f4e3e08850ed32a3a88d"
+  },
   "gates/Numbers_traceability.md": {
    "bytes": 7620,
    "sha256": "011ba606b18bbc5846c313e576078ccbd96bf74798725dccc9e473a530cbcd3c"
   },
   "gates/Quality_gate_report.md": {
    "bytes": 296,
-   "sha256": "66ed723c9074e0f1374859d7d910298d2359505f59ad7f3f7d89558d1443681c"
+   "sha256": "46c9f3ca2442219e145169e98a91d9948fb7096406d5ef5a25499c1ab2ff0fe9"
   },
   "gates/writing_gate_Appendix_en_v2_JOH_v2.txt": {
    "bytes": 9266,
@@ -1340,6 +1468,22 @@
    "bytes": 23836,
    "sha256": "a655bdc1c68f68759ba502ee97f1333b6525215e3678ad255fca99cc6d509b17"
   },
+  "gates/官方快照_JOEM/JOEM_About_the_Journal_20261227.txt": {
+   "bytes": 4242,
+   "sha256": "c364d9d503e111720cc07346065b07eabe09296e13d0b59099831538f3139ba2"
+  },
+  "gates/官方快照_JOEM/JOEM_Information_for_Authors_Effective_Dec2026.pdf": {
+   "bytes": 1151733,
+   "sha256": "b24aea24a5274ddb6c4fbe344fa7b73c97cc5cfb9712b374cd84d87e8a873bbb"
+  },
+  "gates/官方快照_JOEM/JOEM_Information_for_Authors_Effective_Dec2026.txt": {
+   "bytes": 91553,
+   "sha256": "ee1b356dfed10df73c6ae4cd32b0ae86307e6a052dc472e2aadfcd29e66704b4"
+  },
+  "gates/官方快照_JOEM/JOEM官方原文抓取清单_20261227.json": {
+   "bytes": 2215,
+   "sha256": "7249c383a11db646b46d2e3bae956c5bf75fa222eae1689030218d4236bf903e"
+  },
   "gates/对抗自审_en_v1_JOH.md": {
    "bytes": 9958,
    "sha256": "93a066143fc01b15419d47664cfe8934b89f726f706a0b1d2015ff91a6940ca7"
@@ -1348,17 +1492,29 @@
    "bytes": 7200,
    "sha256": "b3386016bb382ddc8ca6534441c1749d38bbb3ca6486167c87df967709996163"
   },
+  "gates/对抗自审_JOEM_v1.md": {
+   "bytes": 12712,
+   "sha256": "1597e9f9e74b45b670522bde0f864026a596ad5afba5a04efd3ff7d150a3fb2a"
+  },
   "gates/投稿前检查记录_JOH.md": {
    "bytes": 11240,
    "sha256": "0c2886eff6e725af10fa7bf2d14d49543eab2db7dcded11e995d77aec59e73ac"
+  },
+  "gates/投稿包_JOEM_v1_清单.md": {
+   "bytes": 10411,
+   "sha256": "e9aa7f8a0bb7007cfecb2c5d71c332d9a9de573e7cc630c040919cdd89dcf348"
+  },
+  "gates/投稿包清单_JOEM_v1.json": {
+   "bytes": 10929,
+   "sha256": "3c48075ad1dda573afef3d47c70e26b1f98b224c6a133d3cdb267b4678eaf8d2"
   },
   "gates/本刊自引检索与核验_JOH.md": {
    "bytes": 4042,
    "sha256": "f6e81f90d1c5f5a4b4b1c1cf529547d365151c27a4281df67d4cc7e727b8ecd6"
   },
   "gates/目标刊推荐.md": {
-   "bytes": 23493,
-   "sha256": "c020c1af8bfd5ccfeea9e0040e9017a0747e5946449bf2194b7f8677585f7db4"
+   "bytes": 32489,
+   "sha256": "fbb23c7694a0a58e66f8ca8ceab562e118aae2ea8285856035485043f26e38a8"
   },
   "gates/移交A车道投稿清单.md": {
    "bytes": 6499,
@@ -1372,29 +1528,125 @@
    "bytes": 2412,
    "sha256": "88b53a21daa3b7ab684d94bac4d4285a9d1883635fcb66a0f953bb38c06456a1"
   },
+  "gates/门C_机械检查记录_JOEM_v1.md": {
+   "bytes": 4165,
+   "sha256": "009cd14ab8440382284136ce0d2e16fffb3b3d71842e7bf80bd642c436c0cf08"
+  },
   "LICENSE": {
    "bytes": 1092,
    "sha256": "a8378630425dda75074f008d021223feade7fe5b8772261145753344bc139a23"
   },
-  "manuscript/Appendix_en_v2_JOH.md": {
-   "bytes": 32440,
-   "sha256": "f63fd829f13460524ab2620d1098ddeb76697f06b7fb165ce8e52eb6b4aa30b4"
+  "manuscript/Appendix_en_v1_1_JOEM.md": {
+   "bytes": 32472,
+   "sha256": "f53fe8412bc2be04a4c5944df9598df4e50bc308aec5784714c8c4e0b4227525"
   },
-  "manuscript/Cover_Letter_JOH.md": {
-   "bytes": 2892,
-   "sha256": "48fd27c2e4b5666c7ea24996fb4fd0a9e8a9cbb8f7122d18854d72241852e709"
+  "manuscript/Clinical_Relevance_JOEM.md": {
+   "bytes": 357,
+   "sha256": "c62008aca38b3684b57c2fd8192bbf5f8d00765038a5a8fc81db783628bb79b1"
   },
-  "manuscript/Manuscript_en_v2_JOH.md": {
-   "bytes": 44364,
-   "sha256": "7da702eaf3456ea35668fe5dc4f1aaaff1ec9ca41a194a1d078e99d26fd9b85f"
+  "manuscript/Cover_Letter_JOEM_v1.docx": {
+   "bytes": 37636,
+   "sha256": "2a09a90cfd83246c40edddefb5d5dccc0f4a3102cb8b22a1197a11c703b16fb6"
   },
-  "manuscript/STROBE_checklist_en_v2_JOH.md": {
-   "bytes": 12648,
-   "sha256": "2e731fc72deab19cb7016cb4b6249ff806e90c0fae4b57d25c5602f4c304bc4e"
+  "manuscript/Cover_Letter_JOEM_v1.md": {
+   "bytes": 4899,
+   "sha256": "5f5cb464c20db6aecb0cedc2305acb3e7004e8b585d74ac45c3f75ac320d3571"
+  },
+  "manuscript/Cover_Letter_JOEM_v1.pdf": {
+   "bytes": 96185,
+   "sha256": "2c54d4091c749f1409253c7af407e01920aac81642a022e976aed24f05bcc531"
+  },
+  "manuscript/JOEM_Appendix_SDC2_v1_1.docx": {
+   "bytes": 64906,
+   "sha256": "a70310e40b88840bb8462470db8c734500889eb456fa31695afba68768fc5626"
+  },
+  "manuscript/JOEM_Appendix_SDC2_v1_1.pdf": {
+   "bytes": 480725,
+   "sha256": "a646e1850824f53b635dc644a7d4beffe852c755029018f30704e6910a75d357"
+  },
+  "manuscript/JOEM_Clinical_Relevance_v1.docx": {
+   "bytes": 36392,
+   "sha256": "caa4b24d12834962e1627d7af520ec1f21763ed6f922c4d76f7662d09ff22e18"
+  },
+  "manuscript/JOEM_Clinical_Relevance_v1.pdf": {
+   "bytes": 60748,
+   "sha256": "daf2566029365907704d982de9eefe25cb08243413bde904ba0847addcd0a425"
+  },
+  "manuscript/JOEM_STROBE_SDC1_v1_1.docx": {
+   "bytes": 44991,
+   "sha256": "d96b09561bcdc7c5f46efd8a1f8e368b057a90cc7b67a95a4d5e3d53b2f4a2ac"
+  },
+  "manuscript/JOEM_STROBE_SDC1_v1_1.pdf": {
+   "bytes": 231857,
+   "sha256": "01947f417fd422520891542694527168d92f2f37296888d291c549bfec4a15ab"
+  },
+  "manuscript/JOEM_Submission_Manuscript_v1.docx": {
+   "bytes": 51382,
+   "sha256": "e3b2d41e21026cb62b952fab8f0d2a7170e9fbe91bb3b5ebc7a4275893d2f0cd"
+  },
+  "manuscript/JOEM_Submission_Manuscript_v1.pdf": {
+   "bytes": 173177,
+   "sha256": "8b4727ad812d8b5016a7fab31a9d179814e6a2db602e9ac2063dd28c1a10ae31"
+  },
+  "manuscript/JOEM_Table1_v1.docx": {
+   "bytes": 37844,
+   "sha256": "95aaa218e4baf598eefc54afd671e61f29718dd3b97b0433162739c97636eaa4"
+  },
+  "manuscript/JOEM_Table1_v1.pdf": {
+   "bytes": 100681,
+   "sha256": "da543a9c22d2c593be92e3dca4182e822777f03ea7d56e60a6542a61d63bb10a"
+  },
+  "manuscript/JOEM_Table2_v1.docx": {
+   "bytes": 37268,
+   "sha256": "6763c5c1c20e348fab5c74c1f1bdb53d3e61ba9aae695de9bf145cd0513940c2"
+  },
+  "manuscript/JOEM_Table2_v1.pdf": {
+   "bytes": 87638,
+   "sha256": "2141c65b522e311c5fff5af6a161e9d1246ab0e841d9e2c8ce65e80881fbc053"
+  },
+  "manuscript/JOEM_Table3_v1.docx": {
+   "bytes": 37828,
+   "sha256": "5d195418af401ce9978d5cae4d7a8e3e2715d6ead97b1540817e486a26e8e570"
+  },
+  "manuscript/JOEM_Table3_v1.pdf": {
+   "bytes": 98281,
+   "sha256": "cff4d0d373e5e658cd9a571b9a166a0301a7605098fed6777db6e7ed8afbfc3e"
+  },
+  "manuscript/JOEM_Title_Page_v1.docx": {
+   "bytes": 37964,
+   "sha256": "13d47240a34e9c1fe5f9156dd007d9a3362d25bf0f184a08ab2012361c12b7ea"
+  },
+  "manuscript/JOEM_Title_Page_v1.pdf": {
+   "bytes": 102368,
+   "sha256": "f21e6fe6937675a20e9dc51c55bb21b0cd5c65b57af5ab7296cee22342d6f494"
+  },
+  "manuscript/Manuscript_en_v1_JOEM.md": {
+   "bytes": 38265,
+   "sha256": "8649d3aef9f58cf2af5d396636b4ab5c074311b2604c6245307f1b0d8713a6db"
+  },
+  "manuscript/STROBE_checklist_en_v1_1_JOEM.md": {
+   "bytes": 16019,
+   "sha256": "b3dec43fcd36acb611d018d1d55697fdec4f1b6f84b89bd49c9e30189b3b3a5e"
+  },
+  "manuscript/Table1_JOEM.md": {
+   "bytes": 1723,
+   "sha256": "84003f8a5687b195b563ad1524e1c07319626b410e51da259f396d0035662df4"
+  },
+  "manuscript/Table2_JOEM.md": {
+   "bytes": 1179,
+   "sha256": "f8192f634b30dafa8f8891d3d16349b15ef01dcfb018892c71b217befdf4e550"
+  },
+  "manuscript/Table3_JOEM.md": {
+   "bytes": 1626,
+   "sha256": "22d6945493e7b197c68735dccf1e9acc333cc71dfcb2b1f1171ec070c9e6be73"
+  },
+  "manuscript/Title_Page_JOEM.md": {
+   "bytes": 3372,
+   "sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8"
   },
   "README.md": {
-   "bytes": 5185,
-   "sha256": "9fb72034e04b4882fe89416eb2f51e4a3f3e07f389f4a21ee71b8483232f1dbf"
+   "bytes": 6736,
+   "sha256": "0123b7d632d8c57638e6485dd424f1d5c4f10077ceefdfb1f2229c354b636252"
   },
   "scripts/analysis_stage2_noms.py": {
    "bytes": 66522,
@@ -1404,6 +1656,10 @@
    "bytes": 20588,
    "sha256": "03eaba81aa3a4585eca26227d2ce90deeefcc7c26d27677cc190212a8b844fd3"
   },
+  "scripts/build_cover_letter_joem_v1.py": {
+   "bytes": 10508,
+   "sha256": "860fc75b29785beb678d4600bf86684bcbce81e0c68a303bda19144285077877"
+  },
   "scripts/build_gate_a_proof_v1.py": {
    "bytes": 18184,
    "sha256": "0ee3347f3eedb7c74b8862004665f5828a2068f8635310d9b71c2aa217e2eda6"
@@ -1411,6 +1667,10 @@
   "scripts/build_gate_a_proof_v2.py": {
    "bytes": 18184,
    "sha256": "a374d90cb6f86a625b37aab3ee50ab63dac4a280d84e2d9db2af22c556e3db93"
+  },
+  "scripts/build_gateB_joem_prompt.py": {
+   "bytes": 18379,
+   "sha256": "e638dcf7d1c147ead2c4cd30743f97589338263f25f00cca0d34b33ac629e33c"
   },
   "scripts/build_gateB_prompt_v1.py": {
    "bytes": 6856,
@@ -1420,6 +1680,18 @@
    "bytes": 12831,
    "sha256": "43b49825d13443f53a6136fd1d1d56c70219017ba849068eff55279cf7dbea1e"
   },
+  "scripts/build_joem_sdc_v1_1.py": {
+   "bytes": 5626,
+   "sha256": "cd3c35e67d0a7245f8773b67d8a7c98a40a4c8c69b5e934bc2698f30f94f6cc3"
+  },
+  "scripts/build_joem_submission_v1.py": {
+   "bytes": 41390,
+   "sha256": "2a91104994dbcd8cf400acad8f261e993941624be1d4650ba49b23529e0af39d"
+  },
+  "scripts/build_joem_v1.py": {
+   "bytes": 24289,
+   "sha256": "5e27ca2a9d29c3a9d376b96c76922080a9f1bb94002483f931182c92c4a6e3e1"
+  },
   "scripts/build_ref_check_noms.py": {
    "bytes": 4475,
    "sha256": "06fb808674488e4225c5e927ed04547c8512b1e9e45b6adc1a2b2a0b4b3e6761"
@@ -1428,6 +1700,14 @@
    "bytes": 23845,
    "sha256": "f22e255c99fd22c67cc4961ef07fa402cc470ffa62656ccaa348fc03a5f56301"
   },
+  "scripts/build_submission_package_joem_v1.py": {
+   "bytes": 9296,
+   "sha256": "eec371d1a715ef4c4b2466cf3116c8b518a3d0d1d317bedaf541b73e50c6102c"
+  },
+  "scripts/cmp_text.py": {
+   "bytes": 760,
+   "sha256": "9786004cd34d073132b20e1e799e4326e9faa9a924aa1d317e121a2d2556652e"
+  },
   "scripts/compute_cluster_bootstrap_noms.py": {
    "bytes": 2931,
    "sha256": "0d36a292a977217bde48e595232d79198e6cc8c7a329ebea0a7f2be02540b29b"
@@ -1435,6 +1715,22 @@
   "scripts/make_figures_noms.py": {
    "bytes": 17519,
    "sha256": "81e9e7af781792aa5318adc04827ca74122df5b6ac0de66121cc1cca8b05d13f"
+  },
+  "scripts/make_figures_noms_joem1200.py": {
+   "bytes": 17588,
+   "sha256": "8b4d47ce38c4eab018577f2f413154a8d663f21c63606013f46bd325cd7fa63e"
+  },
+  "scripts/make_gateA_record.py": {
+   "bytes": 9176,
+   "sha256": "cd0fbbee04973828e7a6d86b4aa7aedf96c1268014d455a7b914cd8101e03193"
+  },
+  "scripts/make_package_list_md_joem_v1.py": {
+   "bytes": 5600,
+   "sha256": "c66582698ac82fb33237b1f2f3d89f9f66054de8733fd2496530cab146da35d2"
+  },
+  "scripts/make_v1_1_sources.py": {
+   "bytes": 1900,
+   "sha256": "92ce0d2858fa46181bc75e16fec8734247bb2f3e601e660699ab989d9f144549"
   },
   "scripts/refetch_spotcheck.py": {
    "bytes": 3997,
@@ -1447,6 +1743,14 @@
   "scripts/render_gate_a_pages_v2.py": {
    "bytes": 758,
    "sha256": "fe85c764cb144835bdc7a8ef9aecfc5848e2f715553e4c3cac8d038367da90ac"
+  },
+  "scripts/render_v1_1_pages.py": {
+   "bytes": 1342,
+   "sha256": "10de92b6d06838be922be2f520302fcc5aeb2bf85b6c140f86edccc04fe9fc66"
+  },
+  "scripts/run_gateB_joem_all.py": {
+   "bytes": 1782,
+   "sha256": "c21dafd31714a107b9c127f200fabee0240cbc4afcfe1dfe1d9b068b31583d7f"
   },
   "scripts/run_gateB_qwenlocal_noms.py": {
    "bytes": 6178,
@@ -1484,9 +1788,17 @@
    "bytes": 16562,
    "sha256": "e831b8f49a522bfc96dc26cdca37fc6b0d2aa148d53296f4e83f578b9aa5dc92"
   },
+  "scripts/verify_cover_letter_joem_v1.py": {
+   "bytes": 11467,
+   "sha256": "16598ae80508d2dfdfa47928aa5f13cc95f57e7dd1ac99974b691be5d9fe90e7"
+  },
   "scripts/verify_figures_noms.py": {
    "bytes": 2565,
    "sha256": "461b9063d26c47159ed76bb71f9fdb390bad7bf86638f0fb4567ef7067c950fd"
+  },
+  "scripts/verify_joem_v1.py": {
+   "bytes": 23913,
+   "sha256": "813370f0e2d3f7baac67fdfd64edd882638e0ebd255f37485d3fad955c3da61d"
   },
   "scripts/verify_numbers_en_v1.py": {
    "bytes": 19361,
@@ -1507,6 +1819,18 @@
   "scripts/verify_stage2_noms.py": {
    "bytes": 36035,
    "sha256": "a16af4cd4f35d93e0c975d8cad6fe18a8690d60622486dc6e41bbe29be8f40a1"
+  },
+  "scripts/verify_strobe_joem_v1.py": {
+   "bytes": 8736,
+   "sha256": "9982300e60dce1e886aa621730901f8b20ed96046345d37ece78200a4aba1f2e"
+  },
+  "scripts/verify_strobe_joem_v1_1.py": {
+   "bytes": 9464,
+   "sha256": "d782369d4057da08f8270a2df4ace361a2dc1a4cedb746c4f5e21ee90f0a5803"
+  },
+  "scripts/verify_submission_package_joem_v1.py": {
+   "bytes": 13486,
+   "sha256": "9312dd1d186ed3428cb0983f2461f345377a72c741e8ba47eecd1ebf7882eb52"
   }
  }
 }

@@ -1,0 +1,2063 @@
+1 |  
+ 
+ 
+ 
+INFORMATION FOR AUTHORS 
+Effective Dec 2026 
+ 
+Contents 
+• Overview 
+• JOEM Article Types 
+• Original Article /Fast Track Article / Case 
+Studies & Brief Reports  
+• Editorial Policies 
+• JOEM Peer Review 
+• CME Credit for Reviewers 
+• Manuscript Submission, Review Process, and 
+Publication 
+Overview 
+Through close association with the American College of 
+Occupational and Environmental Medicine (ACOEM), the 
+Journal of Occupational and Environmental Medicine  
+(JOEM) is an indispensable guide to good health in the 
+workplace for physicians, nurses, and researchers alike. 
+In-depth, clinically oriented research articles and 
+technical reports keep occupational and environmental 
+medicine specialists up -to-date on new medica l 
+developments in the prevention, diagnosis, and 
+rehabilitation of environmentally induced conditions and 
+work-related injuries and illnesses.  There are no 
+fees associated with submission to JOEM 
+unless the Open Access (OA) option is 
+selected during submission in Editorial 
+Manager ( see the Open Access section  
+for more information) . JOEM is indexed in 
+MEDLINE/PUBMED, SCOPUS, Biological Abstracts, 
+ 
+1 Please note that publication/entry times for these various 
+indices are determined by the entity, not by the JOEM 
+BIOSIS Previews, Current Contents Clinical Medicine, 
+Essential Science Indicators, Science Citation Index 
+Expanded, and EBSCO A -Z1. JOEM IS CURRENTLY 
+PLANNING TO TRANSITION TO AN ONLINE ONLY JOURNAL 
+IN 2028 AND ADDITIONAL INFORMATION REGARDING THIS 
+TRANSITION WILL OCCUR OVER THE COURSE OF 2027.  
+Finally JOEM offers a fast turnaround for authors with 
+the average time for initial decisions in under 3 weeks! 
+JOEM ARTICLE TYPES 
+All article types are submitted to  JOEM through 
+the Editorial Manager system (Submit to JOEM ): 
+https://www.editorialmanager.com/joem/default2.asp. 
+All submissions to  JOEM through the Editorial Manager 
+(EM) system require all Authors to fill out the online 
+Conflict of Interest/Copyright Transfer Form 
+(COI/CTF) and the content of these forms must 
+match the declarations listed on the title page of 
+all submissions . Please note that only manuscripts 
+submitted to the Occupational Medicine Forum article 
+type are subject to word/page limit restrictions as noted 
+below. Manuscripts submitted to any other article type 
+are not subject to word/page limit restrictions. Below is 
+a brief description followed by a Table that outlines the 
+required elements and parameters of each article type.   
+ 
+publisher, and can vary significantly from one entity to the 
+next. The publisher has no control over these processes. 
+
+2 |  
+ 
+Original Article Overview: This is the most common 
+type of  JOEM journal manuscript and is fully peer -
+reviewed. Original Article manuscripts are expected to 
+present a major advance in the field and must include a 
+full Title and Author list (including contact information), 
+Funding and Conflict of Interest(s),  Acknowledgements 
+& Data Availability  (including AI documentation if 
+utilized at any stage) , Ethical considerations, Running 
+Head title,  Structured Abstract, Page numbers,  
+Keywords, Bulleted Learning Outcomes, Introduction , 
+Methods, Results, Discussion,  Limitations, References, 
+Figure Legends (if applicable)  and Clinical Relevance 
+sections, with optional Tables, Figures, and 
+Supplementary Digital content. Visual Abstracts are 
+incorporated into the submission at the time of revision. 
+Please be sure to add page numbers to the body 
+of the manuscript (line numbers are optional). Finally, 
+JOEM Authors are expected to follow and d ocument in 
+the submission EQUATOR Network reporting and other 
+guidelines (Enhancing the QUAlity and Transparency Of 
+health Research ). Please consult the  Original Article 
+/Fast Track Article /Case Studies & Brief Reports 
+Section for full manuscript preparation instructions. 
+Original Articles can publish with either the  
+Online-Only or Print/Online options, although 
+accepted articles with the Online -Only option 
+typically publish 3 -6 months ahead of the 
+Print/Online option.  Please note that the Online 
+version of JOEM is the version of record and JOEM 
+is expected to transition to an Online -Only 
+publication within the next few years (2028). 
+Fast Track Article  Overview: JOEM Fast Track 
+articles are Original Articles that report on the most 
+novel, high-impact, cutting edge, technically significant 
+developments in the field and are fully peer -reviewed. 
+Fast Track selection is an Author driven choice at the 
+time of submission, subject to approval by the Editor -
+in-Chief. Because  of the urgency and scientific 
+importance of the work, Fast Track articles have an 
+accelerated publication process  ONLY and we 
+encourage the ONLINE ONLY option for any 
+Author requesting Fast Track status. Please be sure 
+to add page numbers to the body of the manuscript (line 
+numbers are optional). Please consult the  Original 
+Article /Fast Track Article  /Case Studies & Brief 
+Reports Section for full manuscript preparation 
+instructions. 
+ Occupational Medicine Forum Overview: Forum 
+articles are unique to  JOEM, indexed and consist of 
+pertinent questions and answers to occupational and 
+environmental issues. Forum articles are  peer-
+reviewed. The Occupational Medicine Forum is a 
+bimonthly column in which a question about 
+occupational medicine is posed and an answer provided. 
+Submissions to the column should be 5-6 double-spaced 
+pages in length, and the title should be in the form of a 
+posed que stion. Please be sure to add page 
+numbers to the body of the manuscript  (line 
+numbers are optional). The column is edited by Judith 
+Green McKenzie, MD, MPH, FACOEM, FAC P. JOEM 
+Associate Editor.  Please direct specific queries to her 
+at Judith.McKenzie@pennmedicine.upenn.edu  
+regarding ideas or suggestions for FORUM articles. 
+Case Studies & Brief Reports  (Starting 2026): 
+Starting in 2026 JOEM is pleased to announce a new 
+category of submissions. Occupational medicine case 
+studies explore how to address workplace health issues, 
+from a construction worker’s heatstroke to a smelter 
+operator’s lung disease caused by fumes and dust. They 
+also cover successful company-wide initiatives, such as 
+implementing ergonomic changes to reduce 
+musculoskeletal disorders, using absence management 
+services to lower absenteeism, and providing health and 
+safety training to improve overall performance and well-
+being. Please be sure to add page numbers to the 
+body of the manuscript  (line numbers are optional). 
+Case studies and brief reports are peer reviewed and 
+publish in a special section JOEM online. Please consult 
+the Original Article /Fast Track Article /Case 
+Studies & Brief Reports Section  for full manuscript 
+preparation instructions. 
+Editorial Overview: JOEM Editorials are typically a 
+narrative review where the Author summarizes 
+information about a relevant topic for the reader. 
+Usually, these types of narrative reviews are based upon 
+a short, select, and narrowly focused review of only a 
+few papers. In addit ion, JOEM occasionally publishes 
+Editorials based on commentary from the Editor -in-
+Chief or a member of the  JOEM Editorial Board which 
+are typically invited selections of interest 
+to JOEM stakeholders. Please be sure to add page 
+numbers to the body of the manuscript  (line 
+numbers are optional). Editorials are peer-reviewed. 
+3 |  
+ 
+Letter to the Editor  Overview: Letters to the 
+Editor discuss material published in  JOEM in the last 4 
+months and cannot be AI generated . Letters may be 
+reviewed. The A uthor of a paper in question is usually 
+given an opportunity to reply. Sequential publication of 
+both the original Letter and the Reply are typically 
+provided. Please be sure to add page numbers to 
+the body of the manuscript  (line numbers are 
+optional). 
+Book Review  Overview: The aim of a  JOEM book 
+review is to provide insight &  opinion on recent ly 
+published scholarly books of interest to 
+JOEM stakeholders.  Parties who wish to submit books 
+for review should contact the JOEM Managing Editor, at 
+joem@kwglobal.com to obtain the address to which 
+books should be sent. E-books can be emailed directly. 
+Specific publisher requests with respect to content 
+sharing need to be explicitly stated in writing prior to 
+submitting the text for review. Please be sure to add 
+page numbers to the body of the manuscript  (line 
+numbers are optional). 
+ Erratum Overview: JOEM occasionally publishes 
+errata as a correction of a published text. If Authors feel 
+an erratum is justified  or if the JOEM Editorial Office is 
+contacted about a situation where an erratum might be 
+needed, COPE Guidelines are followed. P lease contact 
+the Editorial Office via Email (joem@kwglobal.com) if 
+you wish to discuss an erratum. This publication is done 
+at the discretion of the  JOEM Editor-in-Chief and 
+Publisher. 
+ACOEM Publications Overview:  American College of 
+Occupational and Environmental Medicine (ACOEM) 
+publications published in JOEM (i.e. Practice Guidelines, 
+Position Statements, Guidance  Papers, etc.) are 
+published at the discretion of the ACOEM. 
+ = Online-Only Content 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+4 |  
+ 
+Table: JOEM Article Types and Required 
+Parameters 
+Manuscript 
+Type 
+Word 
+Count 
+Abstract & 
+Visual 
+Abstract* 
+Learnin
+g 
+Out-
+comes   
+† 
+Headings# Key- 
+word
+^ 
+Clinical 
+Signifi-
+cance+ 
+Figure 
+& 
+Tables~
+& SDC~ 
+Open 
+Acces
+s 
+Allow-
+ed 
+ 
+Original 
+Article 
+No 
+Limit 
+*Structured 
+135 Words 
+Plus Visual 
+Abstract 
+Yes Structured Yes Yes Yes Yes 
+Fast Track 
+Article 
+No 
+Limit 
+*Structured 
+135 Words 
+Plus Visual 
+Abstract 
+Yes Structured Yes Yes Yes Yes 
+Case 
+Studies & 
+Brief 
+Reports 
+ 
+No 
+Limit 
+**Descrip-
+tive 135 
+Words Plus 
+Visual 
+Abstract 
+Yes Descriptive Yes Yes Yes Yes 
+Editorials No 
+Limit 
+No No Descriptive Yes No Yes No 
+Letters to 
+the Editor 
+No 
+Limit 
+No No Descriptive No No No No 
+Book 
+Review 
+No 
+Limit 
+No No No No No N/A No 
+Occupational 
+Medicine 
+Forum 
+1,500- 
+2,000 
+No No Descriptive No No Yes No 
+ACOEM 
+Article 
+No 
+Limit 
+*Structured 
+Plus Visual 
+Abstract 
+No Structured & 
+Descriptive No No No 
+Limit 
+Yes 
+ 
+* STRUCTURED ABSTRACTS CONSIST OF:  
+    OBJECTIVE: WHAT IS THE PROBLEM BEING ADDRESSED? 
+    METHODS: HOW WAS THE STUDY PERFORMED? 
+    RESULTS: WHAT ARE THE FINDINGS? 
+    CONCLUSIONS: WHAT IS THE SIGNIFICANCE? 
+**DESCRIPTIVE ABSTRACT DESIGNED TO INFORM THE READER ABOUT THE SCOPE OF THE 
+WORK. NO SPECIFIC SUB-HEADINGS ARE REQUIRED BUT THEY CAN BE INCLUDED AT THE 
+AUTHORS DISCRETION 
+VISUAL ABSTRACT ALSO REQUIRED AS PART OF REVISION UTILIZING JOEM SUPPLIED 
+TEMPLATE (SEE SECTION FOR MORE DETAIL) 
+† LEARNING OUTCOMES ARE 2 TO 3 CONCEPTUAL BULLETED STATEMENTS ENCOMPASSING 
+SMART CONCEPTS (SEE SECTION FOR MORE DETAIL) 
+# HEADINGS ARE EITHER STRUCTURED (METHODS, RESULTS, DISCUSSION, CONCLUSION) OR 
+DESCRIPTIVE (IDENTIFY MAJOR AREAS OF TEXT IN THE DOCUMENT) 
+^ MANUSCRIPT REQUIRE 5-7 KEYWORDS AS PART OF THE SUBMISSION PROCESS 
++ REQUIRES A STATEMENT OF 50 WORDS OR LESS DESCRIBING THE SIGNIFICANCE TO 
+CLINICAL PRACTICE OF THE INFORMATION BEING PRESENTED IN A SEPARATE FILE 
+~ RECOMMENDED LIMITS ARE NO MORE THAN 7 FIGURES AND 7 TABLES PER PAPER 
+DEPENDING ON FIGURE AND TABLE LENGTHS. IF THERE ARE MORE THAN 7 OF EITHER 
+FIGURES OR TABLES, PLEASE CONSIDER UTILIZING THE SDC OPTION. YOU WILL BE 
+CONTACTED BY THE EDITORIAL OFFICE IF YOU EXCEED THESE LIMITS. 
+~ SUPPLEMENTAL DIGITAL CONTENT (SDC) IS ‘STRONGLY RECOMMENDED’ FOR NON-
+ESSENTIAL MATERIAL. SDC APPENDICES, UPLOADED AS PDF FILES, CAN BE USED TO 
+PROVIDE ADDITIONAL TEXT, NONESSENTIAL FIGURES, SUPPLEMENTARY TABLES, DATA 
+COLLECTION INSTRUMENTS, DETAILS REGARDING STUDY METHODS, STATISTICAL 
+COMPUTING CODE, AND OTHER MATERIALS.  THE ARTICLE SHOULD BE ABLE TO STAND 
+WITHOUT THIS SUPPLEMENTAL MATERIAL; IF INFORMATION IS ESSENTIAL, IT MUST BE PART 
+OF THE MANUSCRIPT MAIN TEXT. N/A IS “NOT APPLICABLE”. 
+ OPEN ACCESS (OA) OPTION REQUIRES SELECTING THE OA OPTION DURING SUBMISSION 
+(SCREEN POP-UP) AND SUBMITTING THE LICENSE TO PUBLISH (LTP) ALONG WITH THE 
+SUBMISSION. PLEASE DOWNLOAD THE LTP AND SUBMIT AN ELECTRONICALLY SIGNED 
+COPY: HTTP://LINKS.LWW.COM/LWW-ES/A49 AS PART OF THE SUBMISSION. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+5 |  
+ 
+Original Article /Fast Track Article /Case 
+Studies & Brief Reports Requirements  
+Submit your article via Editorial Manager (EM) at: 
+https://www.editorialmanager.com/joem/defau
+lt2.aspx 
+Original /Fast Track /Case Study 
+Article Component Checklist for a NEW 
+SUBMISSION in EM (see individual sections for 
+additional detailed requirements): 
+1. Cover letter – one file 
+2. Title Page – one file 
+3. Full manuscript included in one file 
+a. Structured Abstract (descriptive 
+for Case Studies) 
+b. Keywords 
+c. Bulleted Learning Outcomes 
+d. Page numbers 
+e. Introduction, Methods, Results, 
+Discussion/Conclusion, Limitations 
+f. Call-outs in body for figures (if 
+applicable) 
+g. Call-outs in body for tables (if 
+applicable) 
+h. Call-outs in body for 
+Supplementary Digital Content 
+(SDC) (if applicable) 
+i. Numbered references with DOI 
+hypertext link 
+j. Figure Legend (if applicable) 
+4. Clinical Relevance – one file 
+5. Tables, Figures, SDC (if applicable) -
+multiple files as required 
+ 
+As part of the EM submission process, you 
+will need to choose the Article Type, Region 
+of Origin, Category (Accelerated Online Only 
+OR Print/Online), Classification, COI/CTF 
+questionnaire for the submitting Author, and 
+add any Comments (notes) for the Editorial 
+Office (these comments will not appear in 
+your submission, only in the meta-data). 
+ 
+ 
+2 All AUTHORS should have an ORCID ID because the 
+permanent link solves name ambiguity, stays with a person 
+throughout their career, reduces repetitive paperwork, meets 
+Cover Letter 
+The cover letter must be submitted as a separate file. 
+Author(s) should state the main reasons they have 
+elected to submit the paper for consideration by JOEM.  
+The cover letter should also state that the manuscript 
+and data have not previously been published and that 
+no similar manuscript is in press or under review 
+elsewhere. Potential reviewer suggestions can be 
+included in the cover letter, which we encoura ge. In 
+addition, any “permissions” documents for re -utilized 
+content should also be included as part of the cover 
+letter. 
+Title Page 
+The title page must be submitted as a separate file. 
+Please note that the title page is the ONLY page 
+where Author information should be provided, as 
+this page is not accessed by reviewers, so 
+blinded by the peer review process. Authorship 
+requirements for JOEM are well defined and can be 
+found online at 
+https://www.icmje.org/recommendations/browse/roles
+-and-responsibilities/defining-the-role-of-authors-and-
+contributors.html .Finally, please DO NOT INCLUDE 
+any personal information because the Title Page 
+is published with whatever information is listed, 
+so we recommend no personal cell phone or 
+home address information.  
+Please include on the title page (a) complete 
+manuscript title; (b) Complete byline with Authors' 
+full names as Last Name (surname), First Name 
+(Given name) format, highest academic degrees 
+& ORCID ID2 (letters indicating membership in honor 
+or professional societies will NOT be published), and 
+affiliations (if an Author's present affiliation is different 
+from the affiliation under which the work was done, list 
+both); (c) name and address for correspondence, 
+including work telephone number, and work 
+email address (no personal information); (d) all 
+sources of funding and funding disclosures must match 
+the declared funding in the Author & Co-Author(s) 
+questionnaire forms during the online submission 
+process; (e) all conflicts of interest (COI) from all the 
+Authors (if there are no conflicts from any of the 
+funder requirements, boosts discoverability, supports name 
+changes, & gives a person control over their data, including 
+reviewer efforts. 
+6 |  
+ 
+Authors, then "None Declared" is sufficient; COI 
+disclosures must match the declared COI in the 
+Author(s) questionnaire form (COI/CTF); (f)if this 
+submission is all or in-part from a published thesis, 
+information regarding the thesis must be added; (g) all 
+sources of support, including pharmaceutical and 
+industry support, that require acknowledgment; (h) 
+any ethical considerations that should be disclosed 
+(e.g., IRB information, NOT BLINDED); (i)  Specific 
+Author Contributions* of every Author listed as well as a 
+specific mention as to which Author checked every 
+reference manually and confirmed the authenticity of 
+every reference, Author(s) thesis information (if 
+applicable), EQUATOR Network reporting guidelines (if 
+applicable), all details regarding AI content as detailed 
+in the Author Responsibilities including AI Content 
+section if applicable (IF AI IS NOT Applicable it 
+must be stated explicitly that AI was not utilized 
+in any stages of the hypothesis, data collection, 
+data evaluation, manuscript preparation etc.), 
+and (j) a short running title of no more than 50 
+characters, including spaces.   
+*JOEM recommends utilizing the CRediT authorship 
+contribution suggestions for Specific Author 
+Contributions: 
+CS: Methodology, Data curation, Formal analysis, 
+Writing - original draft, 
+Visualization. AK: Methodology, Data curation, 
+Writing - review & editing, Supervision, Project 
+administration. LP: Conceptualization, Writing - 
+review & editing, Supervision, Funding 
+Acquisition. 
+https://credit.niso.org/#:~:text=CRediT%20was%2
+0originally%20developed%20to%20complement%
+20traditional,and%20licensed%20for%20permissi
+ve%20reuse%20(CC%2DBY%204.0). 
+ 
+ 
+ 
+ 
+ 
+Authors should follow the model in preparing the 
+manuscript title page, noting that the number of 
+Authors and affiliations will vary, as will the 
+presence of any acknowledgments, ethical 
+considerations, and funding sources.  Otherwise, 
+all other items must be included in the title page. 
+Manuscript Title Page Checklist: 
+Manuscript Title 
+ 
+BYLINE: Author One (LAST NAME, FIRST NAME), 
+Highest Degree1, ORCID ID – Author Two (LAST NAME, 
+FIRST NAME), Highest Degree2, ORCID ID – Author 
+Three (LAST NAME, FIRST NAME), Highest Degree1 – 
+ORCID ID, etc. NOTE: AI CANNOT BE AN AUTHOR. 
+ 
+     1Affiliation One (i.e., Institution Name, City, State, 
+Country) 
+     2Affiliation Two or More (i.e., Institution Name, City, 
+State, Country) 
+ 
+Corresponding Author Full Name 
+Corresponding Author WORK Address, Phone, Email 
+Address (no personal information) 
+ 
+Funding Sources for ALL Authors (if none, write NONE 
+DECLARED) 
+ 
+Conflict of Interest for ALL Authors (if none, write 
+NONE DECLARED) 
+ 
+Acknowledgments: 1. All sources of support relevant to 
+publication, 2. Specific Author Contributions of every 
+Author listed*, as well as a specific mention as to which 
+Author checked every reference manually and confirmed 
+the authenticity of every reference, 3. Data Availability, 
+4. EQUATOR Network checklist utilized (if applicable), 
+5. Author(s) thesis information (if applicable), 6. AI 
+detailed statements as fully described in the AI section 
+(if NO AI was utilized at any stage during research 
+development & design, data collection, manuscript 
+preparation etc. this must also be stated concisely). AI 
+CANNOT BE AN AUTHOR. 
+ 
+##Complete listing of all Ethical Considerations & 
+Disclosure(s) (e.g. IRB Information, consent process, 
+etc. if applicable) 
+ 
+Running Head Title  
+*TO COMPOSE SPECIFIC AUTHOR CONTRIBUTIONS PLEASE UTILIZE 
+THE FOLLOWING FORMAT:   AUTHOR(S) INITIALS, THEN SPECIFIC 
+ACTION(S)  
+## INITIAL SUBMISSIONS INCLUDE THIS SAME INFORMATION IN THE 
+METHODS SECTION BUT IT NEEDS TO BE FULLY BLINDED. THE 
+INFORMATION WILL BE RESTORED DURING REVISION AT A LATER 
+POINT IN THE PEER REVIEW PROCESS! 
+7 |  
+ 
+Original Article / Fast Track Article Manuscript 
+Components / Case Studies & Brief Reports 
+All Original / Fast Track / Case Studies & Brief Reports 
+manuscripts should include the components that are 
+mandatory in the body and if figures are included, 
+the mandatory Figure Legend section 
+immediately following the References. Page 
+numbers are also required, and line numbers are 
+optional but encouraged (for reviewers’ 
+convenience). The Clinical Relevance and Visual 
+Abstract (VA) sections (revisions ONLY) are separate 
+uploads as are all Figures (limit of 7 in-text Figures), 
+Tables (limit of 7 in-text Tables), and Supplementary 
+Digital Content (SDC) (no limit). PLEASE note that 
+the Visual Abstract (VA) is only required at the 
+revision stage and must conform to one of the 
+JOEM supplied templates. Furthermore, PLEASE 
+NOTE THAT SDC IS NOT COPYEDITED IF THE 
+SUBMISSION IS ACCEPTED SO PLEASE 
+CAREFULLY CHECK THIS CONTENT as it must be 
+ready to publish. 
+ JOEM Authors are expected to follow and document in 
+the submission (on the title page in the 
+acknowledgements section) EQUATOR Network 
+reporting guidelines for CONSORT (CONSORT-AI) 
+guidelines for randomized trials and STROBE guidelines 
+for observational studies AND upload the supporting 
+checklists as Supplementary Digital Content (SDC as 
+PDF files) with a callout in the body of the manuscript, 
+typically in the Methods section. Other reporting 
+guidelines such as CARE/SQUIRE/CHERRIES should be 
+utilized as required by the type of research in the 
+submission: 
+1. https://www.equator-network.org/reporting-
+guidelines/improving-the-quality-of-web-surveys-
+the-checklist-for-reporting-results-of-internet-e-
+surveys-cherries/ 
+2. https://www.care-statement.org/ 
+3. https://www.squire-statement.org/index.cfm 
+Furthermore, for CASE STUDIES it is recommended to 
+include a statement (in the manuscript) that the patient 
+has provided informed consent for publication of the 
+case. Even in cases where informed consent is not 
+required because the patient has been anonymized, a 
+statement affirming that the patient gave their permission 
+to be included in the manuscript is recommended. Patient 
+anonymity and informed consent: It is the author's 
+responsibility to ensure that patients' privacy is protected. 
+Informed consent should be obtained in writing from the 
+patient if there is concern that a patient's anonymity 
+cannot be maintained in written text or with use of 
+photographs or video. This content can be uploaded 
+during the submission process as “Patient Consent Forms” 
+which then adds that consent to the file BUT is not part of 
+the reviewer file, so confidentiality is maintained. 
+Manuscript Component Checklist, Page numbers 
+mandatory: 
+1. Structured Abstract – Mandatory*** 
+2. Keywords - Mandatory 
+3. Bulleted Learning Outcomes – Mandatory 
+4. Introduction - Mandatory 
+5. Methods - Mandatory 
+6. Results - Mandatory 
+7. Discussion/Conclusion – Mandatory 
+8. Limitations - Elective 
+9. Consecutively Numbered References – Mandatory 
+with DOI hypertext links for scientific articles 
+10. Figure Legends (mandatory ONLY if submission 
+includes figures) 
+ 
+Note: call-outs in body where placement should 
+occur for Figures, Tables, SDC required if that 
+content is part of the submission 
+_______________________________________ 
+Visual Abstract - Mandatory (Due at Revision 
+Stage ONLY, separate upload utilizing JOEM 
+templates) 
+Figures (if applicable, separate upload, limit of 7) 
+Tables (if applicable, separate upload, limit of 7) 
+SDC (if applicable, separate upload, no limit) 
+_______________________________________ 
+Clinical Relevance - Mandatory, Separate Upload 
+ 
+*** CASE STUDIES & BRIEF REPORTS FEATURE A DESCRIPTIVE 
+ABSTRACT 
+Structured Abstract for Original & Fast Track 
+Articles 
+A Structured Abstract of no more than 135 words must 
+appear at the beginning of the manuscript. The format 
+is as follows: 
+• Objective: What is the problem being 
+addressed? 
+• Methods: How was the study performed? 
+• Results: What are the findings? 
+• Conclusions: What is the significance? 
+8 |  
+ 
+All Original/Fast Track submissions manuscripts MUST 
+include a Structured Abstract. Immediately following the 
+Structured Abstract the Authors should provide 5 to 7 
+keywords that match those keywords entered in the 
+metadata during submission. Please note that the 
+Structured Abstract submitted in the paper must 
+be identical to the Structured Abstract uploaded 
+into the meta -data (Abstract section in Editorial 
+Manager).  
+Descriptive Abstract for Case Studies & Brief 
+Reports 
+All Case Studies & Brief Report submissions manuscripts 
+MUST include a  Descriptive Abstract of 135 words or 
+less designed to inform the reader about the scope of 
+the work. No specific sub-headings are required but they 
+can be included at the Authors discretion. Immediately 
+following the Descriptive Abstract the Authors should 
+provide 5 to 7 keywords that match those keywords 
+entered in the metadata during submission. Please 
+note that the Descriptive Abstract submitted in 
+the paper must be identical to the Descriptive 
+Abstract uploaded into the meta -data (Abstract 
+section in Editorial Manager).  
+JOEM Learning Outcomes (LO) 
+Starting in 2022, JOEM aims to present to our diverse 
+readership a brief section preceding the Introduction in 
+the body of the text for all scientific articles that lists 2 
+to 3 single sentence, bulleted points of SMART Learning 
+Outcomes (LO). SMART is an acronym for Specific, 
+Measurable, Achievable, Relevant and Time-Bound. We 
+request Authors compose 2 to 3 bulleted conceptual 
+statements encompassing SMART concepts that will 
+allow the reader to fully comprehend the material and 
+objectives of the study presented in the scientific 
+article.  For more information about composing SMART 
+statements consult Table 1 in this pu blication: 
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC59444
+06/ , J Educ Perioper Med. 2017 Oct -Dec; 19(4): 
+E610.Published online 2017 Oct 1. 
+Clinical Significance 
+Authors must submit a statement of 50 words or less 
+describing the significance to clinical practice of the 
+information being presented in a separate file at the 
+time of submission. These statements w ill be used in 
+conjunction with the abstract (additional online tab) 
+following the title and byline of the online article and 
+also utilized in social media posts if the submission is 
+ultimately accepted. 
+References 
+References should be included in the main 
+manuscript file. References must be numbered 
+and cited CONSECUTIVELY in the text and in 
+published papers represent a JOEM house style. At 
+the end of the manuscript, references must be listed 
+on a separate page and DOUBLE -SPACED 
+THROUGHOUT, in the numerical order in which 
+they are first cited in the text (any citation style 
+that meets these requirements is acceptable).   
+Personal communications and unpublished data should 
+not be included in the list of references  BUT can be 
+included as footnotes . References must incl ude the 
+names of the first six A uthors. Punctuation is shown in 
+the following examples  with DOI ’s complete with 
+hypertext linking as listed: 
+Journal Articles:  Surname and initials of A uthor(s), 
+title and subtitle, name of journal, year, volume 
+number, first and last pa ge, DOI with a hypertext link . 
+If there are more than six A uthors, give the names of 
+the first three, followed by "et al." 
+1. Yu T, Roht L, Wise R, et al. Low -back pain in 
+industry: an old problem revisited. J Occup Med. 
+1984;26:517-524, DOI hypertext link. 
+Books: Surname and initials of A uthor(s), title and 
+subtitle, edition number (other than first). City, 
+publishing house, year, and page(s) of specific reference 
+with DOI hypertext link (if available). 
+1. Schaefer H, Zesch A, Sluttgen G. Skin Permeability. 
+New York: Springer -Verlag; 1982:550 -554, DOI 
+hypertext link if available. 
+Article or Chapter in a Book: Surname and initials of 
+Author(s), title of article or chapter, surname and initials 
+of editor(s), title of book, edition (if other than first). 
+City, publishing house, volume number (if any), year, 
+pages, DOI hypertext link if available. 
+1. Carrano A, Moore D. The rationale and methodology 
+for quantifying sister chromatid exchange in humans. 
+In: Heddle J, ed. Mutagenicity: New Horizons in Genetic 
+9 |  
+ 
+Toxicology. New York: Academic Press; 1982:267 -304, 
+DOI hypertext link if available. 
+World Wide Web:  Surname and initials of A uthor(s), 
+title and subtitle [Identify W eb site], Date of Posting, 
+and A vailable at: URL address and  Date Content  
+Accessed. To cite JOEM Collections use Collection Title, 
+Date of Posting, and Available at: URL address and Date 
+Content Accessed. 
+1. Gostin LO. Drug use and HIV/AIDS [JAMA 
+HIV/AIDS web site]. June 1, 1996. Available 
+at: http://www.ama-
+assn.org/special/hiv/ethics. Accessed June 26, 
+1997.  
+Software: Title [reference type], Version, Company, 
+Year Issued. 
+1. Epi Info  [computer program]. Version 6. Atlanta: 
+Centers for Disease Control and Prevention; 1994.  
+Online journals:  Surname and initials of A uthor(s), 
+title and subtitle, name of j ournal, year, volume 
+number, first and last page , DOI hypertext link . 
+Availability information including company, location. 
+Access month date and year. 
+1. Friedman SA. Preeclampsia: a review of the role of 
+prostaglandins. Obstet Gynecol [serial online]. January 
+1988; 71:22-37, DOI hypertext link. Available from: 
+BRS Information Technologies, McLean, VA. Accessed 
+December 15, 1990.  
+Database: Title [reference type], Location, Company, 
+Year Issued. 
+1. CANCERNET-PDQ [database online]. Bethesda, MD: 
+National Cancer Institute; 1996. Updated March 29, 
+1996.  
+Tables 
+Create tables using the table creating and editing 
+feature of your word processing software (e.g. , WORD, 
+Google Docs). Do not use Excel, Google Sheets, or 
+comparable spreadsheet programs.   Do not 
+embed tables within the body of the manuscript  
+and limit the tables to 7 or less . Upload each table 
+as an individual file at the time of submission under the 
+Tables tab dropdown . These files cannot be copied 
+and pasted images. Please note, additional tables can 
+easily be accommodated as SDC call -outs and uploads 
+in the body of the text. 
+Cite tables consecutively in the text (call -outs), and  
+number them in that order. Each table should include 
+the table number, table title, appropriate column heads, 
+and explanatory legends (including definitions of any 
+abbreviations used). The tables should be self -
+explanatory and should supplement, rather th an 
+duplicate, the material in t he text. If you have more 
+than 7 tables or any that take a full page, then 
+please consider submitting the files as 
+Supplemental Digital Content (SDC, online -only 
+content uploaded as PDF files) again with 
+appropriate call-outs in the body of the text. 
+Color Figures 
+The journal accepts for publication color figures that will 
+enhance an article  and we highly recommend color . If 
+color figures have been submitted, a statement should  
+be included as to whether the Authors are willing to 
+meet possible costs of color reproduction in print 
+ONLY (online color is FREE ). The price for the first 
+color figure is $750. The charge for each additional color 
+figure is $150. Authors who decline to pay can request 
+that the color figures be converted to  black and white  
+for print. Please note that color figures publish 
+online at NO additional cost and are preferred  to 
+enhance online readability.  
+Do not embed figures  within the body of the 
+manuscript and limit the total number of in -text 
+uploaded figures to 7. If additional figures are 
+requisite, please consider uploading them as SDC 
+with appropriate call-outs. 
+Digital Figures 
+A) Creating Digital Artwork 
+1. Learn about the publication requirements for 
+Digital Artwork: http://links.lww.com/ES/A42 
+2. Create, Scan and Save your artwork and 
+compare your final figure to the Digital Artwork 
+Guideline Checklist (below). 
+10 |  
+ 
+3. Upload each figure to Editorial Manager under 
+the FIGURES Tab. 
+B) Digital Artwork Guideline Checklist 
+Here are the basics to have in place before submitting 
+your digital artwork: 
+• Artwork should be saved as TIFF, EPS, or 
+MS Office (DOC, PPT, XLS) files. High 
+resolution PDF files are also acceptable. 
+• Crop out any white or black space surrounding 
+the image. 
+• Diagrams, drawings, graphs, and other line art 
+must be vector or saved at a resolution of at 
+least 1200 dpi. If created in an MS Office 
+program, send the native (DOC, PPT, XLS) file. 
+• Photographs, radiographs and other halftone 
+images must be saved at a resolution of at 
+least 300 dpi. 
+• Photographs and radiographs with text must 
+be saved as postscript or at a resolution of at 
+least 600 dpi. 
+• Each figure must be saved and submitted as a 
+separate file under the Figures tab in Editorial 
+Manager. Figures should not be embedded 
+in the manuscript text file. 
+Remember: Cite figures consecutively in your 
+manuscript as “callouts”. 
+• Number figures in the figure legend in the 
+order in which they are discussed and add the 
+Figure Legend to the manuscript file 
+immediately following the references. 
+• Upload figures consecutively to the Editorial 
+Manager Web site under the Figures dropdown 
+and enter figure numbers consecutively in the 
+Description field when uploading the files. 
+• Figures should be professionally drawn and 
+photographed; freehand or typewritten 
+lettering is unacceptable. Again, convert 
+figures to electronic TIFF or EPS format for 
+submission. Photomicrographs must have 
+internal scale markers. Symbols, arrows, or 
+letters used in the figures should contrast with 
+the background.  
+• If photographs of persons are used, the 
+subjects must not be identifiable, or their 
+pictures must be accompanied by written 
+permission to use the photograph. 
+• If a figure has been previously published, 
+acknowledge the original source and submit 
+written permission from the copyright holder to 
+reproduce the material within the legend of the 
+figure and included on the title page in the 
+acknowledgement section. Permission is 
+required, regardless of Authorship or 
+publisher, except for documents in the 
+public domain (which must be noted). 
+Supplemental Digital Content (SDC) 
+Authors may subm it SDC, uploaded as PDFs for 
+WORD style documents, via  Editorial Manager to 
+JOEM that enhance their article's text to be considered 
+for online posting. SDC may include standard media 
+such as text documents  (PDF), graphs  (PDF), audio, 
+video, etc. On the Attach Files page of the submission 
+process, please select  the appropriate dropdown:  
+Supplemental Audio, Video, or Data for your uploaded 
+file as the Submission Item.  
+SDC content includes ALL EQUATOR or other 
+reporting documentation utilized for preparation 
+of the study/ submission. All EQUATO R or other 
+reporting checklists should be submitted as SDC  
+as a PDF file  with a call -out in the body of the 
+manuscript. 
+If an article with SDC is accepted, our production staff 
+will create a URL with the SDC file. The URL will be 
+placed in the call -out within the article. SDC files are 
+not copy -edited and they will be presented 
+digitally as submitted.  They are available to 
+reviewers as part of the peer review file. Please see the 
+checklist below for acceptable file formats: 
+11 |  
+ 
+ 
+We do not accept the following file types because of 
+their potential for playback errors: 
+▪ Audio / Video Interchange (.avi) 
+▪ DVD / CD disc rips (.vob, .ifo, .bup, .iso, .img) 
+This includes any file that is attained by copying files 
+from a DVD movie disc or files obtained through a DVD 
+disc or CD disc image rip. 
+▪ Uncompressed audio (.wav) 
+ 
+SDC Call-outs: Supplemental Digital Content must be 
+cited consecutively in the text of the submitted 
+manuscript. Citations should include the type of material 
+submitted (Audio, Video, Figure, Table, etc.), be clearly 
+labeled as " SDC," and include the sequential list 
+number, and provide a description of the supplemental 
+content. All descriptive text should be included in the 
+call-out and within the body of the manuscript as it will 
+not appear elsewhere in the article.  
+ 
+Example: 
+We performed many tests on the degrees of flexibility in 
+the elbow (see Video, SDC 1, which demonstrates elbow 
+flexibility) and found our results inconclusive. 
+List of Supplemental Digital Content:  A listing of 
+Supplemental Digital Content must be submitted at the 
+end of the manuscript file as a PDF for all WORD based 
+documents. Include the SDC number and file type of the 
+Supplemental Digital Content. This text will be removed 
+by our production staff and not be published.  
+ 
+Example: 
+Supplemental Digital Content 1.wmv 
+SDC File Requirements:  All acceptable file types are 
+permissible up to 10 MBs. For audio or vi deo files 
+greater than 10 MBs, A uthors should first query the  
+JOEM journal office for approval. 
+Visual Abstract (Mandatory at the Revision Stage 
+ONLY) 
+All revised manuscripts should include a one page 
+Visual Abstract utilizing the JOEM templates & 
+instructions provided concurrently with the first 
+decision letter unless an Author(s) requests an 
+exception in writing via email to the Managing Editor, 
+at joem@kwglobal.com. In those cases, the Editor-in-
+Chief will decide whether to require a visual abstract. A 
+PowerPoint describing the composition of the JOEM 
+Visual Abstract will be emailed concurrently with the 
+initial decision letter if the paper will be invited to 
+continue with a revision. Visual Abstracts are a 
+separate upload in Editorial Manager.  
+If your Visual Abstract does not upload as a 
+Visual Abstract it is because the upload is not in 
+the correct file format. Visual Abstracts will ONLY 
+upload as a Visual abstract if they are in the jpg or 
+png formats. If you upload a PowerPoint or 
+PDF or ANY other file format, the Visual Abstract 
+option in the drop-downs in Editorial Manager 
+WILL NOT FUNCTION.  
+• Keep the Visual Abstract simple – the 3 Easy’s 
+• Easy to follow 
+• Easy to understand the main message 
+• Easy on the eyes 
+• Please try not to clutter the space  & utilize 
+icons for impact 
+• It is not  a poster for a conference, it is 
+designed to draw attention to your research 
+• Visual A bstracts may be viewed on both 
+desktop computers and mobile phones 
+• Top panel should summarize the key 
+question of your research  
+• Middle panel(s): the 3 Easy’s 
+• Bottom panel should contain: 
+• Title, Author(s) & Author Social Media 
+Handles 
+•  JOEM social media profiles (fixed) 
+• The JOEM logo (fixed) and ACOEM Copyright 
+(fixed) 
+• 3 different sample templates are 
+available, choose 1. 
+
+12 |  
+ 
+• We have standard colors and text styles but 
+you can adjust the shape of the panels to fit 
+your work. 
+• Ideally, the middle panels communicate the 
+key outcomes and message. 
+• Please include a simple conclusion 
+statement in one of the middle panels 
+which should be congruent with your article. 
+• Please submit the visual abstract saved 
+as jpg or png in the Visual Abstract 
+section in Editorial Manager when you 
+submit your revision. Please note that 
+PDFs or PowerPoints are not 
+acceptable formats. 
+• The Visual Abstract will be reviewed during 
+the revision stage as part of the submission. 
+• The Visual Abstract will also be reviewed by 
+the JOEM social media team who may 
+provide suggestions prior to entering the 
+peer review process. 
+• If the article is accepted, the Visual 
+Abstracts will be available at the PAP stage 
+online. 
+The Visual Abstracts will only appear only in the online 
+version in the abstract field and can be exported  from 
+the online articles  as a PowerPoint which includes 
+bibliographic data, including the DOI.  Thus, Visual 
+Abstracts can be easily incorporated into slide-decks for 
+presentations. Please consider utilizing Visual Abstracts 
+in your slide deck for your research or for other JOEM 
+articles! 
+EDITORIAL POLICIES 
+JOEM adheres to the editorial policies and best practices 
+put forth by the Committee on Publication Ethics (COPE) 
+and the  International Committee on Medical Journal 
+Editors (ICMJE).  Briefly, JOEM follows COPE Guidelines 
+on allega tions of misconduct, authorship, complaints 
+and appeals, conflicts of interest, ethical oversight, 
+intellectual property, journal management, peer -
+review, and post-publication discussion and corrections. 
+Author Responsibilities including AI Content  
+All submitted manuscripts must be original contributions 
+and not previously published (except as an abstract and 
+not under consideration for publication elsewhere).  
+Only the corresponding or submitting Author has 
+access to the manuscript in Editorial Manager 
+once it has been submitted.  Co-Authors are 
+contacted by Editorial Manager through an emailed link 
+for their individual COI/CTF declarations (access is ONLY 
+available through the link and cannot be accessed 
+through their individual Editorial Manager JOEM 
+accounts) and are cced on all Editorial Manager 
+communications regarding disposition of important 
+manuscript issues, including all decisions, requests for 
+reviewers, etc.  
+For manuscripts that have been posted in a recognized 
+preprint archive, please review our Preprint Policy  
+section below. Authors must include any closely related 
+manuscripts (published, in press, or under review , 
+including thesis) as part of the submission references. 
+Results from related manuscripts should be discussed in 
+the submitted manuscript, providing readers with a 
+synthesis of findings. Please note, if the submission 
+is all or part of a thesis, the thesis must be 
+explicitly mentioned in either the Introduction or 
+Methods with a reference (there are no 
+exceptions) and information about the thesis 
+must be included on the title page as a separate 
+mention in the acknowledgements section. 
+JOEM acknowledges that AI and machine learning, 
+including large language models (LLMs), are rapidly 
+transforming medical research, clinical practice, and 
+science as a whole. While the foundational concepts of 
+AI, such as artificial neural networks, have been around 
+for decades, their applications in healthcare and science 
+is a more recent phenomenon. This evolution highlights 
+both the opportunities and challenges associated with 
+integrating these technologies into medical practice, 
+basic research, and scientific publishing. 
+JOEM’s focus with full JOEM Editorial Board support, 
+aligns with recent JAMA policy (JAMA Editorial: Updated 
+Guidance for Author Use of AI in Medical Publication | 
+Artificial Intelligence | JAMA | JAMA Network 
+https://share.google/2Q9TXOzFec9TfTqiW), which 
+emphasizes the importance of addressing publication 
+challenges related to AI advancements.   
+Here are some key aspects to consider based on this 
+updated JOEM policy for manuscripts submitted with AI 
+content, implemented at any stage in the creation or 
+revision process, which will need to be incorporated into 
+13 |  
+ 
+the JOEM acknowledgement section on the title page for 
+every submission effective immediately (if AI was not 
+utilized at all, a statement to this effect must also be 
+explicitly stated): 
+The JAMA Network Guidance explicitly prohibits artificial 
+intelligence in four specific categories:  
+Prohibited Uses of AI 
+o Drafting Opinions/Letters: Use of AI to 
+draft opinion pieces, letters to the 
+editor. 
+o Generating References: AI, LLMs, and 
+chatbots cannot be used to generate, 
+create, or format bibliographies and 
+references. 
+o Altering Clinical Images: Clinical images 
+created or manipulated by AI are barred 
+unless they are part of a formal, 
+documented research design. 
+o Peer Review & Revisions: AI tools should 
+not be used to conduct peer review, 
+draft response letters, or handle 
+revisions  
+AI may still be used for basic grammar checks, 
+translation, improving readability, and organizing 
+research data. Mandatory Disclosure: Authors must 
+explicitly disclose any substantive AI use in the Methods 
+section (as well as on the title page), including the tool 
+name, version, manufacturer, and specific content 
+created. 
+1. AI Transparency and Accountability: AI 
+CANNOT BE AN AUTHOR . Authors must clearly 
+disclose how AI technologies were utilized in their 
+research including concept or hypothesis development 
+and design, data collection, data evaluation etc., 
+including discussions in the Methods, Results, 
+Discussion, and References secti ons. This includes 
+detailing the specific AI tools or models used, the 
+purpose they served, and how they were implemented. 
+In addition, if AI was utilized in manuscript 
+formulation or writing (inclu ding reference 
+gathering), the A cknowledgement section on the 
+Title page must include a description of how the 
+AI was used for this purpose . THE TITLE PAGE 
+MUST INCLUDE A SPECIFIC AUTHOR 
+CONTRIBUTION THAT LISTS AT LEAST ONE 
+AUTHOR WHO MANUALLY CHECKED EVERY 
+SINGLE REFER ENCE FOR ACCURACY AND 
+AUTHENTICITY EVEN IF AI WAS NOT USED  for 
+reference gathering . Please note reference 
+gathering is substantially different from AI 
+reference generation and reference generation is 
+expressly forbidden.   Final reminder, all JOEM 
+references need to contain a hypertexted linked 
+DOI and be manually confirmed by at least one 
+Author. Transparency in reporting allows for better 
+understanding, reproducibility, and evalu ation of the 
+research findings. If AI was not utilized at all, that must 
+also clearly be stated in the Acknowledgements section. 
+2. Detailed AI Methodology: The Methods section 
+should include comprehensive information on the AI and 
+machine learning methods employed and detail 
+provided in the data availability/data sharing statement 
+already required. This encompasses the algorithms used 
+(name of the AI software platform, program, or tool; 
+Version and extension numbers; Manufacturer; Date(s) 
+of use), training data characteristics, validation 
+processes, and any potent ial limitations or biases 
+inherent in the AI systems/AI models/AI drawn 
+conclusions). Pay particular attention to copyright 
+issues emanating from the use of AI created images and 
+be sure to provide appropriate credit if applicabl e (See 
+“Permissions” section).  
+3. AI Ethical Considerations: Authors should 
+address any ethical issues related to the use of AI, 
+including confirmation that the author(s) take 
+responsibility for the integrity of the content generated. 
+This includes ensuring that AI applications comply wit h 
+ethical standards, protecting patient privacy, and 
+mitigating any potential biases that might affec t the 
+outcomes of the research. 
+4. AI Reporting Guidelines: Following established 
+reporting guidelines specific to AI can enhance the 
+clarity and quality of submissions and t hese guidelines 
+often provide a structured approach to documenting the 
+use of AI technologies, which aids in peer review and 
+reproducibility. Since JOEM requires the utilization of 
+EQUATOR Network Reporting Guidelines, the CONSORT-
+AI for clinical trial reports evaluating interventions with 
+14 |  
+ 
+an AI component will now be required in lieu of the 
+standard CONSORT report form for submissions where 
+AI was utilized in the research. At the time of this writing 
+there are no other AI reporting guidelines applicable, so 
+only the CONSORT-AI as an AI reporting guideline will 
+be required, but this is subject to change as reporting 
+guidelines are updated.  
+5. Implications and Limitations: Authors should 
+discuss the implications of their findings in the context 
+of AI’s capabilities and limitations. This includes 
+acknowledging any potential impacts on clinical practice 
+and/or research methodology and understandin g how 
+the AI technology might influence future research. 
+As AI and machine learning continue to advance, it’s 
+crucial for researchers to adhere to rigorous reporting 
+standards for publication. This ensures that the 
+integration of these technologies into research and 
+clinical practice is effective, responsible, r eproducible, 
+and transparent. As such, these guidelines are evolving 
+and will be updated. 
+In addition, JOEM Authors are expected to follow and 
+document in the submission EQUATO R for both 
+CONSORT reporting guidelines for randomized trials or 
+CONSORT-AI for tria ls with an AI component and 
+STROBE guidelines for observational studies . Other 
+reporting guidelines, especially those for Case Studies 
+are also encouraged. 
+If any part of a manuscript is copied directly from 
+another paper (even a paper by the same Authors), set 
+that text in quotation marks and provide the reference 
+(including the page number of the quotation). The 
+Editorial Office checks manuscripts for dupl ication with 
+published papers with iThenticate. Please note JOEM 
+follows COPE Guidelines regarding plagiarism (including 
+self-plagiarism). 
+Permissions 
+Authors must obtain written permission from the 
+copyright owner (usually the publisher) for the use of 
+tables, illustrations, or extensively quoted material that 
+has previously appeared in another publication  or was 
+AI generated. That permission must be included in 
+three places: 1. In the Acknowledgements section 
+on the title page for quoted material, 2. I n the 
+actual legends of any figures/tables, and 3. In the 
+meta-data in the ‘Notes” section of the  
+submission. Please note that oftentimes 
+“Permissions” can take a long time to acquire and 
+need to be uploaded with the initial submission. 
+The “actual permission document” can be 
+uploaded as part of the cover letter. 
+Conflicts of Interest 
+Authors must state all possible conflicts of interest on 
+the title page, including financial, consultant, 
+institutional, and other relationships that might lead to 
+bias or a conflict of interest. All relevant conflicts of 
+interest should be included on the  title page of the 
+manuscript with the heading "Conflicts of Interest." If 
+there is no conflict of interest, this should  also be 
+explicitly stated as "None Declared." Please be sure that 
+the Conflict of Interests reported by every author on the 
+title page of the  submission matches the Conflicts of 
+Interest reported by every Author on their individual 
+COI/CTF form. For additional information on conflict of 
+interest disclosures please consult the International 
+Committee of Medical Journal Editors, 
+"Recommendations for the Conduct, Reporting, Editing 
+and Publication of Scholarly Work in Medical Journals " 
+(http://www.icmje.org/recommendations/). Please see 
+a more detailed explanation on how to handle individual 
+co-author disclosures in the section Manuscript 
+Submission, Review Process, and Publication. 
+Sources of Funding 
+All relevant sources of funding should be included on the 
+title page of the manuscript. If the result reported in the 
+submission corresponds directly to the specific aims of 
+a source (or sources) of funding, then that source of 
+funding should be described as follows: "The results 
+reported herein correspond to specific aims of grant XXX 
+to investigator YYY from ZZZ", where XXX is a grant 
+number, YYY is the Principal Investigator of the grant, 
+and ZZZ is the funding agency. All other sources of 
+support should be described as follows: "This work was 
+(also) supported by grant(s) XXX from ZZZ", where 
+"also" is inserted only if the listed support is in addition 
+to support corresponding directly to a specific aim, XXX 
+is a grant number, and ZZZ is a funding agency.  
+Additional sources of support should be added serially 
+(e.g., grants XXX1 from ZZZ1, XXX2 from ZZZ2, and 
+XXX3 from ZZZ3). In all cases, grant numbers should 
+be provided in a format that allows interested parties to 
+find the grant in publicly available dat abases provided 
+by many funding agencies.  
+15 |  
+ 
+Specifically, A uthors are also requested to state 
+explicitly whether they are receiving funding to 
+support open access publishing. 
+Ethical Approval of Studies/Informed Consent 
+Authors of manuscripts that describe experimental 
+studies on either humans or animals must supply to the 
+Editor-in-Chief a statement that the study was approved 
+by an Institutional Review Board (IRB)  or ethics 
+committee and that the subjects /board gave informed 
+consent. Such approval must  be included on the title 
+page as well as described in the Methods section of the 
+manuscript. Additionally, for studies conducted with 
+human subjects, the method by which informed consent 
+was obtained from the participants (i.e., verbal or 
+written) also needs to be stated in the Methods section. 
+For the first-round initial submission please list 
+the full IRB information on the title page and 
+BLIND THAT SAME INFORMATION IN THE BODY 
+OF THE TEXT. This information will be restored in 
+the body of the text at a later point in the peer 
+review process. 
+Specifically, requirements are: 
+1. Patient consent, the type of consent, consent 
+exempt statements to be mentioned 
+consistently in all articles. 
+2. IRB approval number/ID to be mentioned 
+consistently (initial submissions will need for 
+this information to be blinded in the body of 
+submission). 
+In those situations where a formal IRB process is not 
+available, the Authors must indicate that the principles 
+outlined in the Declaration of Helsinki have been 
+followed. World Medical Association Declaration of 
+Helsinki – Ethical Principles for Medical Research 
+Involving Human Subjects information can be found at:  
+https://www.wma.net/policies-post/wma-declaration-
+of-helsinki-ethical-principles-for-medical-research-
+involving-human-subjects/ . 
+JOEM Peer Review 
+JOEM Peer Review in General 
+All Original Articles/ Fast Track/ Case Studies & Bried 
+Reports/ Forum/ Editorials/ and Letters published in 
+JOEM are subject to review by the Editor-in-Chief. 
+After an initial review by the Editor-in-Chief, 
+manuscripts are sent to independent external peer 
+reviewers. Authors submitting manuscripts to JOEM 
+may propose suitable reviewers during the manuscript 
+submission process and may be queried during the 
+review process for lists of potential reviewers (full 
+name/email address). ACOEM content is also fully 
+peer-reviewed. All reviewers are expected to follow the 
+COPE Guidelines for Reviewers: 
+https://publicationethics.org/resources/guidelines-
+new/cope-ethical-guidelines-peer-reviewers.  
+AI in JOEM Peer Review 
+Utilization of AI in JOEM Peer review is forbidden 
+for all Original Articles/ Fast Track/ Case Studies 
+& Brief Reports/ Forum/ Editorials/ and Letters 
+due to the Wolters Kluwer Publisher policies 
+which prohibit uploading JOEM content to Large 
+Multimodal Models (LMMs) due to copyright 
+ownership of submitted content by the American 
+College of Occupational and Environmental 
+Medicine (ACOEM). This is a direct consequence of 
+the Copyright Disclosures signed by all Authors which 
+states: “the author hereby transfers, assigns, and 
+otherwise conveys all his/her copyright ownership 
+worldwide, in all languages, and in all forms of media 
+now or hereafter known, including electronic media 
+such as CD-ROM, Internet, and Intranet, to American 
+College of Occupational and Environmental 
+Medicine” which owns the content. Please note 
+that this policy is under continual review as AI 
+utilization becomes more prevalent. Please consider 
+the JAMA editorial for further reading on this subject 
+JAMA Editorial: Updated Guidance for Author Use of AI in 
+Medical Publication | Artificial Intelligence | JAMA | 
+JAMA Network 
+https://share.google/2Q9TXOzFec9TfTqiW and the 
+ICMJE recommendations regarding AI in Peer review: 
+https://www.icmje.org/icmje-recommendations.pdf, 
+specifically “Manuscripts submitted to journals are 
+privileged communications that are authors’ private, 
+confidential property, and authors may be harmed by 
+premature disclosure of any or all of a manuscript’s 
+details. Reviewers therefore should keep manuscripts 
+and the information they contain strictly confidential.” 
+And ”Reviewers must maintain the confidentiality of 
+the manuscript as outlined above, which may prohibit 
+the uploading of the manuscript to software or other AI 
+technologies where confidentiality cannot be assured. 
+Reviewers should be aware that AI can generate 
+16 |  
+ 
+authoritative sounding output that can be incorrect, 
+incomplete, or biased.” 
+Mentorship in JOEM Peer Review for Individuals 
+JOEM is pleased to announce that we offer mentorship 
+opportunities for persons queried to be JOEM 
+reviewers. If, as a queried reviewer, you would be 
+willing to provide mentorship to a junior post-doc, 
+resident, intern or student, please enlist the mentee 
+and submit the review. On the review form is a place 
+to add the mentees name and email address. The 
+Editorial Office will then add the mentee as a reviewer 
+after the review has been submitted. We actively 
+encourage reviewers to take advantage of this process 
+and to help train the next generation of upcoming 
+researchers. 
+In addition, JOEM is pleased to announce a new tool to 
+assist JOEM reviewers as detailed in a recent JOEM 
+Editorial: Brandt-Rauf, P. W., & Yuhasz, S. (2026). 
+JOEM Peer Review Mentorship Program. Journal of 
+Occupational & Environmental Medicine, 68(11), e796-
+e796. 
+https://doi.org/10.1097/JOM.0000000000003886 . 
+JOEM will feature a team of persons who are willing to 
+personally assist JOEM peer reviewers with the peer 
+review process and queries regarding the general 
+constructs of a submission, including hypothesis 
+validity, methods, results, and discussions, as well as 
+specific questions within the many Occupational and 
+Environmental Medicine (OEM) disciplines. In addition, 
+their extensive experience in both authorship and peer 
+review is complemented by their collective experience 
+in OEM, so they will also lend that expertise to more 
+specific queries about techniques, methodologies, etc. 
+The simple process to garner the assistance of these 
+collective experts will be to contact the JOEM Editorial 
+Office (once you have both agreed to review and have 
+read the paper) by sending an email with the subject 
+line: Require Assistance from Peer Review Mentor XXX 
+and in the body of the email a brief description of the 
+help desired as well as your preferred contact email 
+and phone number. The email will be sent to the JOEM 
+Editorial Office at 
+mailto:joem@kwglobal.com?subject=Require 
+Assistance from Peer Review Mentor XXX. Once the 
+email is received and the Peer Review Mentor is 
+contacted, they will reach out to provide assistance. If 
+the request can be handled by the Editorial Office, the 
+JOEM Managing Editor will reach out by email. We 
+hope that this new endeavor will assist all reviewers, 
+but in particular junior-level persons who might be in 
+need of support and mentoring. As far as we have 
+been able to determine, JOEM stands out as a singular 
+journal willing to provide this service to OEM 
+stakeholders. JOEM, in partnership with our Publisher, 
+Wolters Kluwer, also offers a few general resources for 
+reviewers, such as a Tutorial for Reviewers, which can 
+be found at https://edmgr.ovid.com/lww-
+final/accounts/revT.pdf and a Peer Review Training 
+Course, https://editingservices.lww.com/peer-
+reviewer-training-course/. Please utilize these 
+resources or recommend them. 
+JOEM Journal Club Peer Review Project for 
+Institutions 
+Overview and Concepts: 
+•            Project stems from traditional academic 
+journal clubs, which would dissect articles of interest 
+as part of the training process 
+•            Project aims to increase 
+residents/interns/grad or med students’ knowledge of 
+the scientific peer review process and instill peer 
+review as a worthy and necessary function during the 
+career of Occupational Medicine MDs and PhDs 
+•            Project also aims to decrease the number of 
+reviewers JOEM Editorial Office needs to query for any 
+given submission  
+•            Project works by assigning residency program 
+a paper within the realm of topic(s) the Residency 
+Director(s) wishes to consider and allowing 30 days for 
+the review to be returned by the Residency Director 
+(typical review time is 14 days) in Editorial Manager  
+•            As part of the actual review, the Residency 
+Director(s) provides a list of names/emails of the 
+participants that made substantial contributions to the 
+peer review process so that all persons can receive 
+free CME credits (3 AMA PRACategory 1 Credit™) for 
+the review when the review is uploaded into JOEM 
+Editorial Manager 
+•            The Residency Director(s) is provided 
+comprehensive reviewer tools to share with 
+residents/interns/students prior to initiation of the 
+program including the JOEM criteria for a good review 
+outlined in this IFA and Publisher provided general 
+reviewer tools. 
+•            Important concepts for new reviewers: If this 
+is your first time reviewing, or if you would like a free 
+refresher course about the tenants of a fair review 
+compliant with Diversity, Equity, and Inclusion 
+concepts, please consider accessing this course 
+provided by our publisher: 
+https://wkauthorservices.editage.com/peer-reviewer-
+training-course/#knowmore . And the Wolters Kluwer 
+Tutorial for Reviewers: 
+https://edmgr.ovid.com/lww-final/accounts/revT.pdf  
+ 
+17 |  
+ 
+For more information about how your institution can 
+become part of the Journal Club Peer Project, please 
+reach out to the Managing Editor, at JOEM Email 
+(joem@kwglobal.com). 
+ 
+CME Information and Guidelines for JOEM 
+Manuscript Review – Peer Review Scoring 
+Criteria 
+Overview 
+The process of reviewing submissions for publication 
+requires specific skills and knowledge, both as a 
+reviewer and in the content area of the submission 
+itself. Engaging in the review process may require the 
+reviewer to learn new skills or fortify existing expertise 
+in order to complete the review process effectively. 
+Starting in December 2022, JOEM began offering 
+continuing education CNE/CME credits for Peer Review 
+for scientific original articles (including Fast Track, & in 
+2025 Forum & 2026 Case Studies & Brief Report 
+articles). In accordance with Publisher guidelines, 
+physicians (MDs and DOs) will earn 3 AMA PRA 
+Category 1 Credit™ credits. Nurses will earn ANCC 
+contact hours commensurate with the amount of time 
+spent doing the review. Credit can be earned by 
+responding to four questions on the peer review form. 
+The Editor-in-Chief will evaluate your review and score 
+it (score of 0 to 100) based on criteria listed below. 
+Scores at or above 70 will receive CNE/CME credits by 
+email within 6 to 8 weeks. Finally, starting in 2027 the 
+Review Form will contain a button for Authors to have 
+their review “counted” as part of their ORCID profile so 
+look for that option! 
+Earning Credit 
+To earn credit, reviewers need to answer the following 
+4 questions at the end of the peer review form: 
+1. Do you want to get recognition on Web of Science 
+for reviewing this manuscript? Add a record of this 
+review to Web of Science 
+(https://clarivate.com/products/scientific-and-
+academic-research/research-discovery-and-workflow-
+solutions/researcher-profiles/) to track and showcase 
+your reviewing expertise across the world’s journals. 
+Signing up is quick, easy and free! Your review will be 
+evaluated and must be approved by the Editor-in-
+Chief. If approved, your CME certificate will be e-
+mailed to you. (Choose YES - AMA PRA Category 1 
+Credit™ or NO) 
+2. How long did it take to complete this review? (Select 
+the applicable time frame.) 
+3. Performing this review has improved my knowledge 
+and ability to assess the scientific literature in order to 
+make informed decisions in my practice. (YES or NO) 
+4. Performing this review has improved my critical 
+thinking and writing skills within my area of expertise. 
+(YES or NO) 
+All questions must be answered to earn the credit. 
+Please note that the evaluation of a review is 
+independent of the quality of the article. Even if a 
+reviewer recommends against publishing the article, 
+credit can be awarded if the quality of the review 
+scores a 70 or above. 
+What are the criteria for scoring a review?  
+Scoring a review is a judgment call on the part of the 
+Editor-in-Chief with basic requirements outlined below. 
+Requirements for JOEM Reviewer CME credit 
+To be eligible to earn 3 AMA PRA Category 1 credits for 
+a manuscript review, each reviewer will be required to: 
+• Complete the JOEM Review Form, based on 
+his/her/their clinical/scientific expertise and 
+knowledge of the relevant literature. 
+Specifically, in each review, the reviewer will 
+be required to: 
+o Briefly summarize the content of the 
+manuscript for the Authors 
+o Discuss its strengths, weaknesses and 
+novelty/importance with respect to 
+clinical practice or the literature for the 
+Authors 
+o Provide comments on each section of 
+the manuscript for the Authors, 
+including commentary on CONSORT & 
+STROBE reporting guidelines (if 
+required) 
+o Provide separate comments regarding 
+manuscript disposition to the Editor-in-
+Chief (Comments to the Editor) in 
+addition to the comments outlined 
+above for Authors 
+• Receive a review score or 70 or above (scoring 
+criteria below) 
+• Complete the CNE/CME form as part of the 
+reviewer upload process 
+18 |  
+ 
+Manuscript Review Scoring System:  
+A score of 70 or higher is considered to be an 
+acceptable review and eligible for JOEM CNE/CME 
+credit. Please note that scores for the reviews are 
+not shared either with reviewers or authors. 
+95 = Outstanding review of the manuscript. The 
+summary of the manuscript was accurate, thoughtful 
+and concise. Comments demonstrate a superior 
+understanding of the strengths, weaknesses, and 
+novelty/importance of the manuscript, greatly aiding in 
+the editorial decision. Detailed comments on each 
+section of the manuscript were provided, and revisions 
+based on these suggestions will significantly improve 
+the manuscript. 
+90 = Excellent review of the manuscript. The summary 
+of the manuscript was also accurate, thoughtful and 
+concise. Comments demonstrate an excellent 
+understanding of the strengths, weaknesses, and 
+novelty/importance of the manuscript, also greatly 
+aiding in the editorial decision. Comments on each 
+section of the manuscript were provided, and revisions 
+based on most of these suggestions will improve the 
+manuscript although occasional suggestions were 
+unclear or of minor importance. 
+80-85 = Good review of the manuscript. The summary 
+of the manuscript was good. Comments regarding the 
+strengths, weaknesses, and novelty/importance of the 
+manuscript were also good, overall aiding in the 
+editorial decision. Comments on each section of the 
+manuscript could have been more detailed and/or 
+comprehensive. 
+70 = Sufficient review of the manuscript. The 
+summary of the manuscript was adequate. Comments 
+regarding the strengths and weaknesses were provided 
+but some may have been missed, and manuscript 
+novelty/importance was minimally assessed, thus 
+overall of limited value in aiding in the editorial 
+decision. Suggestions for revisions to improve the 
+manuscripts were minimal. 
+65 and below = Completely unacceptable review of the 
+manuscript. The reviewer provided insufficient 
+comments to explain the recommendation. 
+Additionally, required components of the review 
+(summary, strengths/weakness/novelty, comments on 
+each section of the manuscript) were either a) missing, 
+b) of no help in aiding in editorial decision or author 
+manuscript revision, and/or c) at times too confusing, 
+critical or inappropriate. 
+ 
+Additional Details Regarding Manuscript 
+Submission, JOEM Journal Review 
+Process, and Publication 
+All manuscripts must be submitted online at SUBMIT TO 
+JOEM 
+(https://www.editorialmanager.com/joem/default2.aspx). 
+Hard-copy submissions will not be considered for 
+publication. Please note tha t the JOEM Editorial Office 
+cannot upload an article for Authors, as the Author 
+uploading the manuscript will respond to the official 
+Publisher Conflict of Interest/Copyright Transfer  forms 
+(COI/CTF) requisite for publication which is considered 
+a legal document . Other Co -Authors will receive 
+links for the same COI/CTF AFTER successful 
+completion of the submission.  Please note that ALL 
+Authors will be required to fill out the requisite online 
+forms provided by the emailed link so it is important that 
+valid email addresses for Co -Authors are  provided 
+during the su bmission. We also encourage 
+submission of ORCID IDs for all A uthors during 
+the upload (part of the meta -data) so that if a 
+paper is ultimately published, the ORCID links will 
+automatically link to individual Authors from the 
+online byline. Adding the ORCID to the title page 
+is not sufficient. Adding ORCID for every Author to a  
+byline provides clear, unique identification for their 
+work, ensuring proper credit and increasing 
+discoverability by connecting  various professional 
+activities and affiliations in one place . In addition, i t 
+saves time by reducing the time to re-enter information, 
+and allows Authors to manage their professional identity 
+and privacy settings across different platforms . Please 
+consider adding an ORCID for EVERY Author in the 
+byline. 
+Please note: t he JOEM Editorial Office cannot 
+upload content for Authors nor is responsible for 
+content uploaded by Authors, so emails from 
+Authors with revised/modified/added content for 
+their submissions will be disregarded. 
+First-time users: Please click the Register button from 
+the main menu  (SUBMIT TO JOEM , 
+https://www.editorialmanager.com/joem/default2.aspx
+) and enter the requested information. Upon completion 
+of successful registration, you will be sent an email 
+indicating your user ID and password. Print a copy of 
+this information for future reference. Note: If you have 
+received an email from us with an assigned user ID and 
+password, or if you are a repeat user, please do not 
+19 |  
+ 
+register again. Once you have an assigned user ID and 
+password, re-registration is unnecessary, even if  your 
+status changes (that is, A uthor or Reviewer ). If you 
+suspect that you may have more than one Editorial 
+Manager account please contact the JOEM Editorial 
+Office via email for assistance ( joem@kwglobal.com). 
+Please note that we highly recommend utilizing 
+(entering) BOTH a professional and personal 
+email with your account  in EM  as often 
+professional institutions utilize SPAM blockers, 
+which interfere with JOEM Editorial Manager email 
+communications. PLEASE NOTE: the title page 
+information should only reflect your professional 
+communication preferences, not your personal 
+email, UNLESS you prefer that. 
+Returning Authors: Please click the login button from 
+the menu at the top of the page and log in to the system 
+as an Author. Submit your manuscript according to the 
+Author instructions. You will be able to track the 
+progress of your manuscript through the system. 
+Please no te that only the corresponding 
+Author/submitting Author will be able to track the 
+manuscript in Editorial Manager.  If you experience 
+any problems, please contact the JOEM Editorial Office 
+(joem@kwglobal.com). Requests for help and other 
+questions will be addressed in the order received during 
+regular working hours. Please notify the JOEM Editorial 
+Office via EMAIL (joem@kwglobal.com) if you think you 
+have multiple Editorial Manager accounts so that we can 
+assist you with merging your accounts .  
+ 
+As part of the Editorial Manager submission process, the 
+corresponding/submitting A uthor uploading  the paper 
+will be required to fill out the legal conflict of 
+interest/copyright transfer form (COI/CTF) form.   Co-
+Authors will automatically receive an email with 
+instructions on completing the for m once the  
+submission PDF has been successfully built and 
+the paper approved b y the 
+submitting/corresponding A uthor. Please be sure 
+that the Conflict of Interests & funding sources reported 
+by every Author on the title page of your submission 
+matches the Conflicts of Interest and funding sources 
+reported by each Author on the legal COI/CT F form. 
+Corresponding/submitting A uthors may wish to 
+share the title page  (Google Docs  & TEAMS 
+sharing works well) with all Co-Authors PRIOR to 
+submission to ascertain any potential conflicts or 
+funding disclosures before revision submission.  
+This is especially critical at the revision stage when all 
+individual Author COI/CTF statements are methodically 
+checked by the JOEM Editorial Office with all disclosures 
+on the title page. If discrepancies in the COI/CTF exist 
+between what is reported on the title page and by any 
+of the other Authors, the manuscript will be returned to 
+the corresponding/submitting A uthor for rectification 
+and/or individual Authors may be asked to re -do their 
+COI/CTFs. In plain language, ANY and ALL 
+disclosures by individuals must be individually or 
+collectively listed on the title page prior to 
+revision sub mission and it is incumbent on the 
+corresponding/submitting Author to use Google 
+Docs or some other sharing service to be sure that 
+any & all disclosures are accurately reported.  
+Finally, consider providing social media handles for  all 
+Authors for these social media platforms (Facebook and 
+Instagram) in the ‘Comments’ metadata box during 
+submission. Social media handles will be added on a 
+space available basis in Facebook/Instagram social 
+media posts once an accepted article publishes in an 
+issue (please note that we cannot utilize LinkedIn social 
+media handles). All JOEM articles receive social media 
+postings on Facebook, Instagram , and LinkedIn  as a 
+way to increase individual article altmetrics and all 
+Authors are notified to the time/date of the postings  
+once an article publishes to an issue . Please consider 
+following and sharing JOEM social media posts. 
+Review and Revision Process 
+The Editor -in-Chief screens all incoming submissions 
+and may reject manuscripts without further review. If 
+the manuscript falls within the scope of the journal , it 
+will be assigned to outside reviewers who often suggest 
+revisions before a manuscript’s  final disposition. 
+Oftentimes during the peer review process, the JOEM 
+Editorial Office will reach out to all authors requesting 
+the names and emails of potential reviewer s for the 
+submissions. Please respond promptly with a list of 
+5 to 6 suggestions  (full suggestion names and 
+email addresses only)  to the Editorial Office 
+(JOEM Email), joem@kwglobal.com,  with your 
+Manuscript Number in the Subject line. All Authors 
+will be notified once a final decision is made by the 
+Editor-in-Chief.  
+Preprint Policy 
+JOEM will consider for publication manuscripts that have 
+been posted in a recognized preprint archive. It is the 
+20 |  
+ 
+responsibility of the Author to inform JOEM at the time 
+of submission if and where the manuscript has been 
+previously posted. If the manuscript is accep ted for 
+publication, it is the A uthor's responsibility to ensure 
+that the preprint record is updated with a publication 
+reference, including the Digital Object Identifier (DOI) 
+and a URL link to the published version of the article on 
+the JOEM Website to ensure that readers can find and 
+cite the final published version. 
+Copyright Assignment 
+When manuscripts are accepted for publication, it will 
+be necessary to transfer full copyright to the American 
+College of Occupational and Environmental Medicine  
+(ACOEM) and to disclose any financial support for the 
+research being reported in the manuscript. 
+All Authors must state all possible conflicts of interest 
+on the title page of the manuscript, including financial, 
+consultant, institutional, and other relationships that 
+might lead to bias or a conflict of interest. Please note 
+that the conflicts of interest listed on the title page must 
+match the described conflicts (if any) in the Author 
+Questionnaire (COI/CTF ) at the time of manuscript 
+submission. If there is no conflict of interest, this should 
+also be explicitly stated as "None Declared" on the title 
+page. 
+All Authors must r equest permi ssion to re -use LWW 
+content through Rights Link®. Please consult the  
+Author's Permission  document for additional 
+information. For further information please also refer to 
+your COI/CTF that you have signed at the time of 
+submission. 
+Continuing Medical Education (CME)  through 
+ACOEM 
+The American College of Occupational and 
+Environmental Medicine (ACOEM) is accredited by the 
+Accreditation Council for Continuing Medical Education  
+(CME) to provide continuing medical education for 
+physicians. To read more about the ACOEM CME 
+opportunity, please utilize this ACOEM LINK : 
+https://acoem.org/Learning/Continuing-Medical-
+Education . 
+CME activ ities are available through JOEM in 4 
+issues/year. An annual total of 12  hours of credit 
+towards the AMA Physician’s Recognition Awar d can be 
+achieved through  issues of JOEM published at the 
+beginning of each quarter of the year:  January, April, 
+July, and October issues  commencing in 2026. ACOEM 
+designates each educational activity for one (1) credit 
+towards the AMA Physician’s Recognition Award (1 AMA 
+PRA Category 1 Credit TM). CME articles are chosen by 
+the Editor-in-Chief, approved by the Authors, and those 
+articles receive special social media coverage. CME 
+credits are available to both ACOEM members and non-
+members. 
+Open Access 
+Open Access with JOEM is a great way to be sure 
+that your accepted manuscript  has increased 
+visibility, higher citation rates, and greater real -
+world impact. It also helps researchers comply with 
+funder mandates, fosters global collaboration, and 
+accelerates the pace of scientific discovery. We actively 
+encourage all JOEM Authors to consider Open Access 
+publishing. Please note that the Editorial Office nor 
+Publisher have any mechanisms to offer  
+“discounted fees” for Open Access.  In addition, 
+please note that the publisher, Wolters Kluwer, is 
+unable to  accept payments ( OA fees, color 
+charges, APCs) from Iran, Korea, Syria, Crimea 
+and Cuba. OA charges can be viewed in EM after 
+the revision has been uploaded  by clicking “View 
+Publication Charges”. 
+During submission  of a JOEM revision, the 
+corresponding/submitting Author has the choice to opt 
+into the Open Access (OA) option (screen pop -up, 
+choose ‘yes’ or ‘no’ ). The affirmative  option goes into 
+effect if the original article is ultimately accepted , the 
+License to Publish (LTP) is electronically signed and 
+uploaded as part of the submission,  and an article 
+processing charge (APC) is paid (separate email 
+notifications from RightsLink) after final acceptance  to 
+allow perpetual unrestricted online access to their 
+published article to readers globall y. The pop -up 
+requires the Author to view the standard charges 
+associated with the OA option and then select a “yes” or 
+“no” radio button before proceeding with the 
+submission. Please note that you must select an option 
+but the choice can be changed if situations change.  
+Please consult  the Table: JOEM Manuscript Types 
+and Required Parameters for article types where the 
+OA option is applicable.  In addition, Authors must 
+supply with their revision submission a signed copy of 
+the LTP. The LTP form must also be completed for your 
+21 |  
+ 
+submission to be made available OA. Please note that 
+Authors must choose 1 of the 3 options listed in 
+Schedule B.  Please download the form from 
+http://links.lww.com/LWW-ES/A49, electronically sign 
+it, and submit it with your submission upload IF you 
+choose the OA option . Some institutions have 
+negotiated with Wolters Kluwer for institutional 
+access for Open Access for Authors from those 
+institutions at no charge to the Authors (list of 
+institutions: https://cdn-
+links.lww.com/permalink/wkhealth/a/wkhealth
+_2025_05_19_wkh_7_sdc7.pdf).  Please check 
+with your institution to ascertain if this option is 
+available to you. If this option is available, be sure 
+that you check the correct option on the Open 
+Access License to Publish (LTP, page 4): “ My 
+institution is part of the listed 'ULA' agreements 
+and I confirm that my insti tution allows 
+publication under the CCBY-NC-ND license.” 
+The Article Processing Charge (APC) is charged on 
+acceptance of the article and should be paid within 48 
+hours of receipt by the Author (separate email 
+notifications from RightsLink), funding agency, or 
+institution. You will receive an Open Access Publication 
+Charge letter from RightsLink with instructions on how 
+to submit any OA charges. Please complete payment of 
+the OA charges within 48 hours of receipt. Failure to 
+make payment within this window will result in the OA 
+option NOT BEING AVAIABLE on the Published Ahead 
+of Print (PAP) version. If payment is made outside of 
+the 48 hour window, the article WILL Publish as OA, 
+but only in the final copy-edited version when it 
+publishes to an issue. Please note that once a paper 
+PAPs, any status, language, wording, and/or 
+byline changes cannot be accommodated. 
+Payment must be processed for the final article to be 
+published OA in an issue. For a list of journals and 
+pricing please visit the Wolters Kluwer Open Health 
+Journals page.  
+If you choose to publish OA after acceptance of the 
+article, please notify the JOEM Editorial Office at 
+joem@kwglobal.com, download and electronically sign 
+the LTP form (http://links.lww.com/LWW-ES/A49) and 
+email it to the JOEM Editorial Office at 
+joem@kwglobal.com. Please note that Authors 
+must choose 1 of the 3 options listed in Schedule 
+B. 
+Once the form is received, steps will be taken by the 
+Editorial Office so that the payment system for the OA 
+fee is activated. Please notify the Editorial Office within 
+5 days if the link to pay the OA fee is not received. 
+Authors retain copyright: Authors retain their 
+copyright for all articles they opt to publish OA. Authors 
+grant Wolters Kluwer an exclusive license to publish the 
+article and the article is made available under the terms 
+of a Creative Commons user license. Please visit 
+our Open Access Publication Process page  for more 
+information. 
+Creative Commons license : OA articles are freely 
+available to read, download, and share from the time of 
+publication under the terms of the  Creative Commons 
+License Attribution-Non Commercial No Derivative (CC 
+BY-NC-ND) license. This license does not permit reuse 
+for any commercial purposes, nor does it cover the 
+reuse or modification of individual elements of the work 
+(such as figures, tables, etc.) in the creation of 
+derivative works without specific permission. 
+Compliance with funder mandated open access 
+policies: An A uthor whose work is funded by an 
+organization that mandates the use of the  Creative 
+Commons Attribution (CC BY) license  is able to meet 
+that requirement t hrough the available OA  license for 
+approved funders. Information about the approved 
+funders can be found here JOEM OA 
+Funders:  http://www.wkopenhealth.com/inst-fund.php 
+. 
+FAQ for Open Access:  
+http://www.wkopenhealth.com/openaccessfaq.php 
+NIH Public Access Policy and Wolter Kluwer OA 
+The NIH Public Access Policy 
+(https://grants.nih.gov/policy-and-compliance/policy-
+topics/public-access ) mandates that all peer reviewed 
+articles resulting from NIH funding must be deposited in 
+PubMed Central upon acceptance for publication without 
+embargos. If the manuscript was worked on as part of 
+an author’s official US government duties, they should 
+note that on their CTA during the submission process  
+(check the US Government box) . If the paper is 
+ultimately accepted the Publisher applies this statement 
+to the published article:  US Government “this paper has 
+no copyright”. Written work prepared by employees of 
+the Federal Government as part of their official duties 
+are, under the U.S. Copyright Act, a “work of the United 
+22 |  
+ 
+States Government” for which copyright protection 
+under Title 17 of the United States Code is not available. 
+As such, copyright does not extend to the contributions 
+of employees of the Federal Government. The article will 
+only be deposited into PubMed by the Publisher (Wolters 
+Kluwer) if the usual APC process is completed and the 
+OA option is selected and the OA fee paid. Government 
+authors who want OA, complete a CTA/Disclosure form 
+plus the LTP form - checking box #3 on the LTP : 
+If the Authors do not choose the OA option and pay the 
+requisite OA fee , then the  Authors must still  complete 
+the CTA/Disclosure form  (indicating US Government 
+work) and are then responsible  themselves for 
+deposition of the accepted manuscript (not the final 
+published version) into PubMed Central. The Authors 
+must attach the following statement to the final 
+peer-reviewed manuscript: "This is a pre -
+copyedited, author-produced version of an article 
+accepted for publication in JOEM. The published 
+version of record [insert complete citation 
+information here] is available online at: xxxxxxx 
+[insert URL and DOI of the published article from 
+the JOEM Website]."  
+Publish-Ahead-of-Press (PAP) – Latest Articles 
+Your paper will PAP in the JOEM Latest Articles Website 
+(https://www.ovid.com/jnls/joem/toc/latest) section. 
+Generally, within 10-28 days of acceptance, the PAP 
+version of your article will be published online in this 
+section and indexed by Pub Med for scientific articles . 
+This PAP version will be your final submitted and 
+accepted manuscript “as -is”, before any editing 
+for grammar and journal style has occurred.  
+Therefore, we highly recommend that the final 
+submitted version be as polished as possible, the byline 
+and authorship credentials correct,  and tables, figures, 
+SDC, and the Visual Abstract are as perfect as possible. 
+No changes can be made to the PAP version, which 
+will be taken down and replaced with the final copy -
+edited version once your article publishes in an issue of 
+JOEM. The Digital Object Identifier (DOI ) associated 
+with your PAP version will be the DOI that is associated 
+with your final publication in an issue and articles can 
+be cited via that DOI. 
+Electronic Page Proofs and Corrections 
+Page proofs should arrive from Wolters Kluwer Health 
+(Lippincott Williams & Wilkins [LWW]), approximately 3 
+to 4 weeks a fter acceptance vis email notification . 
+Corresponding Authors ONLY will be notified via e mail 
+when the electronic page proofs are available for review 
+in their center in Editorial Manager . Complete 
+instructions for downloading and electronically marking 
+the portable document format (PDF) files of the typeset 
+pages and ordering repr ints will be included in this 
+email. Please note that LWW has recently updated their 
+online proofing system making it easy for Authors to 
+fully annotate their galley proof. 
+It is the Author's responsibility to ensure that there are 
+no errors in the proofs. Authors who are not native 
+English speakers are strongly encouraged to have their 
+manuscript carefully edited by a native English-speaking 
+colleague or service. Changes that have been made to 
+conform to journal style will stand if they do not alter 
+the Authors' meaning. Only the most critical changes to 
+the accuracy of the content will be made. Changes that 
+are stylistic or are a reworking of previously accepted 
+material will be disallowed. The publisher reserves the 
+right to deny any changes that do not affect the 
+accuracy of the content. Authors may be charged for 
+alterations to the proofs beyond those required to 
+correct errors or to answer queries. Electronic proofs 
+must be checked carefully and corrections returned 
+within 48 hours of receipt, as reque sted in the cover 
+letter accompanying the page proofs. 
+Reprints and Issue Publication Purchases 
+Authors will receive an email notification with a link to 
+their PDF online after their article publishes in the 
+journal from:Lippincott@wolterskluwer.com : 
+ 
+
+23 |  
+ 
+Authors of papers published in most LWW journals can 
+purchase article reprints at p rices exclusively reserved 
+for Authors. The minimum quantity that can be ordered 
+is 50 reprints - up to a maximum of 500. Reprints are 
+normally shipped 6 to 8 weeks after publication of the 
+issue in which the item appears. If your article has been 
+published before the 15th of this month (and within the 
+past year), you can order repri nts through the reprint 
+Website storefront: https://shop.lww.com/author-reprint 
+or by emailing authorreprints@wolterskluwer.com or 
+calling 1-866-903-6951.  
+To place orders for an entire issue, p lease call LWW 
+Customer Service 1 -800-638-3030 after your article 
+publishes. Please know that for ordering entire issues 
+there is a ~ 1 month lag time after the article goes to 
+press before it available for purchase.  
+For reprints of articles published more than one year ago 
+or questions, please contact LWW Author Reprint 
+Customer Service or call 1-866-903-6951. 
+ 
+ 
+ 
+ 

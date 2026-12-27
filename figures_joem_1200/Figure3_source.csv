@@ -1,0 +1,52 @@
+panel,layer,definition_or_group,n,discordant,discordant_pct,ci_lo,ci_hi,expected_allcause_ratio,implied_factor,crude_pmr,published_pmr
+A,occupation,A,802,221,27.56,24.58,30.75,,,,
+A,occupation,B,802,222,27.68,24.7,30.88,,,,
+A,occupation,C,802,321,40.02,36.69,43.46,,,,
+A,occupation,D,802,305,38.03,34.73,41.44,,,,
+A,occupation,E,802,339,42.27,38.9,45.72,,,,
+A,industry,A,619,171,27.63,24.25,31.28,,,,
+A,industry,B,619,162,26.17,22.86,29.77,,,,
+A,industry,C,619,277,44.75,40.88,48.69,,,,
+A,industry,D,619,262,42.33,38.49,46.25,,,,
+A,industry,E,619,260,42.0,38.18,45.93,,,,
+A,industry,F,619,172,27.79,24.4,31.44,,,,
+B,occupation,Management,,,,,,1.357,1.527,99.7,120.0
+B,occupation,Business and Financial Operations,,,,,,1.972,2.061,104.3,119.0
+B,occupation,Computer and Mathematical,,,,,,3.14,1.494,212.9,170.0
+B,occupation,Architecture and Engineering,,,,,,0.942,0.732,112.7,170.0
+B,occupation,"Life, Physical, and Social Science",,,,,,1.45,1.936,130.6,156.0
+B,occupation,Community and Social Services,,,,,,1.242,1.858,74.5,90.0
+B,occupation,Legal,,,,,,1.781,2.715,111.6,143.0
+B,occupation,"Education, Training, and Library",,,,,,1.158,1.445,48.8,81.0
+B,occupation,"Arts, Design, Entertainment, Sports, and Media",,,,,,1.214,1.13,154.5,127.0
+B,occupation,Healthcare Practitioners and Technical,,,,,,1.446,1.43,96.1,118.0
+B,occupation,Healthcare Support,,,,,,1.171,1.226,77.7,57.0
+B,occupation,Protective Service,,,,,,0.922,0.613,158.9,140.0
+B,occupation,Food Preparation and Serving Related,,,,,,1.49,0.866,121.6,60.0
+B,occupation,Building and Grounds Cleaning and Maintenance,,,,,,1.057,0.981,109.8,81.0
+B,occupation,Personal Care and Service,,,,,,1.464,1.396,106.9,83.0
+B,occupation,Sales and Related,,,,,,1.168,1.291,105.7,100.0
+B,occupation,Office and Administrative Support,,,,,,1.138,1.436,59.7,74.0
+B,occupation,"Farming, Fishing, and Forestry",,,,,,0.943,0.897,127.9,95.0
+B,occupation,Construction and Extraction,,,,,,0.654,0.388,180.9,115.0
+B,occupation,"Installation, Maintenance, and Repair",,,,,,0.748,0.453,164.0,133.0
+B,occupation,Production,,,,,,0.672,0.455,98.5,111.0
+B,occupation,Transportation and Material Moving,,,,,,0.866,0.659,135.6,94.0
+C,industry,"Agriculture, Forestry, Fishing, and Hunting",,,,,,0.604,1.07,,
+C,industry,Mining,,,,,,0.423,0.414,,
+C,industry,Utilities,,,,,,0.724,0.524,,
+C,industry,Construction,,,,,,0.738,0.49,,
+C,industry,Manufacturing,,,,,,0.653,0.552,,
+C,industry,Wholesale Trade,,,,,,1.84,1.82,,
+C,industry,Retail Trade,,,,,,1.189,1.212,,
+C,industry,Transportation and Warehousing,,,,,,0.778,0.665,,
+C,industry,Information,,,,,,0.829,0.969,,
+C,industry,Finance and Insurance,,,,,,1.294,1.238,,
+C,industry,"Real Estate, Rental, and Leasing",,,,,,1.27,2.001,,
+C,industry,"Professional, Scientific, and Technical Services",,,,,,1.732,2.033,,
+C,industry,Education Services,,,,,,0.998,1.262,,
+C,industry,Healthcare and Social Assistance,,,,,,1.219,1.465,,
+C,industry,"Arts, Entertainment, and Recreation",,,,,,1.272,1.156,,
+C,industry,Accommodation and Food Services,,,,,,1.348,0.787,,
+C,industry,Other Services (Except Public Administration),,,,,,0.822,0.905,,
+C,industry,Public Administration,,,,,,0.819,0.693,,

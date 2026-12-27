@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-12-27 18:30:20",
+  "locks_updated": "2026-12-27T17:10:16",
+  "lock_count": 66,
+  "locked_state_count": 59,
+  "joem_locked_hits": [],
+  "joem_all_hits": [],
+  "ledger_lines": 1233,
+  "ledger_joem_hits": [
+    [
+      595,
+      "- 相关历史：同一稿 AJIM-26-00561 于 2026-12-07 编辑退稿（不送外审，12-04 曾因缺行号退回草稿）；JOEM-26-12868 于 2026-12-01 内审退稿"
+    ],
+    [
+      683,
+      "- **上下文**：同一稿先后被 Scientific Reports（11-18）、JOEM（12-01）、AJIM（12-07）、IAOEH（12-18）退稿后转投；本轮按用户要求选安全健康口径门槛最低且免 APC 的 Industrial Health"
+    ]
+  ]
+}

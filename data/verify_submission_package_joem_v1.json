@@ -1,0 +1,806 @@
+{
+  "generated": "2026-12-27 18:29:43",
+  "checks": [
+    {
+      "check": "package_file_set_matches_manifest",
+      "ok": true,
+      "detail": "disk=25 manifest=24"
+    },
+    {
+      "check": "manifest_file_count_24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "check": "sha256_JOEM_Submission_Manuscript_v1.docx",
+      "ok": true,
+      "detail": "e3b2d41e21026cb6"
+    },
+    {
+      "check": "sha256_JOEM_Submission_Manuscript_v1.pdf",
+      "ok": true,
+      "detail": "8b4727ad812d8b50"
+    },
+    {
+      "check": "sha256_JOEM_Title_Page_v1.docx",
+      "ok": true,
+      "detail": "13d47240a34e9c1f"
+    },
+    {
+      "check": "sha256_JOEM_Title_Page_v1.pdf",
+      "ok": true,
+      "detail": "f21e6fe6937675a2"
+    },
+    {
+      "check": "sha256_JOEM_Clinical_Relevance_v1.docx",
+      "ok": true,
+      "detail": "caa4b24d12834962"
+    },
+    {
+      "check": "sha256_JOEM_Clinical_Relevance_v1.pdf",
+      "ok": true,
+      "detail": "daf2566029365907"
+    },
+    {
+      "check": "sha256_JOEM_Table1_v1.docx",
+      "ok": true,
+      "detail": "95aaa218e4baf598"
+    },
+    {
+      "check": "sha256_JOEM_Table1_v1.pdf",
+      "ok": true,
+      "detail": "da543a9c22d2c593"
+    },
+    {
+      "check": "sha256_JOEM_Table2_v1.docx",
+      "ok": true,
+      "detail": "6763c5c1c20e348f"
+    },
+    {
+      "check": "sha256_JOEM_Table2_v1.pdf",
+      "ok": true,
+      "detail": "2141c65b522e311c"
+    },
+    {
+      "check": "sha256_JOEM_Table3_v1.docx",
+      "ok": true,
+      "detail": "5d195418af401ce9"
+    },
+    {
+      "check": "sha256_JOEM_Table3_v1.pdf",
+      "ok": true,
+      "detail": "cff4d0d373e5e658"
+    },
+    {
+      "check": "sha256_JOEM_Appendix_SDC2_v1_1.docx",
+      "ok": true,
+      "detail": "a70310e40b88840b"
+    },
+    {
+      "check": "sha256_JOEM_Appendix_SDC2_v1_1.pdf",
+      "ok": true,
+      "detail": "a646e1850824f53b"
+    },
+    {
+      "check": "sha256_JOEM_STROBE_SDC1_v1_1.docx",
+      "ok": true,
+      "detail": "d96b09561bcdc7c5"
+    },
+    {
+      "check": "sha256_JOEM_STROBE_SDC1_v1_1.pdf",
+      "ok": true,
+      "detail": "01947f417fd42252"
+    },
+    {
+      "check": "sha256_Cover_Letter_JOEM_v1.docx",
+      "ok": true,
+      "detail": "2a09a90cfd83246c"
+    },
+    {
+      "check": "sha256_Cover_Letter_JOEM_v1.pdf",
+      "ok": true,
+      "detail": "2c54d4091c749f14"
+    },
+    {
+      "check": "sha256_Figure1.tif",
+      "ok": true,
+      "detail": "59cb19f24f7ea27c"
+    },
+    {
+      "check": "sha256_Figure1.png",
+      "ok": true,
+      "detail": "2c74fd86bac0368e"
+    },
+    {
+      "check": "sha256_Figure2.tif",
+      "ok": true,
+      "detail": "40b18dfa54a11d65"
+    },
+    {
+      "check": "sha256_Figure2.png",
+      "ok": true,
+      "detail": "e4b1573b59dcce08"
+    },
+    {
+      "check": "sha256_Figure3.tif",
+      "ok": true,
+      "detail": "77dcd9e84961c429"
+    },
+    {
+      "check": "sha256_Figure3.png",
+      "ok": true,
+      "detail": "574a9cbde87088d7"
+    },
+    {
+      "check": "frozen_source_Manuscript_en_v1_JOEM.md",
+      "ok": true,
+      "detail": "8649d3aef9f58cf2"
+    },
+    {
+      "check": "frozen_source_Title_Page_JOEM.md",
+      "ok": true,
+      "detail": "0b225cddf0ab0239"
+    },
+    {
+      "check": "frozen_source_Clinical_Relevance_JOEM.md",
+      "ok": true,
+      "detail": "c62008aca38b3684"
+    },
+    {
+      "check": "frozen_source_Appendix_en_v1_1_JOEM.md",
+      "ok": true,
+      "detail": "f53fe8412bc2be04"
+    },
+    {
+      "check": "frozen_source_STROBE_checklist_en_v1_1_JOEM.md",
+      "ok": true,
+      "detail": "b3dec43fcd36acb6"
+    },
+    {
+      "check": "frozen_source_Cover_Letter_JOEM_v1.docx",
+      "ok": true,
+      "detail": "2a09a90cfd83246c"
+    },
+    {
+      "check": "frozen_source_Cover_Letter_JOEM_v1.pdf",
+      "ok": true,
+      "detail": "2c54d4091c749f14"
+    },
+    {
+      "check": "frozen_source_Cover_Letter_JOEM_v1.md",
+      "ok": true,
+      "detail": "5f5cb464c20db6ae"
+    },
+    {
+      "check": "copy_identical_JOEM_Submission_Manuscript_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Submission_Manuscript_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Title_Page_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Title_Page_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Clinical_Relevance_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Clinical_Relevance_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table1_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table1_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table2_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table2_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table3_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Table3_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Appendix_SDC2_v1_1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_Appendix_SDC2_v1_1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_STROBE_SDC1_v1_1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_JOEM_STROBE_SDC1_v1_1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Cover_Letter_JOEM_v1.docx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Cover_Letter_JOEM_v1.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure1.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure1.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure2.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure2.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure3.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "copy_identical_Figure3.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "pdf_pages_JOEM_Submission_Manuscript_v1.pdf",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "check": "pdf_pages_JOEM_Title_Page_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "pdf_pages_JOEM_Clinical_Relevance_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "pdf_pages_JOEM_Table1_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "pdf_pages_JOEM_Table2_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "pdf_pages_JOEM_Table3_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "pdf_pages_JOEM_Appendix_SDC2_v1_1.pdf",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "check": "pdf_pages_JOEM_STROBE_SDC1_v1_1.pdf",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "check": "pdf_pages_Cover_Letter_JOEM_v1.pdf",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "check": "main_docx_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_no_embedded_tables",
+      "ok": true,
+      "detail": "tables=0"
+    },
+    {
+      "check": "main_docx_blinded_no_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_blinded_no_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_sections_order_jobm",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_abstract_133",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_no_internal_paths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_no_joh_residue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_refs_1_to_26",
+      "ok": true,
+      "detail": "['1', '2', '3', '4', '5']"
+    },
+    {
+      "check": "main_docx_sdc_callouts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main_docx_no_placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_running_head_38",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_work_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_work_address",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_work_phone_office",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_no_personal_mobile",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_funding_ci_none",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_credit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_ref_verified",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_data_availability_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_equator",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_ai_declaration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_ethics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_word_count",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_display_items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "title_page_running_head_len_le50",
+      "ok": true,
+      "detail": "Running Head: PMR vs age-adjusted rates in NOMS 2023"
+    },
+    {
+      "check": "clinical_relevance_words_43",
+      "ok": true,
+      "detail": "45"
+    },
+    {
+      "check": "table_JOEM_Table1_v1.docx_shape",
+      "ok": true,
+      "detail": "(20, 3)"
+    },
+    {
+      "check": "table_JOEM_Table2_v1.docx_shape",
+      "ok": true,
+      "detail": "(7, 3)"
+    },
+    {
+      "check": "table_JOEM_Table3_v1.docx_shape",
+      "ok": true,
+      "detail": "(7, 8)"
+    },
+    {
+      "check": "appendix_tables_11",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "check": "appendix_cells_1955",
+      "ok": true,
+      "detail": "1955"
+    },
+    {
+      "check": "appendix_v1_1_cleaned_note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "appendix_no_internal_path",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "appendix_no_chinese",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "appendix_tables_A1_A8",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_tables_2",
+      "ok": true,
+      "detail": "2"
+    },
+    {
+      "check": "strobe_coverage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_no_placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_v1_1_refs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "strobe_no_chinese",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_journal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_scope_terms",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_selfcite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_original_statement",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_subscription_bw",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "cover_letter_no_apc_payment",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_1200dpi_Figure1.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure1.tif",
+      "ok": true,
+      "detail": "[8728, 3935]"
+    },
+    {
+      "check": "figure_1200dpi_Figure1.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure1.png",
+      "ok": true,
+      "detail": "[8728, 3935]"
+    },
+    {
+      "check": "figure_1200dpi_Figure2.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure2.tif",
+      "ok": true,
+      "detail": "[8586, 6671]"
+    },
+    {
+      "check": "figure_1200dpi_Figure2.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure2.png",
+      "ok": true,
+      "detail": "[8586, 6671]"
+    },
+    {
+      "check": "figure_1200dpi_Figure3.tif",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure3.tif",
+      "ok": true,
+      "detail": "[9196, 6652]"
+    },
+    {
+      "check": "figure_1200dpi_Figure3.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_size_Figure3.png",
+      "ok": true,
+      "detail": "[9196, 6652]"
+    },
+    {
+      "check": "figure_source_csv_identical_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_source_csv_identical_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "figure_source_csv_identical_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure1.tif_unchanged",
+      "ok": true,
+      "detail": "1f666f8ace6539a7"
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure1.png_unchanged",
+      "ok": true,
+      "detail": "093c024b3670ea15"
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure2.tif_unchanged",
+      "ok": true,
+      "detail": "d42306843a2a8042"
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure2.png_unchanged",
+      "ok": true,
+      "detail": "8c24485c9fa2fed3"
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure3.tif_unchanged",
+      "ok": true,
+      "detail": "b8d6299ecf619a51"
+    },
+    {
+      "check": "frozen_600dpi_figure_Figure3.png_unchanged",
+      "ok": true,
+      "detail": "4987c685fa385716"
+    }
+  ],
+  "pdf_pages": {
+    "JOEM_Submission_Manuscript_v1.pdf": 12,
+    "JOEM_Title_Page_v1.pdf": 1,
+    "JOEM_Clinical_Relevance_v1.pdf": 1,
+    "JOEM_Table1_v1.pdf": 1,
+    "JOEM_Table2_v1.pdf": 1,
+    "JOEM_Table3_v1.pdf": 1,
+    "JOEM_Appendix_SDC2_v1_1.pdf": 8,
+    "JOEM_STROBE_SDC1_v1_1.pdf": 3,
+    "Cover_Letter_JOEM_v1.pdf": 1
+  },
+  "title_page_checks": {
+    "author": true,
+    "orcid": true,
+    "running_head_38": true,
+    "work_email": true,
+    "work_address": true,
+    "work_phone_office": true,
+    "no_personal_mobile": true,
+    "funding_ci_none": true,
+    "credit": true,
+    "ref_verified": true,
+    "data_availability_repo": true,
+    "equator": true,
+    "ai_declaration": true,
+    "ethics": true,
+    "word_count": true,
+    "display_items": true
+  },
+  "figure_meta": {
+    "Figure1.tif": {
+      "size": [
+        8728,
+        3935
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    },
+    "Figure1.png": {
+      "size": [
+        8728,
+        3935
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    },
+    "Figure2.tif": {
+      "size": [
+        8586,
+        6671
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    },
+    "Figure2.png": {
+      "size": [
+        8586,
+        6671
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    },
+    "Figure3.tif": {
+      "size": [
+        9196,
+        6652
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    },
+    "Figure3.png": {
+      "size": [
+        9196,
+        6652
+      ],
+      "dpi": [
+        1200.0,
+        1200.0
+      ],
+      "mode": "RGBA"
+    }
+  },
+  "total_checks": 140,
+  "failed": 0,
+  "failed_items": [],
+  "all_pass": true
+}

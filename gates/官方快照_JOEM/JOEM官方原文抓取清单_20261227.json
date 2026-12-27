@@ -1,0 +1,48 @@
+{
+  "captured_at": "2026-12-27 17:30:07",
+  "access_route": "headed persistent Chrome session (bw.cmd profile default) -> https://www.ovid.com/jnls/joem -> About the Journal page and For Authors menu link to edmgr.ovid.com ifauth.pdf; journals.lww.com direct returned HTTP 403 Cloudflare challenge",
+  "snapshots": [
+    {
+      "file": "JOEM_Information_for_Authors_Effective_Dec2026.pdf",
+      "bytes": 1151733,
+      "sha256": "b24aea24a5274ddb6c4fbe344fa7b73c97cc5cfb9712b374cd84d87e8a873bbb",
+      "url": "https://edmgr.ovid.com/joem/accounts/ifauth.pdf",
+      "note": "JOEM Information for Authors, Effective Dec 2026, 23 pages (official PDF linked from Ovid JOEM 'For Authors' menu)"
+    },
+    {
+      "file": "JOEM_Information_for_Authors_Effective_Dec2026.txt",
+      "bytes": 91553,
+      "sha256": "ee1b356dfed10df73c6ae4cd32b0ae86307e6a052dc472e2aadfcd29e66704b4",
+      "url": null,
+      "note": "Text extraction from the official PDF (pypdf)"
+    },
+    {
+      "file": "JOEM_About_the_Journal_20261227.txt",
+      "bytes": 4242,
+      "sha256": "c364d9d503e111720cc07346065b07eabe09296e13d0b59099831538f3139ba2",
+      "url": "https://www.ovid.com/jnls/joem/pages/about-the-journal",
+      "note": "Ovid JOEM About the Journal page body text (rendered in headed Chrome session)"
+    }
+  ],
+  "locks_snapshot": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\submission-locks.json",
+    "updated": "2026-12-27T17:10:16",
+    "total": 66,
+    "locked": 59,
+    "released": 7,
+    "joem_hits": [],
+    "jomt_hits": []
+  },
+  "ledger_snapshot": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\投稿台账.md",
+    "total_lines": 1233,
+    "joem_lines": [
+      595,
+      683
+    ],
+    "joem_lines_text": [
+      "- 相关历史：同一稿 AJIM-26-00561 于 2026-12-07 编辑退稿（不送外审，12-04 曾因缺行号退回草稿）；JOEM-26-12868 于 2026-12-01 内审退稿",
+      "- **上下文**：同一稿先后被 Scientific Reports（11-18）、JOEM（12-01）、AJIM（12-07）、IAOEH（12-18）退稿后转投；本轮按用户要求选安全健康口径门槛最低且免 APC 的 Industrial Health"
+    ]
+  }
+}
