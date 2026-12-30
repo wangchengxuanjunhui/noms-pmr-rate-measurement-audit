@@ -1,0 +1,191 @@
+{
+  "generated": "2026-12-30 18:49:25",
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v2.1_Annals.md",
+  "source_sha256": "c5cfb55529fe33124ceab2e940f791ad3e81242197997846bf9661ed6249a3f8",
+  "source_lines": 213,
+  "source_bytes": 37777,
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\GateA_proof_Manuscript_en_v2.1_Annals.docx",
+  "docx_bytes": 2878148,
+  "docx_sha256": "338178a19fec7bc60fea36eec2e78cd7bb44405b31159f0ae9a0d51532c2067e",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\GateA_proof_Manuscript_en_v2.1_Annals.pdf",
+  "pdf_bytes": 586952,
+  "pdf_sha256": "88f02bbce40d416ff5d8d0eaff03be3387f12314485b9f35298e4d494d498174",
+  "word_pdf_pages": 22,
+  "word_words": 5344,
+  "pdf_pages": 22,
+  "info": {
+    "tables": 3,
+    "figures": 3,
+    "headings": [
+      "Abstract",
+      "Introduction",
+      "Methods",
+      "Results",
+      "Discussion",
+      "Conclusions",
+      "Abbreviations",
+      "Declarations",
+      "References",
+      "Tables",
+      "Figure legends",
+      "Supplementary material"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 8.0,
+      "Table 3": 8.0
+    }
+  },
+  "docx_paragraphs_nonempty": 100,
+  "docx_tables": 3,
+  "table_rows": [
+    20,
+    7,
+    7
+  ],
+  "table_cols": [
+    3,
+    3,
+    8
+  ],
+  "table_cells_nonempty": 137,
+  "has_line_numbering": true,
+  "line_number_tokens": 450,
+  "line_number_first": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "line_number_last": [
+    447,
+    448,
+    449,
+    450,
+    451
+  ],
+  "line_number_min": 2,
+  "line_number_max": 451,
+  "page_map": [
+    {
+      "page": 1,
+      "chars": 1869,
+      "head": "Page 1 of 22 Divergence between proportionate mortality ratios and age-adjusted rates 2 in US occupational mortality surveillance, 2023: a c"
+    },
+    {
+      "page": 2,
+      "chars": 2151,
+      "head": "Page 2 of 22 Introduction 26 Occupational mortality surveillance uses death certificates to monitor which causes of death 27 contribute to m"
+    },
+    {
+      "page": 3,
+      "chars": 2043,
+      "head": "Page 3 of 22 Earlier work established that PMRs and standardized mortality ratios differ in theory, but did 51 not quantify how often the tw"
+    },
+    {
+      "page": 4,
+      "chars": 2147,
+      "head": "Page 4 of 22 civilian). Industry tables list 21 PMR groups and 20 rate groups; two PMR groups are merged 75 into one rate group, so at most "
+    },
+    {
+      "page": 5,
+      "chars": 1943,
+      "head": "Page 5 of 22 quartiles, minimum, maximum) and counted correlations below zero, below 0.5 or at least 0.7. 100 A bootstrap 95% CI for the med"
+    },
+    {
+      "page": 6,
+      "chars": 2003,
+      "head": "Page 6 of 22 Robustness and verification 123 Prespecified checks were definition sensitivity; special groups and labels; restriction to the "
+    },
+    {
+      "page": 7,
+      "chars": 2172,
+      "head": "Page 7 of 22 were discordant (PMR only 99, rate only 72, both 66, neither 382). PMR classified more 147 pairs high in both layers. A cause-c"
+    },
+    {
+      "page": 8,
+      "chars": 2127,
+      "head": "Page 8 of 22 occupation pairs (26.63%; 23.56–29.94) and 151 of 568 industry pairs (26.58%; 23.12– 172 30.37). Among pairs with rate CI relat"
+    },
+    {
+      "page": 9,
+      "chars": 2056,
+      "head": "Page 9 of 22 were 2.52 to 7.57 times NCHS rates (median 6.64): 6.16–7.57 for 10 causes, 3.68 for chronic 197 liver disease and 2.52 for suic"
+    },
+    {
+      "page": 10,
+      "chars": 2300,
+      "head": "Page 10 of 22 industry under the primary definition) and order groups weakly (median Spearman 221 correlations 0.255 and 0.193). These are d"
+    },
+    {
+      "page": 11,
+      "chars": 2139,
+      "head": "Page 11 of 22 metrics and their confidence intervals should be reported, and the metric supporting a claim 246 named. Among occupation pairs"
+    },
+    {
+      "page": 12,
+      "chars": 1791,
+      "head": "Page 12 of 22 produced rate levels 2.5 to 7.6 times national age-adjusted rates for matched causes. 270 Presenting both metrics with confide"
+    },
+    {
+      "page": 13,
+      "chars": 1808,
+      "head": "Page 13 of 22 Declaration of generative AI and AI-assisted technologies in the writing process. During 294 the preparation of this work the "
+    },
+    {
+      "page": 14,
+      "chars": 1845,
+      "head": "Page 14 of 22 5. Schade WJ, Swanson GM. Comparison of death certificate occupation and industry data 317 with lifetime occupational historie"
+    },
+    {
+      "page": 15,
+      "chars": 1785,
+      "head": "Page 15 of 22 14. Vyas MV, Fang J, Kapral MK, et al. Choice of time-scale in time-to-event analysis: 341 evaluating age-dependent associatio"
+    },
+    {
+      "page": 16,
+      "chars": 1462,
+      "head": "Page 16 of 22 22. Tanksley PT, Barnes J, Blair JP, Martaindale MH. Mortality among law enforcement 365 officers in the United States: a popu"
+    },
+    {
+      "page": 17,
+      "chars": 2691,
+      "head": "Page 17 of 22 Tables 385 Table 1. PMR and age-adjusted rate classifications for 37 analyzable causes, NOMS 386 2023 387 Measure Occupation l"
+    },
+    {
+      "page": 18,
+      "chars": 1472,
+      "head": "Page 18 of 22 Table 3. Illustrative cause-group pairs with discordant or high-agreement classifications 401 Layer and cause Group PMR (95% C"
+    },
+    {
+      "page": 19,
+      "chars": 631,
+      "head": "Page 19 of 22 Figure legends 409 410 Figure 1. Classification and rank agreement between PMR and age-adjusted mortality rate, 411 NOMS 2023."
+    },
+    {
+      "page": 20,
+      "chars": 720,
+      "head": "Page 20 of 22 419 Figure 2. PMR and age-adjusted rate for six illustrative cause layers, NOMS 2023. Each 420 point is one civilian occupatio"
+    },
+    {
+      "page": 21,
+      "chars": 874,
+      "head": "Page 21 of 22 429 Figure 3. Definition sensitivity and all-cause composition check. (A) Percentage of pairs 430 classified as discordant und"
+    },
+    {
+      "page": 22,
+      "chars": 868,
+      "head": "Page 22 of 22 Supplementary material 441 Supplementary Table A1. Availability of the 42 NOMS cause categories in 2023. 442 Supplementary Tab"
+    }
+  ],
+  "text_checks_total": 112,
+  "text_checks_pass": 112,
+  "text_checks_missing": [],
+  "absent_checks_total": 23,
+  "absent_checks_pass": 23,
+  "absent_checks_failed": [],
+  "all_text_checks_pass": true,
+  "source_unchanged": true,
+  "doc_text_chars": 34533
+}

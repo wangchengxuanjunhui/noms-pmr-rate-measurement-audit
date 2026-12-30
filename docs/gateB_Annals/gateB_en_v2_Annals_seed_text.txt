@@ -1,0 +1,55 @@
+## V1 -> V2 fix verification  
+All 7 V1→V2 revisions are correctly implemented:  
+1. **Journal retargeting**: Abstract uses Annals’ required headings (Purpose/Methods/Results/Conclusions; L005–L011), and framing focuses on epidemiologic measurement audit (Introduction/Discussion; L017–L023, L083–L093). JOEM-specific sections are absent.  
+2. **Word compression**: Main text = 2,926 words (<=3,000); abstract = 195 words (<=200); 7 keywords (L013); 3 tables + 3 figures = 6 items (L149–L213).  
+3. **References**: 27 Vancouver-style, first-appearance, 5 Annals self-citations (refs 6,12,13,14,24; e.g., Giesinger 2021 *Ann Epidemiol*). No JOEM self-citations.  
+4. **New external benchmark**: Methods (L043–L045), Results (L073–L075), Discussion (L087, L093), and Supplementary Tables A8–A9 (L213) are all present.  
+5. **Data applicability subsection**: Methods (L031–L033) details 42 causes, 37 analysable, empty causes, group matching, and denominator complexities.  
+6. **Structural changes**: Abbreviations (L099–L101), Declarations (L103–L117; all required: Ethics, Data availability, Funding, Competing interests, CRediT, AI declaration) are included.  
+7. **Wording/style**: Definitions A–F are prespecified (L037); external benchmark is framed as "scale comparisons" (L045, L093); no causal claims (L023, L083, L093); abstract conclusions state 2.5–7.6x national rates (L011).  
+
+
+## Answers to four gate questions  
+1. **Contribution**: The study is a rigorous measurement audit demonstrating that NOMS 2023 PMRs and age-adjusted rates disagree on "high" classification for ~28% of occupation/industry pairs, have weak rank correlations (median Spearman ρ=0.255/0.193), and NOMS rates are 2.5–7.6x national rates—all supported by paired analyses, sensitivity checks, and external benchmarking.  
+2. **Strength vs. benchmark**: Stronger than prior work (which rarely compared PMR/rate classifications across full cause lists/layers). It uses prespecified definitions, statistical tests (Spearman, bootstrap), random expectation comparisons for top-list overlap, and NCHS validation—surpassing anecdotal descriptions.  
+3. **Conclusions proportionate?**: Yes. Key claims ("~1 in 4 pairs discordant," "weak correlations," "2.5–7.6x national rates") are directly supported by results. Caveats acknowledge limitations (e.g., scale comparisons, not causal, L093; descriptive, not individual-level validation).  
+4. **Annals scope/requirements?**: Meets all. It aligns with Annals’ aims (public surveillance assessment, methodological development; Aims 3,6) and hard requirements: ≤3,000 words, structured abstract, ≤6 displays, 27 Vancouver refs (5 Annals self-citations), Declarations, and public data policy (methodological innovation: quantifying PMR/rate disagreement).  
+
+
+## Arithmetic and internal consistency check  
+All key numbers reconcile:  
+- Discordance: 221/802=27.56% (occupation), 171/619=27.63% (industry; L009, L059).  
+- External benchmark: 4628.8/750.5=6.17x (all-cause), 194.1/62.3=3.12x (unintentional injuries; L075).  
+- Tables 1–3 match text: Table 1 reports 224/802=27.93% PMR high (occupation; L059), Table 3 illustrative pairs align with L063–L064.  
+- Closure checks: 2368072–2116628=251444 (occupation vs. industry all-cause deaths; L079) is correct.  
+- Abstract numbers all appear in text (e.g., 2.5–7.6x rates in L011 and L075).  
+
+
+## Annals of Epidemiology format and scope check  
+Fully compliant:  
+- **Scope**: Fits "assessments of public health data using epidemiologic methods" (Aim 3) and "novel applications of methods" (Aim 6)—focuses on measuring PMR/rate disagreement in NOMS.  
+- **Hard requirements**:  
+  - Main text: 2,926 words (<=3,000).  
+  - Abstract: 195 words with 4 headings (<=200).  
+  - Displays: 3 tables + 3 figures = 6 items.  
+  - References: 27 Vancouver-style, first-appearance, 5 Annals self-citations.  
+  - Declarations: All required (Ethics, Data availability, Funding, Competing interests, CRediT, AI declaration; L103–L117).  
+  - Public data policy: Meets "methodological innovation" (quantifying disagreement) and states "data applicability and key complexities" (L031–L033).  
+
+
+## Problems (P0/P1/P2)  
+**No P0 remains** (no fatal flaws: all numbers correct, scope aligned, format compliant).  
+
+### P2 (Minor)  
+- **L075**: "matched cause ratios ranged from 2.52 to 7.57 (median 6.64)" excludes drug overdose (1.42x; Supplementary Table A9). Clarifying this exception would improve precision.  
+- **L087**: "summed top-level NOMS All Occupations rates were 6.17 times the NCHS all-cause age-adjusted rate" could mislead readers—rephrasing to "6.17-fold higher (scale comparison)" aligns with L093’s caveat.  
+- **STROBE coverage**: Item 21 (generalisability) is partial (user note: 30/31 sub-items). Adding a sentence in the STROBE supplementary material on 2023 cross-section generalisability would address this.  
+
+
+## Verdict  
+Accept  
+
+## Top 3 fixes  
+1. In L075, clarify that the 2.52–7.57 range excludes drug overdose (1.42x) to avoid misinterpretation.  
+2. Rephrase L087’s "6.17 times" to "6.17-fold higher (scale comparison)" to emphasize non-individual-level validation.  
+3. Add a sentence in the STROBE supplementary material addressing generalisability (e.g., "Findings apply to 2023 NOMS data only; cross-temporal trends require additional analysis").

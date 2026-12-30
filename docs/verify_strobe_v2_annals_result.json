@@ -1,0 +1,169 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v2_Annals.md",
+ "sha256": "f09f35d418da98c9c74b4004e9c98f833b279aca0b0589301772712baab3db07",
+ "checks_total": 32,
+ "checks_failed": 0,
+ "passed": true,
+ "checks": [
+  {
+   "id": "ms_sha_frozen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_lines_213",
+   "pass": true,
+   "detail": "213"
+  },
+  {
+   "id": "row_count_34",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "id": "item_order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "reported_30",
+   "pass": true,
+   "detail": "30"
+  },
+  {
+   "id": "partial_1_21",
+   "pass": true,
+   "detail": "['21']"
+  },
+  {
+   "id": "pending_0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "na_3",
+   "pass": true,
+   "detail": "['6b', '14c', '16c']"
+  },
+  {
+   "id": "coverage_text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "anchors_in_range",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "keyword_evidence",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "header_lines_bytes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_sha",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_abstract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_refs_27",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_tables_figs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "strobe_ref25",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "a9_file",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "no_residue",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "no_forbidden_punct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_sha_unchanged",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

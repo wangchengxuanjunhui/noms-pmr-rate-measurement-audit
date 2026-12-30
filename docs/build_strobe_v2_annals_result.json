@@ -1,0 +1,419 @@
+{
+  "output": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v2_Annals.md",
+  "output_bytes": 19327,
+  "output_lines": 74,
+  "manuscript_sha256": "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1",
+  "manuscript_lines": 213,
+  "manuscript_bytes": 37264,
+  "abstract_words_without_headers": 191,
+  "abstract_words_with_headers": 195,
+  "keyword_count": 17,
+  "reference_count": 27,
+  "annals_self_citations": 5,
+  "tables": 3,
+  "figures": 3,
+  "main_text_words": 2926,
+  "section_words": {
+    "Introduction": 401,
+    "Methods": 866,
+    "Results": 996,
+    "Discussion": 591,
+    "Conclusions": 72
+  },
+  "rows": 34,
+  "status_counts": {
+    "Reported": 30,
+    "Partial": 1,
+    "Pending": 0,
+    "N/A": 3
+  },
+  "applicable_reported_pct": 96.8,
+  "all_items_reported_pct": 88.2,
+  "assertions": {
+    "total": 95,
+    "failed": 0,
+    "fails": [],
+    "checks": [
+      {
+        "name": "manuscript SHA-256 is the frozen v2 value",
+        "pass": true
+      },
+      {
+        "name": "manuscript bytes 37264 == 37264",
+        "pass": true
+      },
+      {
+        "name": "manuscript line count 213 == 213",
+        "pass": true
+      },
+      {
+        "name": "Appendix_en_v2_JOH.md SHA-256 frozen",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A1",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A2",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A3",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A4",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A5",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A6",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A7",
+        "pass": true
+      },
+      {
+        "name": "appendix contains Table A8",
+        "pass": true
+      },
+      {
+        "name": "A9 and N/A token exist",
+        "pass": true
+      },
+      {
+        "name": "abstract words without headings 191 == 191",
+        "pass": true
+      },
+      {
+        "name": "abstract words with headings 195 == 195",
+        "pass": true
+      },
+      {
+        "name": "abstract uses Purpose/Methods/Results/Conclusions headings",
+        "pass": true
+      },
+      {
+        "name": "keyword count 7 == 7",
+        "pass": true
+      },
+      {
+        "name": "references numbered 1..27, count=27",
+        "pass": true
+      },
+      {
+        "name": "reference 25 is the STROBE statement",
+        "pass": true
+      },
+      {
+        "name": "Annals of Epidemiology self-citations [6, 12, 13, 14, 24]",
+        "pass": true
+      },
+      {
+        "name": "reference 27 is the NCHS source",
+        "pass": true
+      },
+      {
+        "name": "table captions [151, 177, 190]",
+        "pass": true
+      },
+      {
+        "name": "figure legends [205, 207, 209]",
+        "pass": true
+      },
+      {
+        "name": "main text words 2926 == 2926",
+        "pass": true
+      },
+      {
+        "name": "section word counts {'Introduction': 401, 'Methods': 866, 'Results': 996, 'Discussion': 591, 'Conclusions': 72}",
+        "pass": true
+      },
+      {
+        "name": "headroom to 3,000-word limit == 74",
+        "pass": true
+      },
+      {
+        "name": "row count 34 == 34",
+        "pass": true
+      },
+      {
+        "name": "STROBE subitem identifiers complete and in order",
+        "pass": true
+      },
+      {
+        "name": "row 1a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 1b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 2 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 3 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 4 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 5 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 6a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 6b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 7 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 8 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 9 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 10 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 11 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12d has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 12e has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 13c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 14c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 15 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16a has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16b has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 16c has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 17 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 18 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 19 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 20 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 21 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "row 22 has 5 cells",
+        "pass": true
+      },
+      {
+        "name": "no pipe characters inside row cells",
+        "pass": true
+      },
+      {
+        "name": "status counts (30, 1, 0, 3) == (30, 1, 0, 3)",
+        "pass": true
+      },
+      {
+        "name": "applicable subitems 31 == 31",
+        "pass": true
+      },
+      {
+        "name": "reported coverage of applicable subitems 96.8 == 96.8",
+        "pass": true
+      },
+      {
+        "name": "reported coverage >= 95%",
+        "pass": true
+      },
+      {
+        "name": "reported share of all 34 subitems 88.2 == 88.2",
+        "pass": true
+      },
+      {
+        "name": "all line anchors in range 1-213: []",
+        "pass": true
+      },
+      {
+        "name": "keyword anchors found: []",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A1",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A2",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A3",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A4",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A5",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A6",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A7",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A8",
+        "pass": true
+      },
+      {
+        "name": "v2 manuscript cites Supplementary Table A9",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Chengxuan' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Weihua' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'cumt' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'ORCID' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Xuzhou' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'China University' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'wangchengxuanjunhui' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue '16263597' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'JOEM' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Journal of Occupational and Environmental Medicine' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'AJIM' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Manuscript_en_v1_JOEM' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Manuscript_en_v2_JOH' in checklist",
+        "pass": true
+      },
+      {
+        "name": "no residue 'Appendix_en_v2_JOH.md' in checklist",
+        "pass": true
+      },
+      {
+        "name": "writing_check forbidden char '；' absent",
+        "pass": true
+      },
+      {
+        "name": "writing_check forbidden char '——' absent",
+        "pass": true
+      }
+    ]
+  }
+}

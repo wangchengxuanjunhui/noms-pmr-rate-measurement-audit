@@ -1,0 +1,17 @@
+== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\对抗自审_en_v2_Annals.md（7095 字）==
+
+== 需要人眼核对的口径清单（种子/重复/样本量）==
+  - > 审稿厂商与角色：DeepSeek（`deepseek-v4-pro`，主对抗兼验证，v1 JOEM 轮次参与）、智谱（`zai-org/GLM-5.3` 经 SiliconFlow，验证兼对抗）、阿里 Qwen（`Qwen/Qwen3.6-35B-A3B` 经 SiliconFlow，独立对抗，v1 JOEM 首轮未参与的新厂商）、ByteDance Seed（`ByteDance-Seed/Seed-OSS-36B-Instruc
+  - > 结论：四家均 **No P0 remains** 且 P0 none。DeepSeek、智谱、Qwen 判 Minor revision，Seed 判 Accept。共 6 条 P1（5 条文本项与 1 条投稿包流程项），逐条裁决，5 条文本 P1 全部采信并转入 v2.1 小修，流程 P1 归入 U5。Gate B v2 首轮通过，P0 清零。
+  - | ByteDance Seed · 独立对抗兼验证 | `ByteDance-Seed/Seed-OSS-36B-Instruct`，SiliconFlow | `gateB_en_v2_Annals_prompt_seed.txt`（64,236 / `329c4bca3cf2ce49`） | `gateB_en_v2_Annals_seed_raw.json`（6,179 字节，5,349 字） | 103.3 s | Accep
+  - | 四问 | DeepSeek | 智谱 GLM-5.3 | 阿里 Qwen3.6 | ByteDance Seed |
+  - | P1-2 | DeepSeek P1-2、GLM P2-1 与 P2-2、Seed P2-2 | L11 与 L97 的 2.5 to 7.6 times national rates 缺 for matched causes 或尺度比较限定，L87 的 6.17 times 同样缺尺度限定，L89 的小于 1 百分点只对职业层成立（0.93 对 1.05 百分点） | 成立，采信。v2.1 在摘要 Conclusions 与 Co
+  - | P1-3 | DeepSeek P1-3 | L59 报告了 cause-cluster bootstrap，Methods L41 只写了中位相关的 bootstrap，缺聚类重抽样方法 | 成立，采信。v2.1 在 Methods Statistical measurement 补一句 cause-cluster bootstrap（按 37 个死因聚类重抽样 10,000 次，seed 20261227，给不一致率的 95% 
+  - | P1-6 | Qwen P1-2 | L71 对 n=18 至 22 的 Spearman 相关报 p 值可能被读成推断检验 | 部分采信。L71 已写 These p values are descriptive of a partly algebraic identity 并给出 median absolute log difference 与 sign agreement。v2.1 可补 not hypothesis-test
+  - | P2-9 | GLM P2-7、Seed P2-3 | STROBE 第 21 项一般性为 Partial，可在 Limitations 补边界句 | 成立，v2.1 在 L93 补 2023 横断面与 37 类死因适用边界句，并重跑 STROBE v2.1 争取第 21 项转 Reported |
+  - | P2-13 | Seed P2-1 | L75 的 2.52 至 7.57 未含 drug overdose 1.42 | 成立，v2.1 在 L75 写明该范围是 12 个匹配单死因且不含药物过量描述性对照（L75 后句已单独报 1.42） |
+  - | P2-14 | Seed P2-2 | L87 的 6.17 times 宜加尺度比较限定 | 与 P1-2 同点并入 v2.1 处理 |
+  - - 推荐等级 DeepSeek、GLM、Qwen 为 Minor revision，Seed 为 Accept。按门 B 标准，四家 P0 清零即通过首轮。5 条文本 P1 与采信 P2 转入 v2.1 小修，修订后按规则重跑数字对账、STROBE、门 A 逐页校样与目检，并由至少 2 家不同厂商复评（含至少 1 家 v2 首轮未参与的新厂商，拟用 Kimi K2.6 与 Ling-flash-2.0 等可用厂商）确认 P0 保持清零。
+  - - **Gate B v2 首轮通过：4 家不同厂商独立作答（DeepSeek、智谱 GLM-5.3、阿里 Qwen3.6、ByteDance Seed），含 1 家 v1 JOEM 首轮未参与的新厂商 Qwen。P0 none ×4，No P0 remains ×4，P0 清零。**
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

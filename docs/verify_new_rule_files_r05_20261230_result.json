@@ -1,0 +1,30 @@
+{
+ "files": {
+  "manuscript": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v2_Annals.md",
+   "bytes": 37264,
+   "sha256": "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1"
+  },
+  "table_a9": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Supplementary_Table_A9_Annals_v2.md",
+   "bytes": 2998,
+   "sha256": "cfd433a36071767061f7c585bfcb0fc459ba9716af405b861b155080f9837101"
+  },
+  "argument_chain": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\论证链自检.md",
+   "bytes": 28784,
+   "sha256": "99dc2790e82062f3dd06b1597184b45f6c0bd11c092966cad05dc4ab36c67110"
+  },
+  "ai_record": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\AI使用记录.md",
+   "bytes": 13431,
+   "sha256": "a2caa53886546db0fd6b72c8876486aa28a0e368178e5ba7607a150ea511fe39"
+  },
+  "innovation": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\创新性评估_Annals_v2_20261230.md",
+   "bytes": 10449,
+   "sha256": "62af10a6ac193ccb587cd26d91b8f66078040170be0184a05c2b319aeae7770b"
+  }
+ },
+ "assertions_passed": 84
+}

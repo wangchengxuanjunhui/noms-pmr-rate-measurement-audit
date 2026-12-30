@@ -1,0 +1,165 @@
+{
+ "source": {
+  "noms": "阶段2-B-职业死亡测量审计/all_aggregate_rates_2023.csv 与 cause_2023_panel.csv（阶段 2 冻结派生面板）",
+  "nchs_report": "Kochanek KD, Murphy SL, Xu J, Arias E, Miniño AM. Deaths: final data for 2023. Natl Vital Stat Rep. 2026;75(8). doi:10.15620/cdc/252471",
+  "nchs_table": "Table 5, Death rate by age, and age-adjusted death rate, for the 15 leading causes of death in 2023, dementia-related causes, drug-induced causes, alcohol-induced causes, and injury by firearms: United States, 1999-2023",
+  "nchs_url": "https://www.ncbi.nlm.nih.gov/books/NBK626273/table/nvsr75-08.t10/",
+  "nchs_html_sha256": "17e7c38f5ef46bcc01e3a1e388e8e7648b7200d7143b7ff1fdd5024cedb5353d",
+  "accessed": "2026-12-30",
+  "nchs_rate_standard": "per 100,000 U.S. standard population"
+ },
+ "all_cause": {
+  "noms_top_level_21_sum": 4628.8,
+  "nchs_all_cause_age_adjusted": 750.5,
+  "ratio_age_adjusted": 6.17,
+  "noms_crude_all_cause": 1423.8,
+  "nchs_crude_all_cause": 922.9,
+  "ratio_crude": 1.54
+ },
+ "matched_12": [
+  {
+   "noms_code": "001",
+   "noms_cause": "Alzheimer’s Disease",
+   "nchs_cause": "Alzheimer disease",
+   "noms_all_occupations_rate": 207.1,
+   "nchs_age_adjusted_rate": 27.7,
+   "ratio": 7.48,
+   "occupation_discordant_pct": 18.18,
+   "industry_discordant_pct": 43.75
+  },
+  {
+   "noms_code": "004",
+   "noms_cause": "Chronic Liver Disease + Cirrhosis",
+   "nchs_cause": "Chronic liver disease and cirrhosis",
+   "noms_all_occupations_rate": 47.8,
+   "nchs_age_adjusted_rate": 13.0,
+   "ratio": 3.68,
+   "occupation_discordant_pct": 27.27,
+   "industry_discordant_pct": 33.33
+  },
+  {
+   "noms_code": "005",
+   "noms_cause": "Chronic Lower Respiratory Diseases",
+   "nchs_cause": "Chronic lower respiratory diseases",
+   "noms_all_occupations_rate": 252.8,
+   "nchs_age_adjusted_rate": 33.4,
+   "ratio": 7.57,
+   "occupation_discordant_pct": 22.73,
+   "industry_discordant_pct": 23.53
+  },
+  {
+   "noms_code": "007",
+   "noms_cause": "COVID-19",
+   "nchs_cause": "COVID-19",
+   "noms_all_occupations_rate": 86.7,
+   "nchs_age_adjusted_rate": 11.9,
+   "ratio": 7.29,
+   "occupation_discordant_pct": 9.09,
+   "industry_discordant_pct": 0.0
+  },
+  {
+   "noms_code": "008",
+   "noms_cause": "Diabetes Mellitus(28Days+)",
+   "nchs_cause": "Diabetes mellitus",
+   "noms_all_occupations_rate": 138.0,
+   "nchs_age_adjusted_rate": 22.4,
+   "ratio": 6.16,
+   "occupation_discordant_pct": 27.27,
+   "industry_discordant_pct": 23.53
+  },
+  {
+   "noms_code": "010",
+   "noms_cause": "-Diseases Of Heart(Group)",
+   "nchs_cause": "Diseases of heart",
+   "noms_all_occupations_rate": 1040.4,
+   "nchs_age_adjusted_rate": 162.1,
+   "ratio": 6.42,
+   "occupation_discordant_pct": 27.27,
+   "industry_discordant_pct": 23.53
+  },
+  {
+   "noms_code": "014",
+   "noms_cause": "-Essential(Primary) Hypertension + Hypertensive Renal Disease",
+   "nchs_cause": "Essential hypertension and hypertensive renal disease",
+   "noms_all_occupations_rate": 62.9,
+   "nchs_age_adjusted_rate": 10.1,
+   "ratio": 6.23,
+   "occupation_discordant_pct": 22.73,
+   "industry_discordant_pct": 25.0
+  },
+  {
+   "noms_code": "015",
+   "noms_cause": "-Cerebrovascular Diseases",
+   "nchs_cause": "Cerebrovascular diseases",
+   "noms_all_occupations_rate": 265.4,
+   "nchs_age_adjusted_rate": 39.0,
+   "ratio": 6.81,
+   "occupation_discordant_pct": 45.45,
+   "industry_discordant_pct": 31.25
+  },
+  {
+   "noms_code": "019",
+   "noms_cause": "Influenza + Pneumonia",
+   "nchs_cause": "Influenza and pneumonia",
+   "noms_all_occupations_rate": 70.5,
+   "nchs_age_adjusted_rate": 10.9,
+   "ratio": 6.47,
+   "occupation_discordant_pct": 36.36,
+   "industry_discordant_pct": 31.25
+  },
+  {
+   "noms_code": "020",
+   "noms_cause": "Intentional Self-Harm(Suicide)(5Years+)",
+   "nchs_cause": "Intentional self-harm",
+   "noms_all_occupations_rate": 35.5,
+   "nchs_age_adjusted_rate": 14.1,
+   "ratio": 2.52,
+   "occupation_discordant_pct": 36.36,
+   "industry_discordant_pct": 27.78
+  },
+  {
+   "noms_code": "021",
+   "noms_cause": "Malignant Neoplasms(Group)",
+   "nchs_cause": "Malignant neoplasms",
+   "noms_all_occupations_rate": 965.9,
+   "nchs_age_adjusted_rate": 141.8,
+   "ratio": 6.81,
+   "occupation_discordant_pct": 63.64,
+   "industry_discordant_pct": 47.06
+  },
+  {
+   "noms_code": "034",
+   "noms_cause": "Nephritis, Nephrotic Syndrome, + Nephrosis",
+   "nchs_cause": "Nephritis, nephrotic syndrome and nephrosis",
+   "noms_all_occupations_rate": 90.1,
+   "nchs_age_adjusted_rate": 13.1,
+   "ratio": 6.88,
+   "occupation_discordant_pct": 36.36,
+   "industry_discordant_pct": 18.75
+  }
+ ],
+ "median_ratio_12": 6.64,
+ "min_ratio": 2.52,
+ "max_ratio": 7.57,
+ "accidents_combined": {
+  "noms_033_plus_039": 194.1,
+  "noms_033": 31.8,
+  "noms_039": 162.3,
+  "nchs_accidents": 62.3,
+  "ratio": 3.12
+ },
+ "drug_overdose_approx": {
+  "noms_045": 46.1,
+  "nchs_drug_induced": 32.4,
+  "ratio": 1.42,
+  "note": "NOMS Drug Overdose 与 NCHS Drug-induced causes 的 ICD-10 定义不同，仅作近似对照"
+ },
+ "corr_logratio_occupation_discordance": {
+  "pearson": -0.106,
+  "spearman": -0.303
+ },
+ "corr_logratio_industry_discordance": {
+  "pearson": -0.097,
+  "spearman": -0.157
+ }
+}

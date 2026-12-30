@@ -1,0 +1,921 @@
+{
+ "date": "2026-12-30",
+ "manuscript": "Manuscript_en_v2_Annals.md",
+ "sha256": "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1",
+ "bytes": 37264,
+ "lines": 213,
+ "abstract_words_without_labels": 191,
+ "abstract_words_with_labels": 195,
+ "main_text_words": 2926,
+ "section_words": {
+  "Introduction": 401,
+  "Methods": 866,
+  "Results": 996,
+  "Discussion": 591,
+  "Conclusions": 72
+ },
+ "display_items": {
+  "tables": 3,
+  "figures": 3,
+  "limit": 6
+ },
+ "references": {
+  "count": 27,
+  "annals_self_citations": 5
+ },
+ "assertions_total": 138,
+ "assertions_failed": 0,
+ "status": "PASS",
+ "checks": [
+  {
+   "id": "I1",
+   "desc": "Manuscript_en_v2_Annals.md frozen: 37,264 bytes, 213 lines, SHA-256 4cec157d...",
+   "pass": true,
+   "detail": {
+    "sha": "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1",
+    "bytes": 37264,
+    "lines": 213
+   }
+  },
+  {
+   "id": "I2",
+   "desc": "Supplementary_Table_A9_Annals_v2.md SHA-256 cfd433a3... (2,998 bytes)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I3",
+   "desc": "results_stage2.json unchanged (SHA-256 0ec87886...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I4",
+   "desc": "verify_stage2_result.json unchanged (SHA-256 421f3ff9...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I5",
+   "desc": "pairs_2023_panel.csv unchanged (SHA-256 388f3707...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I6",
+   "desc": "cause_2023_panel.csv unchanged (SHA-256 955cff53...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I7",
+   "desc": "all_aggregate_rates_2023.csv unchanged (SHA-256 6c30d4c1...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I8",
+   "desc": "denominators_2023_panel.csv unchanged (SHA-256 8765dd2d...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I9",
+   "desc": "year_selected_2020_2023.csv unchanged (SHA-256 2b643106...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I10",
+   "desc": "cluster_bootstrap_check.json unchanged (SHA-256 eac7ad02...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I11",
+   "desc": "external_benchmark_nchs_2023.json unchanged (SHA-256 95e3d3bc...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I12",
+   "desc": "NCHS Table 5 HTML unchanged (SHA-256 17e7c38f...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I13",
+   "desc": "Manuscript_en_v1_JOEM.md frozen unchanged (SHA-256 8649d3ae...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I14",
+   "desc": "Appendix_en_v2_JOH.md unchanged (SHA-256 f63fd829...)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I15",
+   "desc": "verify_stage2_result.json status PASS with 0 failed assertions",
+   "pass": true,
+   "detail": {
+    "assertions_total": 2496,
+    "failed": 0
+   }
+  },
+  {
+   "id": "I16",
+   "desc": "results_stage2.json status PASS with 0 failed assertions",
+   "pass": true,
+   "detail": {
+    "assertions_total": 192,
+    "failed": 0
+   }
+  },
+  {
+   "id": "S-Abstract",
+   "desc": "Section present once: ## Abstract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Introduction",
+   "desc": "Section present once: ## Introduction",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Methods",
+   "desc": "Section present once: ## Methods",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Results",
+   "desc": "Section present once: ## Results",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Discussion",
+   "desc": "Section present once: ## Discussion",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Conclusions",
+   "desc": "Section present once: ## Conclusions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Abbreviations",
+   "desc": "Section present once: ## Abbreviations",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Declarations",
+   "desc": "Section present once: ## Declarations",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-References",
+   "desc": "Section present once: ## References",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Tables",
+   "desc": "Section present once: ## Tables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Figure_legends",
+   "desc": "Section present once: ## Figure legends",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S-Supplementary_material",
+   "desc": "Section present once: ## Supplementary material",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S13",
+   "desc": "No template placeholders or unfinished markers remain",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S14",
+   "desc": "JOEM-specific sections removed (Learning Outcomes, Clinical Relevance)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S15",
+   "desc": "No JOEM self-citations or JOEM text remain",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S16-Purpose",
+   "desc": "Structured abstract heading present **Purpose:**",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S16-Methods",
+   "desc": "Structured abstract heading present **Methods:**",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S16-Results",
+   "desc": "Structured abstract heading present **Results:**",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S16-Conclusions",
+   "desc": "Structured abstract heading present **Conclusions:**",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S17",
+   "desc": "Abstract <= 200 words: 191 without labels / 195 with labels",
+   "pass": true,
+   "detail": {
+    "without_labels": 191,
+    "with_labels": 195
+   }
+  },
+  {
+   "id": "S18",
+   "desc": "Main text 2,926 words <= 3,000; Introduction 401, Methods 866, Results 996, Discussion 591, Conclusions 72",
+   "pass": true,
+   "detail": {
+    "Introduction": 401,
+    "Methods": 866,
+    "Results": 996,
+    "Discussion": 591,
+    "Conclusions": 72
+   }
+  },
+  {
+   "id": "S19",
+   "desc": "Body word headroom to 3,000 limit is 74 words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S20",
+   "desc": "Display items: 3 tables + 3 figures = 6 <= 6 (Annals limit)",
+   "pass": true,
+   "detail": {
+    "tables": 3,
+    "figures": 3
+   }
+  },
+  {
+   "id": "S21",
+   "desc": "27 references numbered 1..27",
+   "pass": true,
+   "detail": 27
+  },
+  {
+   "id": "S22",
+   "desc": "All 27 references cited in body",
+   "pass": true,
+   "detail": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "S23",
+   "desc": "Citation numbers appear in first-use order 1..27",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S24",
+   "desc": "5 Annals of Epidemiology self-citations (>= 3 required)",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "id": "S25",
+   "desc": "NCHS 2023 external source reference present (Kochanek, NVSR 75(8), doi 10.15620/cdc/252471)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S26",
+   "desc": "5 JOEM self-cites removed (Rayhall, Shi Y, Rosenman, Bovio, Heberger absent)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S27",
+   "desc": "Supplementary Tables A1 through A9 all cited in main text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S28",
+   "desc": "AI disclosure, CRediT, Ethics, Data availability, Funding, Competing interests present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S29",
+   "desc": "Public repository URL present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "S30",
+   "desc": "No causal overclaim phrase 'caused by' and 'causes' used only for causes of death",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A1",
+   "desc": "290 cached responses, 273 JSON, 17 HTML",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A2",
+   "desc": "42 cause categories, 37 analysable, 34 leaf, 3 group-level",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A3",
+   "desc": "Excluded/empty causes 022, 023, 037, 042 and 045 gap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A4",
+   "desc": "802 occupation pairs and 619 industry pairs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A5",
+   "desc": "22 civilian occupation groups and 18 matched industry groups",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A6",
+   "desc": "045 All Occupations rate 46.1 (45.5–46.7), 76,578 deaths",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A7",
+   "desc": "occ PMR high 224 (27.93%; 24.94–31.13)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A8",
+   "desc": "occ rate high 143 (17.83%; 15.34–20.63)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A9",
+   "desc": "occ discordant 221 (27.56%; 24.58–30.75)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A10",
+   "desc": "ind PMR high 165 (26.66%; 23.32–30.28)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A11",
+   "desc": "ind rate high 138 (22.29%; 19.19–25.74)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12",
+   "desc": "ind discordant 171 (27.63%; 24.25–31.28)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A13",
+   "desc": "Occ direction both high: 73 (9.10%)",
+   "pass": true,
+   "detail": 73
+  },
+  {
+   "id": "A14",
+   "desc": "Occ direction PMR only: 151 (18.83%)",
+   "pass": true,
+   "detail": 151
+  },
+  {
+   "id": "A15",
+   "desc": "Occ direction rate only: 70 (8.73%)",
+   "pass": true,
+   "detail": 70
+  },
+  {
+   "id": "A16",
+   "desc": "Occ direction neither: 508 (63.34%)",
+   "pass": true,
+   "detail": 508
+  },
+  {
+   "id": "A17",
+   "desc": "Ind direction both high: 66 (10.66%)",
+   "pass": true,
+   "detail": 66
+  },
+  {
+   "id": "A18",
+   "desc": "Ind direction PMR only: 99 (15.99%)",
+   "pass": true,
+   "detail": 99
+  },
+  {
+   "id": "A19",
+   "desc": "Ind direction rate only: 72 (11.63%)",
+   "pass": true,
+   "detail": 72
+  },
+  {
+   "id": "A20",
+   "desc": "Ind direction neither: 382 (61.71%)",
+   "pass": true,
+   "detail": 382
+  },
+  {
+   "id": "A21",
+   "desc": "Spearman occupation median 0.255, IQR 0.130–0.506, mean 0.298, min −0.255, max 0.929",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A22",
+   "desc": "Spearman industry median 0.193, IQR 0.043–0.394, mean 0.200, min −0.605, max 0.708",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A23",
+   "desc": "Bootstrap median CIs 0.178–0.383 and 0.101–0.336",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A24",
+   "desc": "Rank correlation counts: negative 6/9, <0.5 27/32, >=0.7 5/1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A25",
+   "desc": "Top-five overlap 1.78 / 2.14; top-ten 5.62 / 6.38",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A26",
+   "desc": "Cluster bootstrap 95% CI 23.46–32.03 (occ) and 23.62–31.57 (ind); 10,000 resamples seed 20261227",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A27",
+   "desc": "Expected overlaps: top-five 1.16 / 1.50; top-ten 4.65 / 6.00",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A28",
+   "desc": "Definition B directions: occ PMR-only 159 vs 63; ind 106 vs 56",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "BB",
+   "desc": "Table 2 definition B occ and ind rows match results_stage2",
+   "pass": true,
+   "detail": [
+    "222 (27.68) (24.70–30.88)",
+    "162 (26.17) (22.86–29.77)"
+   ]
+  },
+  {
+   "id": "BC",
+   "desc": "Table 2 definition C occ and ind rows match results_stage2",
+   "pass": true,
+   "detail": [
+    "321 (40.02) (36.69–43.46)",
+    "277 (44.75) (40.88–48.69)"
+   ]
+  },
+  {
+   "id": "BD",
+   "desc": "Table 2 definition D occ and ind rows match results_stage2",
+   "pass": true,
+   "detail": [
+    "305 (38.03) (34.73–41.44)",
+    "262 (42.33) (38.49–46.25)"
+   ]
+  },
+  {
+   "id": "BE",
+   "desc": "Table 2 definition E occ and ind rows match results_stage2",
+   "pass": true,
+   "detail": [
+    "339 (42.27) (38.90–45.72)",
+    "260 (42.00) (38.18–45.93)"
+   ]
+  },
+  {
+   "id": "BF",
+   "desc": "Definition F industry 172 (27.79%; 24.40–31.44)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B-narr",
+   "desc": "Narrative sensitivity values: B 27.68% and 26.17%; C 40.02% and 44.75%; D/E ranges 38.03–42.27% and 42.00–42.33%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-occ",
+   "desc": "Leaf-only occ: 196 discordant (26.63%; 23.56–29.94)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-ind",
+   "desc": "Leaf-only ind: 151 discordant (26.58%; 23.12–30.37)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R4-occ",
+   "desc": "Rate CI width <50%: 51 of 203 (25.12%; 19.66–31.51)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R4-ind",
+   "desc": "Rate CI width <50%: 64 of 231 (27.71%; 22.33–33.81)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R4-deaths-occ",
+   "desc": "Cause-specific deaths >=50: 33 of 66 (50.0%); 020 8/22, 021 14/22, 040 11/22",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R4-deaths-ind",
+   "desc": "Industry deaths >=50 suicide: 5 of 18 (27.78%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R5",
+   "desc": "Industry matched-18 all-cause reference: 166,316,253; corr 0.775; sign 88.89%; log diff 0.170",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C-R7",
+   "desc": "Aggregate rate equivalence: median 0.3, max 6.1, 36/38 overlap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D1",
+   "desc": "Occ suicide mechanism: rho 0.811, n=22, p=5.0e-6, median abs log diff 0.242, sign 90.91%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D2",
+   "desc": "Ind suicide mechanism: rho 0.775, n=18, p=1.58e-4, 0.164, 83.33%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D3",
+   "desc": "Occ neoplasm mechanism: rho 0.684, p=4.5e-4, 0.265, 72.73%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D4",
+   "desc": "Occ other diseases mechanism: rho 0.596, p=0.003441, 0.298, 72.73%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D5",
+   "desc": "Crude vs published PMR 020: rho 0.559, median |diff| 26.45, range −65.9 to +57.3, Computer 212.9 vs 170.0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D6-1",
+   "desc": "Table 3 row 1 (suicide_occupation / Computer and Mathematical) values match results_stage2",
+   "pass": true,
+   "detail": "| Computer and Mathematical | 170 (162–177) | 2 | 40.4 (21.2–59.6) | 7 | 35.5 (34.2–36.8) |"
+  },
+  {
+   "id": "D6-2",
+   "desc": "Table 3 row 2 (suicide_occupation / Construction and Extraction) values match results_stage2",
+   "pass": true,
+   "detail": "| Construction and Extraction | 115 (112–117) | 11 | 105.3 (87.7–123.0) | 1 | 35.5 (34.2–36.8) |"
+  },
+  {
+   "id": "D6-3",
+   "desc": "Table 3 row 3 (neoplasm_occupation / Legal) values match results_stage2",
+   "pass": true,
+   "detail": "| Legal | 115 (113–118) | 1 | 493.5 (293.8–693.1) | 22 | 965.9 (909.0–1022.8) |"
+  },
+  {
+   "id": "D6-4",
+   "desc": "Table 3 row 4 (other_diseases_occupation / Installation, Maintenance, and Repair) values match results_stage2",
+   "pass": true,
+   "detail": "| Installation, Maintenance, and Repair | 88 (87–90) | 21 | 1951.9 (976.9–2927.0) | 3 | 1023.5 (956.8–1090.2) |"
+  },
+  {
+   "id": "D6-5",
+   "desc": "Table 3 row 5 (colorectal_industry / Real Estate, Rental, and Leasing) values match results_stage2",
+   "pass": true,
+   "detail": "| Real Estate, Rental, and Leasing | 113 (105–122) | 3 | 38.4 (27.7–49.2) | 17 | 76.9 (72.4–81.4) |"
+  },
+  {
+   "id": "D6-6",
+   "desc": "Table 3 row 6 (suicide_industry / Utilities) values match results_stage2",
+   "pass": true,
+   "detail": "| Utilities | 149 (136–162) | 1 | 100.6 (43.0–158.2) | 2 | 35.4 (34.1–36.7) |"
+  },
+  {
+   "id": "D7",
+   "desc": "Table 3 ranks: Computer PMR rank 2 / rate rank 7; Legal PMR rank 1 / rate rank 22; Installation PMR rank 21 / rate rank 3; Real Estate rate rank 17; Utilities rate rank 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D8",
+   "desc": "Closure: 2,368,072; 2,116,628; 251,444; 166,316,260; 257,699,707; 166,316,253; 91,383,454",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D9",
+   "desc": "Suicide closure: occ 38,689; ind 38,356; PMR 39,335; Military 979; Military total 30,238",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D10",
+   "desc": "Cross-year context: 2020–2022 pooled returned PMR rows but no rate rows; 045 PMR empty 2020–2023",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E1",
+   "desc": "NCHS Table 5 parsed: All causes crude 922.9 / age-adjusted 750.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E2",
+   "desc": "NCHS key cause age-adjusted rates: heart 162.1, cancer 141.8, accidents 62.3, CLRD 33.4, Alzheimer 27.7, diabetes 22.4, nephritis 13.1, liver 13.0, COVID-19 11.9, suicide 14.1, influenza 10.9, hypertension 10.1, drug-induced 32.4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E3",
+   "desc": "NOMS top-level 21 cause rates sum to 4,628.8 per 100,000 (recomputed from aggregate CSV)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E4",
+   "desc": "NOMS/NCHS all-cause ratio 6.17; NCHS age-adjusted 750.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E5",
+   "desc": "Crude NOMS 2,368,072 / 166,316,260 -> 1,423.8; ratio to NCHS 922.9 = 1.54",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E6",
+   "desc": "Top-level 21 codes listed in Methods expand to the same 21-code set as E3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-001",
+   "desc": "Table A9 row 001: NOMS 207.1, NCHS 27.7, ratio 7.48",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-004",
+   "desc": "Table A9 row 004: NOMS 47.8, NCHS 13.0, ratio 3.68",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-005",
+   "desc": "Table A9 row 005: NOMS 252.8, NCHS 33.4, ratio 7.57",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-007",
+   "desc": "Table A9 row 007: NOMS 86.7, NCHS 11.9, ratio 7.29",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-008",
+   "desc": "Table A9 row 008: NOMS 138.0, NCHS 22.4, ratio 6.16",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-010",
+   "desc": "Table A9 row 010: NOMS 1040.4, NCHS 162.1, ratio 6.42",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-014",
+   "desc": "Table A9 row 014: NOMS 62.9, NCHS 10.1, ratio 6.23",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-015",
+   "desc": "Table A9 row 015: NOMS 265.4, NCHS 39.0, ratio 6.81",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-019",
+   "desc": "Table A9 row 019: NOMS 70.5, NCHS 10.9, ratio 6.47",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-020",
+   "desc": "Table A9 row 020: NOMS 35.5, NCHS 14.1, ratio 2.52",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-021",
+   "desc": "Table A9 row 021: NOMS 965.9, NCHS 141.8, ratio 6.81",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E7-034",
+   "desc": "Table A9 row 034: NOMS 90.1, NCHS 13.1, ratio 6.88",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E8",
+   "desc": "12 matched cause ratios: min 2.52 (020), max 7.57 (005), median 6.64",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E9",
+   "desc": "10 matched causes in 6.16–7.57; chronic liver 3.68; suicide 2.52",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E10",
+   "desc": "Combined motor vehicle (033) + other accidents (039) = 194.1 vs 62.3, ratio 3.12",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E11",
+   "desc": "Drug overdose 46.1 vs NCHS drug-induced 32.4 -> 1.42 (definitions differ caveat present)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E12",
+   "desc": "log-ratio vs discordance Spearman: occupation -0.303 -> −0.30; industry -0.157 -> −0.16 (n=12)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E13",
+   "desc": "External benchmark JSON matches recomputation on key fields",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E14",
+   "desc": "NCHS HTML SHA-256 recorded in external benchmark JSON and Table A9 note",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E15",
+   "desc": "Table A9 top-level sum row: 4628.8 vs 750.5, ratio 6.17; drug row 46.1 (45.5–46.7) vs 32.4, 1.42",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E16",
+   "desc": "Table A9 crude-rate note: 2,368,072 / 166,316,260 × 100,000 = 1,423.8, 1.54 times 922.9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "T1",
+   "desc": "Every non-year numeric token in the main text traces to stage2 results, cluster bootstrap, external benchmark JSON, Table A9, Appendix, v1 or derived p-value formatting",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "id": "T2",
+   "desc": "Every numeric value in the abstract also appears in the main text",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "id": "T3",
+   "desc": "Abstract contains the four key result numbers 27.56%, 27.63%, 0.255, 0.193, 4,628.8, 750.5, 6.64, 2.52, 7.57",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "desc": "Abstract claim '66 occupation pairs with at least 50 deaths, 33 discordant' matches stage2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "T5",
+   "desc": "No unsupported 'all' or causal language: limitation states descriptive ecological audit",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

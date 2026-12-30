@@ -1,0 +1,7 @@
+== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\对抗自审_en_v2.1_Annals.md（6893 字）==
+
+== 需要人眼核对的口径清单（种子/重复/样本量）==
+  - > 背景：v2 首轮由 DeepSeek `deepseek-v4-pro`、智谱 `zai-org/GLM-5.3`、阿里 `Qwen/Qwen3.6-35B-A3B`、ByteDance `Seed-OSS-36B-Instruct` 四家不同厂商独立对抗，四家一致 No P0 remains，5 条文本 P1 与采信 P2 已转入 v2.1 小修，1 条投稿包流程 P1 归 U5。本记录为 v2.1 修订后的复评，规则为至少 2 
+  - 有效 2 家均 **P0: none** 且 **No P0 remains**，P0 清零。v2 首轮 4 家亦 P0 none，两轮合计 6 家不同厂商（DeepSeek、GLM-5.3、Qwen3.6、Seed、Ling 与超时的 Kimi 不计）无 P0 成立。
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

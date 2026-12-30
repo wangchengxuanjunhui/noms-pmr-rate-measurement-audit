@@ -1,0 +1,122 @@
+[
+ {
+  "cause": "All causes",
+  "crude_all_ages": "922.9",
+  "age_adjusted_2023": "750.5",
+  "n": 14
+ },
+ {
+  "cause": "Diseases of heart (I00–I09,I11,I13,I20–I51)",
+  "crude_all_ages": "203.3",
+  "age_adjusted_2023": "162.1",
+  "n": 14
+ },
+ {
+  "cause": "Malignant neoplasms (C00–C97)",
+  "crude_all_ages": "183.1",
+  "age_adjusted_2023": "141.8",
+  "n": 14
+ },
+ {
+  "cause": "Accidents (unintentional injuries) (V01–X59,Y85–Y86)",
+  "crude_all_ages": "66.5",
+  "age_adjusted_2023": "62.3",
+  "n": 14
+ },
+ {
+  "cause": "Cerebrovascular diseases (I60–I69)",
+  "crude_all_ages": "48.6",
+  "age_adjusted_2023": "39.0",
+  "n": 14
+ },
+ {
+  "cause": "Chronic lower respiratory diseases (J40–J47)",
+  "crude_all_ages": "43.4",
+  "age_adjusted_2023": "33.4",
+  "n": 14
+ },
+ {
+  "cause": "Alzheimer disease (G30)",
+  "crude_all_ages": "34.0",
+  "age_adjusted_2023": "27.7",
+  "n": 14
+ },
+ {
+  "cause": "Diabetes mellitus (E10–E14)",
+  "crude_all_ages": "28.4",
+  "age_adjusted_2023": "22.4",
+  "n": 14
+ },
+ {
+  "cause": "Nephritis, nephrotic syndrome and nephrosis (N00–N07,N17–N19,N25–N27)",
+  "crude_all_ages": "16.5",
+  "age_adjusted_2023": "13.1",
+  "n": 14
+ },
+ {
+  "cause": "Chronic liver disease and cirrhosis (K70,K73–K74)",
+  "crude_all_ages": "15.6",
+  "age_adjusted_2023": "13.0",
+  "n": 14
+ },
+ {
+  "cause": "COVID-19 (U 07.1)††",
+  "crude_all_ages": "14.9",
+  "age_adjusted_2023": "11.9",
+  "n": 14
+ },
+ {
+  "cause": "Intentional self-harm (suicide) (*U03,X60-X84,Y 87.0)",
+  "crude_all_ages": "14.7",
+  "age_adjusted_2023": "14.1",
+  "n": 14
+ },
+ {
+  "cause": "Influenza and pneumonia (J09-J18)",
+  "crude_all_ages": "13.5",
+  "age_adjusted_2023": "10.9",
+  "n": 14
+ },
+ {
+  "cause": "Essential hypertension and hypertensive renal disease (I10,I12,I15)",
+  "crude_all_ages": "12.7",
+  "age_adjusted_2023": "10.1",
+  "n": 14
+ },
+ {
+  "cause": "Septicemia (A40-A41)",
+  "crude_all_ages": "12.5",
+  "age_adjusted_2023": "9.9",
+  "n": 14
+ },
+ {
+  "cause": "Parkinson disease (G20-G21)",
+  "crude_all_ages": "12.0",
+  "age_adjusted_2023": "9.5",
+  "n": 14
+ },
+ {
+  "cause": "Dementia-related causes ¶¶",
+  "crude_all_ages": "85.7",
+  "age_adjusted_2023": "69.8",
+  "n": 14
+ },
+ {
+  "cause": "Drug-induced causes ¶¶",
+  "crude_all_ages": "32.6",
+  "age_adjusted_2023": "32.4",
+  "n": 14
+ },
+ {
+  "cause": "Alcohol-induced causes ¶¶",
+  "crude_all_ages": "14.3",
+  "age_adjusted_2023": "12.6",
+  "n": 14
+ },
+ {
+  "cause": "Injury by firearms ¶¶",
+  "crude_all_ages": "14.0",
+  "age_adjusted_2023": "13.7",
+  "n": 14
+ }
+]

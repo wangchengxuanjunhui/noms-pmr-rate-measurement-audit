@@ -1,0 +1,9 @@
+== 机械检查：论证链自检.md（17302 字）==
+
+== 需要人眼核对的口径清单（种子/重复/样本量）==
+  - | 两指标排序一致性弱，职业层 Spearman 中位 0.255（IQR 0.130 至 0.506），行业层 0.193（0.043 至 0.394），前五重合均值 1.78 与 2.14 | L63，Table 1 L168 至 L173，Table A2，Figure 1 与图注 L205 | 逐死因 22 与 18 组排序，并列取平均秩，bootstrap 10,000 次重抽样 seed 20261227 | 与随机期望比较
+  - | 全因死亡负担与分歧方向相关，隐含因子对数与全因死亡比对数 Spearman 相关 0.811、0.775、0.684、0.596，粗 PMR 与发布年龄调整 PMR 相关 0.559，中位绝对差 26.45 点 | L71，Table A5，Figure 3B 至 3D 与图注 L209，结果 JSON | 020 职业层 n=22、020 行业层 n=18、021 与 040 职业层 n=22，计数表全因死亡与 CPS 人口 | 
+  - | 外部基准：NOMS 21 个顶层死因率合计 4,628.8/10 万为 NCHS 2023 全因年龄调整率 750.5 的 6.17 倍，12 个匹配死因比值 2.52 至 7.57（中位 6.64），粗率比值 1.54 | L75，Supplementary Table A9，external_benchmark_nchs_2023.json，NCHS Table 5 HTML SHA-256 17e7c38f… | NCHS D
+  - - 参数与指标依据：定义 A 至 F、Wilson 95% CI、Spearman 相关、bootstrap 10,000 次重抽样 seed 20261227、cause-cluster bootstrap 10,000 次重抽样 37 个死因、相对宽度 (upper − lower)/estimate、期望重合 k²/n，均见 L37 至 L41。
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

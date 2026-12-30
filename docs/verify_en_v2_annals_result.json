@@ -1,0 +1,18 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v2_Annals.md",
+ "sha256": "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1",
+ "bytes": 37264,
+ "lines": 213,
+ "abstract_words_with_headings": 195,
+ "body_words": 2926,
+ "section_words": {
+  "Introduction": 401,
+  "Methods": 866,
+  "Results": 996,
+  "Discussion": 591,
+  "Conclusions": 72
+ },
+ "n_references": 27,
+ "annals_self_cites": 5,
+ "assertions_passed": 123
+}

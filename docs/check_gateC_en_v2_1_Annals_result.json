@@ -1,0 +1,589 @@
+{
+ "checks_total": 97,
+ "checks_failed": 0,
+ "status": "PASS",
+ "checks": [
+  {
+   "id": "H:Manuscript_en_v2.1_Annals.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "c5cfb55529fe3312 37777"
+  },
+  {
+   "id": "H:Supplementary_Table_A9_Annals_v2.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "cfd433a360717670 2998"
+  },
+  {
+   "id": "H:STROBE_checklist_en_v2.1_Annals.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "fff22897abea3696 20681"
+  },
+  {
+   "id": "H:GateA_proof_Manuscript_en_v2.1_Annals.docx",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "338178a19fec7bc6 2878148"
+  },
+  {
+   "id": "H:GateA_proof_Manuscript_en_v2.1_Annals.pdf",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "88f02bbce40d416f 586952"
+  },
+  {
+   "id": "H:数字对账_en_v2.1_Annals_2026-12-30.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "eb524dc4938d9b41 25226"
+  },
+  {
+   "id": "H:门A_逐页目检记录_en_v2.1_Annals_2026-12-30.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "978fa9708aac7184 7751"
+  },
+  {
+   "id": "H:对抗自审_en_v2.1_Annals.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "21c17a81b8828868 11593"
+  },
+  {
+   "id": "H:修订记录_en_v2.1_Annals_2026-12-30.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "fb9566058fc5cc33 6659"
+  },
+  {
+   "id": "H:创新性评估_Annals_v2_20261230.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "62af10a6ac193ccb 10449"
+  },
+  {
+   "id": "H:目标刊推荐_改投_AnnalsOfEpidemiology_20261230.md",
+   "claim": "SHA-256 and bytes match frozen v2.1 value",
+   "status": "PASS",
+   "detail": "c248e12dd976443a 29719"
+  },
+  {
+   "id": "FP:Manuscript_en_v2_Annals.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "4cec157d14aace84 37264"
+  },
+  {
+   "id": "FP:Manuscript_en_v1_JOEM.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "8649d3aef9f58cf2 38265"
+  },
+  {
+   "id": "FP:STROBE_checklist_en_v2_Annals.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "f09f35d418da98c9 19327"
+  },
+  {
+   "id": "FP:数字对账_en_v2_Annals_2026-12-30.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "99c5a98d29f7db91 21302"
+  },
+  {
+   "id": "FP:门A_逐页目检记录_en_v2_Annals_2026-12-30.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "0462856cb7b60736 7427"
+  },
+  {
+   "id": "FP:对抗自审_en_v2_Annals.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "a0f5bd0ab6822bee 11243"
+  },
+  {
+   "id": "FP:GateA_proof_Manuscript_en_v2_Annals.docx",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "8a6774856344b6af 2878055"
+  },
+  {
+   "id": "FP:GateA_proof_Manuscript_en_v2_Annals.pdf",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "6fa6f6681a418759 585928"
+  },
+  {
+   "id": "FP:创新性评估.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "a655bdc1c68f6875 23836"
+  },
+  {
+   "id": "FP:Appendix_en_v2_JOH.md",
+   "claim": "prior frozen version unchanged",
+   "status": "PASS",
+   "detail": "f63fd829f1346052 32440"
+  },
+  {
+   "id": "GT:manuscript",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": " observations; Wilson 95% CIs are descripti\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:tableA9",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "pplementary_Table_A9_Annals_v2.md（2951 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:strobe",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "binomial intervals across available pairs; \n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:gateA_docx",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": " observations; Wilson 95% CIs are descripti\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:numbers",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "4×10−3，0.298，72.73%），四个 p 值仅改格式为三位有效数字科学计数，\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:gateA_record",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "目检记录_en_v2.1_Annals_2026-12-30.md（4968 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:gateB_record",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "5.3、Qwen3.6、Seed、Ling 与超时的 Kimi 不计）无 P0 成立。\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:revision_record",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "nce percentage.` 与 `compute_cluster_bootstr\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:innovation",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "亡测量审计\\创新性评估_Annals_v2_20261230.md（5299 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:journal_rec",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "AnnalsOfEpidemiology_20261230.md（18768 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:argument_chain",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "r − lower)/estimate、期望重合 k²/n，均见 L37 至 L41。\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "GT:ai_record",
+   "claim": "gate_text FAIL 0 / WARN 0 and deliverable",
+   "status": "PASS",
+   "detail": "rap 10,000 次（seed 20261227）、全因构成检验 | 阶段 2 独\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）\n"
+  },
+  {
+   "id": "WG:manuscript",
+   "claim": "writing-gate PASS / AI rate 39.0 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:tableA9",
+   "claim": "writing-gate PASS / AI rate 10.9 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:strobe",
+   "claim": "writing-gate PASS_WITH_WARN / AI rate 59.2 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:gateA_docx",
+   "claim": "writing-gate PASS / AI rate 34.4 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:numbers",
+   "claim": "writing-gate PASS / AI rate 54.3 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:gateA_record",
+   "claim": "writing-gate PASS / AI rate 58.3 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:gateB_record",
+   "claim": "writing-gate PASS / AI rate 55.5 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:revision_record",
+   "claim": "writing-gate PASS / AI rate 58.2 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG:journal_rec",
+   "claim": "writing-gate PASS_WITH_WARN / AI rate 56.4 low / AI 腔 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WG-int:innovation",
+   "claim": "internal working record: writing-gate FAIL only for process_residue (1 block(s), file-purpose exempt)",
+   "status": "PASS",
+   "detail": "process_residue count=1"
+  },
+  {
+   "id": "WG-int:argument_chain",
+   "claim": "internal working record: writing-gate FAIL only for process_residue (4 block(s), file-purpose exempt)",
+   "status": "PASS",
+   "detail": "process_residue count=4"
+  },
+  {
+   "id": "WG-int:ai_record",
+   "claim": "internal working record: writing-gate FAIL only for process_residue (2 block(s), file-purpose exempt)",
+   "status": "PASS",
+   "detail": "process_residue count=2"
+  },
+  {
+   "id": "WC:manuscript",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:tableA9",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:strobe",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:numbers",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:gateA_record",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:gateB_record",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:revision_record",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:innovation",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:journal_rec",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:argument_chain",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "WC:ai_record",
+   "claim": "writing_check pass, 破折号 0 and 分号 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "PQG:log",
+   "claim": "paper_quality_gate PASS 100/100 (innovation 40, academic 30, quality 30)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "PQG:report",
+   "claim": "Quality_gate_report.md PASS 100/100 dated 2026-12-30 19",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S1",
+   "claim": "213 lines, LF chars 37,554, bytes 37,777",
+   "status": "PASS",
+   "detail": "213/37554/37777"
+  },
+  {
+   "id": "S-sec:Abstract",
+   "claim": "Section present once: ## Abstract",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Introduction",
+   "claim": "Section present once: ## Introduction",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Methods",
+   "claim": "Section present once: ## Methods",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Results",
+   "claim": "Section present once: ## Results",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Discussion",
+   "claim": "Section present once: ## Discussion",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Conclusions",
+   "claim": "Section present once: ## Conclusions",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Abbreviations",
+   "claim": "Section present once: ## Abbreviations",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Declarations",
+   "claim": "Section present once: ## Declarations",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:References",
+   "claim": "Section present once: ## References",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Tables",
+   "claim": "Section present once: ## Tables",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Figure_legends",
+   "claim": "Section present once: ## Figure legends",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S-sec:Supplementary_material",
+   "claim": "Section present once: ## Supplementary material",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S13",
+   "claim": "No template placeholders or unfinished markers remain",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S14",
+   "claim": "JOEM-specific sections removed (Learning Outcomes, Clinical Relevance)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S15",
+   "claim": "No JOEM self-citations or JOEM text remain",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S16-Purpose",
+   "claim": "Structured abstract heading present **Purpose:**",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S16-Methods",
+   "claim": "Structured abstract heading present **Methods:**",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S16-Results",
+   "claim": "Structured abstract heading present **Results:**",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S16-Conclusions",
+   "claim": "Structured abstract heading present **Conclusions:**",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S17",
+   "claim": "Abstract <= 200 words: 194 without labels / 198 with labels",
+   "status": "PASS",
+   "detail": "{'without_labels': 194, 'with_labels': 198}"
+  },
+  {
+   "id": "S18",
+   "claim": "Main text 2,997 words <= 3,000; Introduction 406, Methods 881, Results 1,013, Discussion 625, Conclusions 72",
+   "status": "PASS",
+   "detail": "{'Introduction': 406, 'Methods': 881, 'Results': 1013, 'Discussion': 625, 'Conclusions': 72}"
+  },
+  {
+   "id": "S19",
+   "claim": "Body word headroom to 3,000 limit is 3 words",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S20",
+   "claim": "Display items: 3 tables + 3 figures = 6 (Annals limit)",
+   "status": "PASS",
+   "detail": "{'tables': 3, 'figures': 3}"
+  },
+  {
+   "id": "S21",
+   "claim": "27 references numbered 1..27",
+   "status": "PASS",
+   "detail": "27"
+  },
+  {
+   "id": "S22",
+   "claim": "All 27 references cited in body",
+   "status": "PASS",
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]"
+  },
+  {
+   "id": "S23",
+   "claim": "Citation numbers appear in first-use order 1..27",
+   "status": "PASS",
+   "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]"
+  },
+  {
+   "id": "S24",
+   "claim": "5 Annals of Epidemiology self-citations (>= 3 required)",
+   "status": "PASS",
+   "detail": "5"
+  },
+  {
+   "id": "S25",
+   "claim": "NCHS 2023 external source reference present (Kochanek, NVSR 75(8), doi 10.15620/cdc/252471)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S26",
+   "claim": "5 JOEM self-cites removed (Rayhall, Shi Y, Rosenman, Bovio, Heberger absent)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S27",
+   "claim": "Supplementary Tables A1 through A9 all cited in main text",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S28",
+   "claim": "AI disclosure, CRediT, Ethics, Data availability, Funding, Competing interests present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S29",
+   "claim": "Public repository URL present",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S30",
+   "claim": "No causal overclaim phrase 'caused by'",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S31",
+   "claim": "No Chinese characters in manuscript",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "S32",
+   "claim": "Keywords line has 7 keywords",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "N1",
+   "claim": "论证链自检.md records Gate C / writing-gate / paper_quality_gate status",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "N2",
+   "claim": "AI使用记录.md records Gate C / writing-gate / paper_quality_gate row",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "id": "N3",
+   "claim": "verify_new_rule_files_r05_20261230.py 84 assertions passed",
+   "status": "PASS",
+   "detail": "84"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+# -*- coding: utf-8 -*-
+"""Independent verifier for STROBE_checklist_en_v2_Annals.md."""
+import hashlib
+import io
+import json
+import re
+import sys
+
+BASE = r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计"
+STROBE = BASE + r"\STROBE_checklist_en_v2_Annals.md"
+MS = BASE + r"\Manuscript_en_v2_Annals.md"
+APP = BASE + r"\Appendix_en_v2_JOH.md"
+A9 = BASE + r"\Supplementary_Table_A9_Annals_v2.md"
+OUT = r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\_src\round020_noms\retreat_r05\verify_strobe_v2_annals_result.json"
+
+strobe = io.open(STROBE, encoding="utf-8").read()
+ms_raw = open(MS, "rb").read()
+ms_text = ms_raw.replace(b"\r\n", b"\n").decode("utf-8")
+ms_lines = ms_text.splitlines()
+app_text = io.open(APP, encoding="utf-8").read()
+a9_text = io.open(A9, encoding="utf-8").read()
+
+checks = []
+
+
+def chk(name, cond, detail=""):
+    checks.append({"id": name, "pass": bool(cond), "detail": detail})
+
+
+chk("ms_sha_frozen", hashlib.sha256(ms_raw).hexdigest() == "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1", "")
+chk("ms_lines_213", len(ms_lines) == 213, str(len(ms_lines)))
+
+ITEM_ORDER = ["1a", "1b", "2", "3", "4", "5", "6a", "6b", "7", "8", "9", "10", "11",
+              "12a", "12b", "12c", "12d", "12e", "13a", "13b", "13c", "14a", "14b",
+              "14c", "15", "16a", "16b", "16c", "17", "18", "19", "20", "21", "22"]
+rows = []
+for line in strobe.splitlines():
+    m = re.match(r"^\|\s*([0-9]+[a-e]?)\s*\|", line)
+    if m and m.group(1) in ITEM_ORDER:
+        parts = [p.strip() for p in line.strip().strip("|").split("|")]
+        if len(parts) >= 5:
+            rows.append(parts)
+chk("row_count_34", len(rows) == 34, str(len(rows)))
+chk("item_order", [r[0] for r in rows] == ITEM_ORDER, "")
+statuses = {r[0]: r[3] for r in rows}
+rep = [k for k, v in statuses.items() if v == "Reported"]
+part = [k for k, v in statuses.items() if v == "Partial"]
+pend = [k for k, v in statuses.items() if v == "Pending"]
+na = [k for k, v in statuses.items() if v == "N/A"]
+chk("reported_30", len(rep) == 30, str(len(rep)))
+chk("partial_1_21", part == ["21"], str(part))
+chk("pending_0", len(pend) == 0, str(pend))
+chk("na_3", na == ["6b", "14c", "16c"], str(na))
+chk("coverage_text", "30/31 = 96.8%" in strobe and "30 are Reported (88.2%)" in strobe, "")
+
+# anchors in range
+bad = []
+for r in rows:
+    if r[2] == "—":
+        continue
+    for m in re.finditer(r"L(\d+)(?:\s*[–\-]\s*L?(\d+))?", r[2]):
+        lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else lo
+        if lo < 1 or hi > len(ms_lines) or lo > hi:
+            bad.append((r[0], m.group(0)))
+chk("anchors_in_range", not bad, str(bad))
+
+# keyword evidence
+KW = {
+    "1a": "cross-sectional measurement audit", "1b": "27.56", "2": "Few studies compare",
+    "3": "how often PMRs and age-adjusted rates disagree", "4": "290", "5": "27 December 2026",
+    "6a": "42 cause categories", "7": "Wilson", "8": "Definition B", "9": "prespecified",
+    "10": "802 occupation pairs", "11": "10,000 resamples", "12a": "Python 3.14", "12b": "34 leaf",
+    "12c": "Availability gaps", "12d": "not cluster-adjusted", "12e": "27.68", "13a": "290",
+    "13b": "045", "13c": "Supplementary Table A1", "14a": "Table 1", "14b": "empty",
+    "15": "Table 1", "16a": "95% CI", "16b": "42 cause categories", "17": "prespecified",
+    "18": "roughly in one in four", "19": "descriptive ecological audit",
+    "20": "not evidence that one metric is correct", "21": "should not be read", "22": "no specific grant",
+}
+# fix keyword for 18 to the exact manuscript wording
+KW["18"] = "roughly one in four"
+missing = []
+for r in rows:
+    if r[2] == "—":
+        continue
+    idxs = []
+    for m in re.finditer(r"L(\d+)(?:\s*[–\-]\s*L?(\d+))?", r[2]):
+        lo = int(m.group(1)); hi = int(m.group(2)) if m.group(2) else lo
+        idxs.extend(range(lo, min(hi, len(ms_lines)) + 1))
+    hay = "\n".join(ms_lines[i - 1] for i in sorted(set(idxs)))
+    if KW[r[0]].lower() not in hay.lower():
+        missing.append((r[0], KW[r[0]]))
+chk("keyword_evidence", not missing, str(missing))
+
+# header counts
+chk("header_lines_bytes", "213 lines, 37,264 bytes" in strobe, "")
+chk("header_sha", "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1" in strobe, "")
+chk("header_abstract", "191 words, 195 with headings" in strobe, "")
+chk("header_words", "2,926 words" in strobe, "")
+chk("header_refs_27", "27 Vancouver references" in strobe, "")
+chk("header_tables_figs", "3 tables; 3 figure legends" in strobe, "")
+chk("strobe_ref25", "reference 25" in strobe, "")
+
+# supplementary tokens present
+for i in range(1, 9):
+    chk(f"appendix_A{i}", f"Table A{i}" in app_text, "")
+chk("a9_file", "Supplementary Table A9" in a9_text, "")
+for tok in ["Supplementary Table A1", "Supplementary Table A9"]:
+    chk(f"ms_cites_{tok}", tok in ms_text, "")
+
+# no residue
+badres = [b for b in ["Chengxuan", "Weihua", "cumt", "ORCID", "Xuzhou", "wangchengxuanjunhui", "16263597",
+                       "JOEM", "AJIM", "Manuscript_en_v1", "Manuscript_en_v2_JOH"] if b in strobe]
+chk("no_residue", not badres, str(badres))
+chk("no_forbidden_punct", "；" not in strobe and "——" not in strobe, "")
+
+# manuscript unchanged after build
+chk("ms_sha_unchanged", hashlib.sha256(ms_raw).hexdigest() == "4cec157d14aace8431df5e17bca8b437bcd8c67b19a18f64ffbc0db3cfe352c1", "")
+
+failed = [c for c in checks if not c["pass"]]
+res = {
+    "file": STROBE,
+    "sha256": hashlib.sha256(io.open(STROBE, "rb").read()).hexdigest(),
+    "checks_total": len(checks),
+    "checks_failed": len(failed),
+    "passed": len(failed) == 0,
+    "checks": checks,
+}
+io.open(OUT, "w", encoding="utf-8", newline="\n").write(json.dumps(res, ensure_ascii=False, indent=1))
+print(f"checks={len(checks)} failed={len(failed)} passed={len(failed)==0}")
+for c in failed:
+    print("FAIL", c["id"], c["detail"])
+sys.exit(0 if not failed else 1)

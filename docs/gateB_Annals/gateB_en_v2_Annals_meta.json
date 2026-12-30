@@ -1,0 +1,135 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 312.9,
+  "requested_at": "2026-12-30T18:28:47",
+  "usage": {
+   "prompt_tokens": 17503,
+   "completion_tokens": 18465,
+   "total_tokens": 35968,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 16431,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 17503
+  },
+  "error": null,
+  "text_chars": 8095,
+  "text_file": "gateB_en_v2_Annals_deepseek_text.txt",
+  "text_bytes": 8148,
+  "text_sha256": "0dde4544f060dc02bbe94d027a73be97a56070341667676afa2bf8d4731d7015",
+  "prompt_file": "gateB_en_v2_Annals_prompt_deepseek.txt",
+  "prompt_bytes": 63981,
+  "prompt_sha256": "9214d720b62ff7c9c2875b75a290f73c1a95d205bc1d4592d3e8b8aa3891dc2e",
+  "raw_file": "gateB_en_v2_Annals_deepseek_raw.json",
+  "raw_bytes": 8927,
+  "raw_sha256": "68a60ee575f34c40589fc6b05ca67db65c894ae58d46d986cad5d23809794b37",
+  "text_lines": 91
+ },
+ "glmsf": {
+  "provider": "siliconflow",
+  "model": "zai-org/GLM-5.3",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 288.3,
+  "requested_at": "2026-12-30T18:28:47",
+  "usage": {
+   "prompt_tokens": 18304,
+   "completion_tokens": 27599,
+   "total_tokens": 45903,
+   "completion_tokens_details": {
+    "reasoning_tokens": 24240
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 18304
+  },
+  "error": null,
+  "text_chars": 10337,
+  "text_file": "gateB_en_v2_Annals_glmsf_text.txt",
+  "text_bytes": 10591,
+  "text_sha256": "31c497bdf793d5947bba01062062fd1520933a03ceafdfc3bbe48e67b60de60e",
+  "prompt_file": "gateB_en_v2_Annals_prompt_glmsf.txt",
+  "prompt_bytes": 64057,
+  "prompt_sha256": "fd6d7e510e1ad57486ea826592c02828cbb4f65f27cbbe22258abf2ee2a68ef9",
+  "raw_file": "gateB_en_v2_Annals_glmsf_raw.json",
+  "raw_bytes": 11369,
+  "raw_sha256": "2e6551d7dd481976b8099434938cf14d5e1bc49d8ba81f5ab3cde8cc8e575619",
+  "text_lines": 68
+ },
+ "qwen": {
+  "provider": "siliconflow",
+  "model": "Qwen/Qwen3.6-35B-A3B",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 73.8,
+  "requested_at": "2026-12-30T18:28:47",
+  "usage": {
+   "prompt_tokens": 21246,
+   "completion_tokens": 5597,
+   "total_tokens": 26843,
+   "completion_tokens_details": {
+    "reasoning_tokens": 3775
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 21246
+  },
+  "error": null,
+  "text_chars": 6102,
+  "text_file": "gateB_en_v2_Annals_qwen_text.txt",
+  "text_bytes": 6129,
+  "text_sha256": "2af869b88152e189736206acc6971d8282deca313707ddb7cda95ac96336d893",
+  "prompt_file": "gateB_en_v2_Annals_prompt_qwen.txt",
+  "prompt_bytes": 64206,
+  "prompt_sha256": "2e7df2fcd1cb263e1cb94358c8c8a56c5a8c958fe36e91f6d267012458f10a23",
+  "raw_file": "gateB_en_v2_Annals_qwen_raw.json",
+  "raw_bytes": 6859,
+  "raw_sha256": "143bac4f55d2393cb41c2ca656640a5066d7586efbbdeb18287a3f653b267e91",
+  "text_lines": 49
+ },
+ "seed": {
+  "provider": "siliconflow",
+  "model": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 103.3,
+  "requested_at": "2026-12-30T18:28:48",
+  "usage": {
+   "prompt_tokens": 21295,
+   "completion_tokens": 3673,
+   "total_tokens": 24968,
+   "completion_tokens_details": {
+    "reasoning_tokens": 2012
+   },
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 21295
+  },
+  "error": null,
+  "text_chars": 5349,
+  "text_file": "gateB_en_v2_Annals_seed_text.txt",
+  "text_bytes": 5414,
+  "text_sha256": "d106a3fb2671aad0d54be6230fd77546930c08e94961036308538855f31afe2d",
+  "prompt_file": "gateB_en_v2_Annals_prompt_seed.txt",
+  "prompt_bytes": 64236,
+  "prompt_sha256": "329c4bca3cf2ce495e243df1471fe58a70f8207e09aba1a8747e9b1ffd8b4327",
+  "raw_file": "gateB_en_v2_Annals_seed_raw.json",
+  "raw_bytes": 6179,
+  "raw_sha256": "51aa7b2f48f43fc3213720ce224b10fe7c27d318d7b863c83db5bd4647a4a6b0",
+  "text_lines": 55
+ }
+}

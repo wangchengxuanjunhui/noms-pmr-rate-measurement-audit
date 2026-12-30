@@ -1,0 +1,87 @@
+{
+ "deepseek": {
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 121.7,
+  "requested_at": "2026-12-30T18:53:57",
+  "usage": {
+   "prompt_tokens": 18460,
+   "completion_tokens": 7620,
+   "total_tokens": 26080,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "completion_tokens_details": {
+    "reasoning_tokens": 5586,
+    "safety_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 18460
+  },
+  "error": null,
+  "text_chars": 7843,
+  "text_file": "gateB_en_v2.1_Annals_deepseek_text.txt",
+  "text_bytes": 7952,
+  "text_sha256": "2e8b730f0290578f739ad9c3a9d42a0e7adbb7397e519293e6dbfb39af170ab1",
+  "prompt_file": "gateB_en_v2.1_Annals_prompt_deepseek.txt",
+  "prompt_bytes": 66516,
+  "prompt_sha256": "71431e68640459f8671dfa3105e52d2920fc837ce04d977be41e34f336d8938a",
+  "raw_file": "gateB_en_v2.1_Annals_deepseek_raw.json",
+  "raw_bytes": 8719,
+  "raw_sha256": "ae7997a7b5e2ed38d8689f8531a88f5188d4a18fb946cdabe2e392c85971afb4",
+  "text_lines": 79
+ },
+ "kimi": {
+  "provider": "siliconflow",
+  "model": "Pro/moonshotai/Kimi-K2.6",
+  "ok": false,
+  "finish": null,
+  "elapsed_sec": 2400.2,
+  "requested_at": "2026-12-30T18:53:57",
+  "usage": null,
+  "error": "TimeoutError('The read operation timed out')",
+  "text_chars": 0,
+  "text_file": "gateB_en_v2.1_Annals_kimi_text.txt",
+  "text_bytes": 0,
+  "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prompt_file": "gateB_en_v2.1_Annals_prompt_kimi.txt",
+  "prompt_bytes": 67084,
+  "prompt_sha256": "338a659daa54e2e6be90d7e3432f42bb74d1c42a84703692eadf72eab6b59cc8",
+  "raw_file": "gateB_en_v2.1_Annals_kimi_raw.json",
+  "raw_bytes": 379,
+  "raw_sha256": "492f409f5be5a9cbcd6546f8bab4fd8c759c142882a7cb9e221814a61f7528b5",
+  "text_lines": 0
+ },
+ "ling": {
+  "provider": "siliconflow",
+  "model": "inclusionAI/Ling-flash-2.0",
+  "ok": true,
+  "finish": "stop",
+  "elapsed_sec": 48.5,
+  "requested_at": "2026-12-30T18:53:57",
+  "usage": {
+   "prompt_tokens": 22404,
+   "completion_tokens": 2319,
+   "total_tokens": 24723,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   },
+   "prompt_cache_hit_tokens": 0,
+   "prompt_cache_miss_tokens": 22404
+  },
+  "error": null,
+  "text_chars": 6209,
+  "text_file": "gateB_en_v2.1_Annals_ling_text.txt",
+  "text_bytes": 6266,
+  "text_sha256": "7093464970c686fc9169c2df6fd29f89fc0c315607adeb63d38132ab075c36af",
+  "prompt_file": "gateB_en_v2.1_Annals_prompt_ling.txt",
+  "prompt_bytes": 66733,
+  "prompt_sha256": "1b8e2da762f7c571833e01108a2d0e0b56f55ca7443d3f305730b45570a93836",
+  "raw_file": "gateB_en_v2.1_Annals_ling_raw.json",
+  "raw_bytes": 6993,
+  "raw_sha256": "9f056e9195c39df532efc9a1e6282dd478ec22beca9a2f800f4b8c969a067904",
+  "text_lines": 79
+ }
+}

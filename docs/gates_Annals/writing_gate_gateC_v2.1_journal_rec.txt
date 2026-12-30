@@ -1,0 +1,131 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\目标刊推荐_改投_AnnalsOfEpidemiology_20261230.md
+- 字数: 18768（段 29）
+- AI 率: 56.4（low）
+- 防御性命中: 5    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— 存在 5 处警告项，需逐条判断后改写
+
+## 警告项（逐条判断，能删就删）
+- L51  [limitation_marker] 局限性表述：局限
+- L54  [limitation_marker] 局限性表述：Limitation
+- L58  [limitation_marker] 局限性表述：Limitation
+- L67  [limitation_marker] 局限性表述：Limitation
+- L101  [limitation_marker] 局限性表述：Limitation
+
+## 提示项
+- L4  超长句：退稿原话：After an internal review, we have d…
+- L29  超长句：原文列明 Assessments of local and state publ…
+- L30  超长句：录用后约 8 周上线（官网 2026-12-30 直读） | Research …
+- L45  超长句：原文引句七（公开与二手数据政策）：To be considered, manus…
+- L50  超长句：方法学论文须在投稿信说明符合 Protocol Paper 标准 | 横断面测量…
+- L58  超长句：现稿基线（2026-12-30 核验）：Manuscript_en_v1_JOE…
+- L67  超长句：新增 Abbreviations 清单、CRediT、Ethics、Data a…
+- L110  超长句：首决 12 天，外审后决定 66 天，投稿到录用 110 天（官网 2026-1…
+- …另 1 处提示项（见 --json 完整列表）
+
+## 被密度门控压掉的项（不报，供知情）
+- 局限性表述：5 次，—/千字 — 局限性跨 4 段分散，建议集中到方法1处+结论1处
+- 过渡词密度：1 次，0.05/千字 — 未达密度门控
+
+## 段落 AI 率
+- P1 [GREEN] 10.0（36 字）
+- P2 [GREEN] 25.5（120 字）
+- P3 [GREEN] 17.5（668 字）
+- P4 [GREEN] 11.0（187 字）
+- P5 [GREEN] 19.0（248 字）
+- P6 [GREEN] 5.3（16 字）
+- P7 [GREEN] 30.5（119 字）
+- P8 [GREEN] 16.0（181 字）
+- P9 [GREEN] 12.5（111 字）
+- P10 [GREEN] 21.0（88 字）
+- P11 [GREEN] 10.0（33 字）
+- P12 [GREEN] 23.0（105 字）
+- P13 [GREEN] 10.6（28 字）
+- P14 [GREEN] 18.0（36 字）
+- P15 [GREEN] 23.0（62 字）
+- P16 [GREEN] 12.5（68 字）
+- P17 [GREEN] 7.5（95 字）
+- P18 [GREEN] 8.5（246 字）
+- P19 [GREEN] 10.7（35 字）
+- P20 [GREEN] 11.0（61 字）
+- P21 [GREEN] 7.5（976 字）
+- P22 [GREEN] 19.0（842 字）
+- P23 [GREEN] 3.5（429 字）
+- P24 [GREEN] 3.5（492 字）
+- P25 [GREEN] 9.5（398 字）
+- P26 [GREEN] 6.0（287 字）
+- P27 [GREEN] 7.5（155 字）
+- P28 [GREEN] 49.7（52 字）
+- P29 [GREEN] 19.0（97 字）
+- P30 [GREEN] 20.0（198 字）
+- P31 [GREEN] 23.0（97 字）
+- P32 [GREEN] 23.0（85 字）
+- P33 [GREEN] 23.0（66 字）
+- P34 [GREEN] 23.0（50 字）
+- P35 [GREEN] 36.0（320 字）
+- P36 [GREEN] 11.0（51 字）
+- P37 [GREEN] 14.5（330 字）
+- P38 [GREEN] 7.5（258 字）
+- P39 [GREEN] 14.5（376 字）
+- P40 [GREEN] 22.5（263 字）
+- P41 [GREEN] 21.5（155 字）
+- P42 [GREEN] 17.5（278 字）
+- P43 [GREEN] 10.0（41 字）
+- P44 [GREEN] 19.0（357 字）
+- P45 [GREEN] 16.0（91 字）
+- P46 [GREEN] 31.8（214 字）
+- P47 [GREEN] 25.5（169 字）
+- P48 [GREEN] 13.3（101 字）
+- P49 [GREEN] 11.0（205 字）
+- P50 [GREEN] 25.5（219 字）
+- P51 [GREEN] 27.3（425 字）
+- P52 [GREEN] 17.6（119 字）
+- P53 [GREEN] 17.5（135 字）
+- P54 [GREEN] 16.0（181 字）
+- P55 [GREEN] 16.0（124 字）
+- P56 [GREEN] 28.2（145 字）
+- P57 [GREEN] 29.7（109 字）
+- P58 [GREEN] 22.0（73 字）
+- P59 [GREEN] 49.7（68 字）
+- P60 [GREEN] 15.8（387 字）
+- P61 [GREEN] 15.0（251 字）
+- P62 [GREEN] 19.0（356 字）
+- P63 [GREEN] 6.0（219 字）
+- P64 [GREEN] 17.5（169 字）
+- P65 [GREEN] 5.7（17 字）
+- P66 [GREEN] 49.7（40 字）
+- P67 [GREEN] 19.5（90 字）
+- P68 [GREEN] 32.8（128 字）
+- P69 [GREEN] 9.0（94 字）
+- P70 [GREEN] 12.5（133 字）
+- P71 [GREEN] 10.0（54 字）
+- P72 [GREEN] 21.1（367 字）
+- P73 [GREEN] 11.0（57 字）
+- P74 [GREEN] 8.0（305 字）
+- P75 [GREEN] 8.0（262 字）
+- P76 [GREEN] 8.0（400 字）
+- P77 [GREEN] 8.0（339 字）
+- P78 [GREEN] 8.0（264 字）
+- P79 [GREEN] 5.7（362 字）
+- P80 [GREEN] 5.3（16 字）
+- P81 [GREEN] 12.5（52 字）
+- P82 [GREEN] 8.6（427 字）
+- P83 [GREEN] 32.8（403 字）
+- P84 [GREEN] 9.5（250 字）
+- P85 [GREEN] 16.2（364 字）
+- P86 [GREEN] 10.7（36 字）
+- P87 [GREEN] 9.0（292 字）
+- P88 [GREEN] 16.5（156 字）
+- P89 [GREEN] 17.5（81 字）
+- P90 [GREEN] 13.5（189 字）
+- P91 [GREEN] 5.0（15 字）
+- P92 [GREEN] 23.0（69 字）
+- P93 [GREEN] 25.5（143 字）
+- P94 [GREEN] 23.0（67 字）
+- P95 [GREEN] 16.0（55 字）
+- P96 [GREEN] 10.7（33 字）
+
+
+============================================================
+

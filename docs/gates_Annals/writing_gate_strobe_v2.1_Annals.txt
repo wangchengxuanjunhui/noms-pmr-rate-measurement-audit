@@ -1,0 +1,89 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\STROBE_checklist_en_v2.1_Annals.md
+- 字数: 20579（段 13）
+- AI 率: 59.2（low）
+- 防御性命中: 6    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— 存在 6 处警告项，需逐条判断后改写
+
+## 警告项（逐条判断，能删就删）
+- L21  [limitation_marker] 局限性表述：Limitation
+- L39  [limitation_marker] 局限性表述：Limitation
+- L51  [limitation_marker] 局限性表述：Limitation
+- L59  [limitation_marker] 局限性表述：limitation
+- L60  [limitation_marker] 局限性表述：limitation
+- L74  [limitation_marker] 局限性表述：Limitation
+
+## 提示项
+- L74  超长句：This checklist corresponds to the Annals…
+
+## 被密度门控压掉的项（不报，供知情）
+- 对冲词密度：3 次，0.15/千字 — 未达密度门控（单次/低频不处理）
+- 局限性表述：6 次，—/千字 — 局限性跨 3 段分散，建议集中到方法1处+结论1处
+
+## 段落 AI 率
+- P1 [GREEN] 49.7（49 字）
+- P2 [GREEN] 19.0（545 字）
+- P3 [GREEN] 11.0（333 字）
+- P4 [GREEN] 29.0（272 字）
+- P5 [GREEN] 14.4（580 字）
+- P6 [GREEN] 41.6（22 字）
+- P7 [GREEN] 23.0（54 字）
+- P8 [GREEN] 8.7（26 字）
+- P9 [GREEN] 7.3（22 字）
+- P10 [GREEN] 7.3（22 字）
+- P11 [GREEN] 23.0（41 字）
+- P12 [GREEN] 23.0（40 字）
+- P13 [GREEN] 8.3（25 字）
+- P14 [GREEN] 39.0（202 字）
+- P15 [GREEN] 24.0（192 字）
+- P16 [GREEN] 12.5（487 字）
+- P17 [GREEN] 52.7（31 字）
+- P18 [GREEN] 26.3（67 字）
+- P19 [GREEN] 23.0（64 字）
+- P20 [GREEN] 12.0（375 字）
+- P21 [GREEN] 9.0（656 字）
+- P22 [GREEN] 10.5（541 字）
+- P23 [GREEN] 9.0（518 字）
+- P24 [GREEN] 19.0（437 字）
+- P25 [GREEN] 18.0（431 字）
+- P26 [GREEN] 14.7（540 字）
+- P27 [GREEN] 9.0（236 字）
+- P28 [GREEN] 8.0（536 字）
+- P29 [GREEN] 8.0（551 字）
+- P30 [GREEN] 10.5（524 字）
+- P31 [GREEN] 9.0（245 字）
+- P32 [GREEN] 10.5（578 字）
+- P33 [GREEN] 18.0（546 字）
+- P34 [GREEN] 9.0（390 字）
+- P35 [GREEN] 8.0（477 字）
+- P36 [GREEN] 9.0（448 字）
+- P37 [GREEN] 9.0（547 字）
+- P38 [GREEN] 8.5（384 字）
+- P39 [GREEN] 8.0（382 字）
+- P40 [GREEN] 9.0（235 字）
+- P41 [GREEN] 9.0（426 字）
+- P42 [GREEN] 9.0（445 字）
+- P43 [GREEN] 9.0（212 字）
+- P44 [GREEN] 22.0（418 字）
+- P45 [GREEN] 8.0（415 字）
+- P46 [GREEN] 9.0（365 字）
+- P47 [GREEN] 9.0（309 字）
+- P48 [GREEN] 19.0（445 字）
+- P49 [GREEN] 9.0（308 字）
+- P50 [GREEN] 9.0（616 字）
+- P51 [GREEN] 9.0（552 字）
+- P52 [GREEN] 10.5（540 字）
+- P53 [GREEN] 9.0（412 字）
+- P54 [GREEN] 32.1（17 字）
+- P55 [GREEN] 19.0（456 字）
+- P56 [GREEN] 33.2（330 字）
+- P57 [GREEN] 9.0（432 字）
+- P58 [GREEN] 5.9（271 字）
+- P59 [GREEN] 28.2（111 字）
+- P60 [GREEN] 35.9（19 字）
+- P61 [GREEN] 19.0（718 字）
+
+
+============================================================
+
