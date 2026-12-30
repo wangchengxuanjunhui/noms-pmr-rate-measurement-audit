@@ -1889,12 +1889,12 @@
    "sha256": "21c17a81b8828868ac051e1cade29c273536d3e8b1bbe81573bbb524931e30cf"
   },
   "manuscript/论证链自检.md": {
-   "bytes": 28784,
-   "sha256": "99dc2790e82062f3dd06b1597184b45f6c0bd11c092966cad05dc4ab36c67110"
+   "bytes": 30490,
+   "sha256": "a82bd50d65d13ac8594466e4a0889a345782c4daf1a64c7bff26209bf4692b07"
   },
   "manuscript/AI使用记录.md": {
-   "bytes": 13431,
-   "sha256": "a2caa53886546db0fd6b72c8876486aa28a0e368178e5ba7607a150ea511fe39"
+   "bytes": 14408,
+   "sha256": "c62da9c91bb92c507ac76ed45d2844ee8f0c03cf289d8c24deef9c6b2e3f2788"
   },
   "manuscript/目标刊推荐_改投_AnnalsOfEpidemiology_20261230.md": {
    "bytes": 29719,
@@ -1905,8 +1905,8 @@
    "sha256": "62af10a6ac193ccb587cd26d91b8f66078040170be0184a05c2b319aeae7770b"
   },
   "manuscript/退稿处理记录_R-05_20261230.md": {
-   "bytes": 58255,
-   "sha256": "cd53e094e4df5df24a784955044163e2da642d97de3fdd741d294c0ccd414d7c"
+   "bytes": 62330,
+   "sha256": "d6b00f6716cc24329a4ac7f9ce01ca6d054da00f3ab5be231fc43f95809744dd"
   },
   "manuscript/GateA_proof_Manuscript_en_v2.1_Annals.docx": {
    "bytes": 2878148,
@@ -1974,7 +1974,7 @@
   },
   "docs/verify_new_rule_files_r05_20261230_result.json": {
    "bytes": 1360,
-   "sha256": "3de36e5f01b28381ea301e3dfe3fbe50d3e5dd941d26e0707d48554ab6f3ebfd"
+   "sha256": "93d7bc1fd4080ab7ac61dec2f367036066e93e5ab9c7a16a5c5cf78714449a49"
   },
   "docs/verify_gateB_v2_1_record_r05_result.json": {
    "bytes": 444,
@@ -2057,12 +2057,12 @@
    "sha256": "0372e2c22698a04ef9cfa18c012e0984c12e98cddbc6cd857d9c553fc11f707f"
   },
   "docs/gates_Annals/gate_text_ai_record.txt": {
-   "bytes": 692,
-   "sha256": "02e731119fe2f91d0f052fa441782c4bd95f302d509c5da2e48f1e19d2d68549"
+   "bytes": 764,
+   "sha256": "70bc3860baace6e6c952565ea6d1848bd8c9c76216c3d77c963f078206919117"
   },
   "docs/gates_Annals/gate_text_argument_chain.txt": {
-   "bytes": 1962,
-   "sha256": "cb1a357bb36bff948969d705812f0127c6c088b11df9ffeb12784ce4129c5a07"
+   "bytes": 2034,
+   "sha256": "3aa731e30c9b72b42859615fab2f2141b216faa90dd58954265f2aa5a6406fd3"
   },
   "docs/gates_Annals/gate_text_en_v2.1.txt": {
    "bytes": 804,
@@ -2170,11 +2170,11 @@
   },
   "docs/gates_Annals/writing_check_ai_record.txt": {
    "bytes": 162,
-   "sha256": "beed540ad3d9983a3ee6483451e8fcc9e7a7dc8e342133af6659bdc1aef233fc"
+   "sha256": "f9adcdb7ed2403a825a04b3ff9b8912b75ab4290a3cf318609b178d249d8a897"
   },
   "docs/gates_Annals/writing_check_argument_chain.txt": {
    "bytes": 164,
-   "sha256": "ef8117e638c622703b09b945942d5c961c8458970617c3083de7003abeaccd48"
+   "sha256": "d6a91d98d4742736ca6fb78b254473d4c97dae997e57e0a72dc6fd3df3558712"
   },
   "docs/gates_Annals/writing_check_en_v2.1.txt": {
    "bytes": 164,
@@ -2277,12 +2277,12 @@
    "sha256": "f0815e9f054d0b6ac9e15dd0d4ee3b56ea23a6844f688e5a7e56007a5faa6c2f"
   },
   "docs/gates_Annals/writing_gate_ai_record.txt": {
-   "bytes": 2726,
-   "sha256": "e4905eaac8b42cd2dc88f99985578a61cdd6d1d43bf16bc0f3d8c1e921616e1e"
+   "bytes": 3176,
+   "sha256": "ac73409b314ff9f234bebc39986b521b6875b21be17429524ca1db444dc3ba74"
   },
   "docs/gates_Annals/writing_gate_argument_chain.txt": {
-   "bytes": 5264,
-   "sha256": "a42d42ca24898d6459e4e57c87cd1a62b864a8c3b5a9a9a513159f4ca4448682"
+   "bytes": 5248,
+   "sha256": "3564caeca7d248ca7667147ae80eb7cb63b2bb13b8d4a54b82694825fda9b5ba"
   },
   "docs/gates_Annals/writing_gate_en_v2.1.txt": {
    "bytes": 8804,
@@ -2501,8 +2501,8 @@
    "sha256": "d3aafc5d1113dae591d6ca96a1872360097a2b501cf0b04ad1d5caecec39ee0c"
   },
   "scripts/verify_repo_r05_annals_v2_1.py": {
-   "bytes": 9377,
-   "sha256": "8394694131956c61e728c6d608f38efd587090f7c53779fc9a6e59c8b8d455ba"
+   "bytes": 10485,
+   "sha256": "7c24d37e5911f209cdecd53a339dee6e7ad21d03249690ea77d26fd2e15358ec"
   }
  }
 }

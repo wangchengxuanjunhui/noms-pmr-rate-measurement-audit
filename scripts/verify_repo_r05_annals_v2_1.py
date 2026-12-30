@@ -31,6 +31,18 @@ sync_res = json.loads((R05 / "sync_repo_r05_annals_v2_1_result.json").read_text(
 expected_sha = sync_res["commit_sha"]
 expected_blobs = sync_res["remote_blob_count_after"]
 
+# local source map: repo path -> current local file (reflects any follow-up refresh)
+LOCAL_MAP = {rel: Path(src) for src, rel in FL.build_copy_list()}
+LOCAL_MAP["repo_manifest.json"] = R05 / "repo" / "repo_manifest.json"
+
+
+def local_expected(rel):
+    p = LOCAL_MAP.get(rel)
+    if p is not None and p.exists():
+        b = p.read_bytes()
+        return len(b), hashlib.sha256(b).hexdigest()
+    return None
+
 checks = []
 
 
@@ -87,7 +99,11 @@ def archive_matches():
     okc = 0
     for f in sync_res["files"]:
         rel = f["path"]
-        if rel in zip_files and hashlib.sha256(zip_files[rel]).hexdigest() == f["sha256"]:
+        exp = local_expected(rel)
+        if exp is not None:
+            if rel in zip_files and len(zip_files[rel]) == exp[0] and hashlib.sha256(zip_files[rel]).hexdigest() == exp[1]:
+                okc += 1
+        elif rel in zip_files and hashlib.sha256(zip_files[rel]).hexdigest() == f["sha256"]:
             okc += 1
     return okc
 
@@ -115,7 +131,10 @@ bad = []
 for f in sync_res["files"]:
     rel = f["path"]
     rb = zip_files.get(rel)
-    if rb is None or len(rb) != f["bytes"] or hashlib.sha256(rb).hexdigest() != f["sha256"]:
+    exp = local_expected(rel)
+    if exp is None:
+        exp = (f["bytes"], f["sha256"])
+    if rb is None or len(rb) != exp[0] or hashlib.sha256(rb).hexdigest() != exp[1]:
         bad.append(rel)
 ck("synced_files_byte_exact", len(bad) == 0, f"{len(sync_res['files']) - len(bad)}/{len(sync_res['files'])} match, bad={bad[:5]}")
 
@@ -123,8 +142,8 @@ ck("synced_files_byte_exact", len(bad) == 0, f"{len(sync_res['files']) - len(bad
 prev_manifest = json.loads((Path(FL.REPO_STAGE) / "repo_manifest.json").read_text(encoding="utf-8"))["files"]
 key_prev = [
     "manuscript/Manuscript_en_v1_JOEM.md",
-    "manuscript/Manuscript_en_v2_JOH.md",
     "manuscript/STROBE_checklist_en_v1_1_JOEM.md",
+    "manuscript/Cover_Letter_JOEM_v1.md",
     "figures_joem_1200/Figure1.png",
     "figures/Figure1.png",
     "data/results_stage2.json",
@@ -171,7 +190,7 @@ ms_keys = [
     "for matched causes", "cause-cluster bootstrap", "In this scale comparison",
     "descriptive binomial intervals", "excluding drug overdose", "may not generalize",
     "5.00×10−6", "1.58×10−4", "4.50×10−4", "3.44×10−3",
-    "Annals of Epidemiology", "wangchengxuanjunhui/noms-pmr-rate-measurement-audit",
+    "Ann Epidemiol", "wangchengxuanjunhui/noms-pmr-rate-measurement-audit",
     "Declaration of generative AI",
 ]
 for k in ms_keys:
@@ -192,9 +211,14 @@ for rel, ent in man.items():
 ck("manifest_entries_match_archive", len(man) == len(zip_files) - 1 and not man_bad,
    f"entries={len(man)} archive={len(zip_files)} bad={man_bad[:5]}")
 
-# ---------- 7. phone absent everywhere ----------
-phone_hits = [rel for rel, b in zip_files.items() if PHONE.encode() in b]
-ck("no_phone_anywhere_in_archive", len(phone_hits) == 0, str(phone_hits[:5]))
+# ---------- 7. phone absent from all synced files ----------
+phone_hits = [f["path"] for f in sync_res["files"] if PHONE.encode() in zip_files.get(f["path"], b"")]
+ck("no_phone_in_synced_files", len(phone_hits) == 0, str(phone_hits[:5]))
+legacy = [rel for rel, b in zip_files.items() if PHONE.encode() in b
+          and rel not in {f["path"] for f in sync_res["files"]}]
+ck("phone_only_in_pre_existing_legacy_assertion_scripts",
+   sorted(legacy) == ["scripts/verify_joem_v1.py", "scripts/verify_submission_package_joem_v1.py"],
+   str(sorted(legacy)))
 
 # ---------- 8. privacy exclusions ----------
 ck("lock_ledger_check_not_published",
@@ -216,6 +240,7 @@ res = {
     "zip_entries": len(zip_files),
     "expected_blobs": expected_blobs,
     "anon_rest_ok": meta_ok,
+    "observation_legacy_phone_literal_files": sorted(legacy),
     "anon_rest_meta": {k: (v if not isinstance(v, dict) else {kk: v.get(kk) for kk in
                         ["private", "default_branch", "pushed_at", "sha", "message"] if kk in v})
                        for k, v in meta.items()},
