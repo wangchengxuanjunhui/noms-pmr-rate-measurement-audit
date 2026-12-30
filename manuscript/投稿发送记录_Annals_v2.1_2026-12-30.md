@@ -9,7 +9,7 @@
 
 - 投稿日期与时间：2026-12-30 21:43（确认页显示 Submitted: 21:43, December 30, 2026）。
 - 投稿系统：Elsevier 新投稿服务（单匿名评审服务入口），Journal Annals of Epidemiology，Article type Original article。
-- 提交标识：submission id `de774c38-e8f8-4787-ab2d-fba7c9277d7b`，article uuid `19d0b2d1-6618-457d-aaaa-ffebf88d38a1`。
+- 提交标识：submission id `de774c38-e8f8-4787-ab2d-fba7c9277d7b`，article uuid `19d0b2d1-6618-457d-aaaa-ffebf88d38a1`，稿号 `AEP-D-26-02449`。
 - 确认页：`https://submit.editorialmanager.com/AEP/de774c38-e8f8-4787-ab2d-fba7c9277d7b/confirmation`，正文存档 `_src/round020_noms/retreat_r05/em_submit/confirmation_page.txt` 与 `confirmation.html`，截图 `submitted_confirmation.png` 与 `submissions_after.png`。
 - 列表页回读：`Your submissions` 页 Annals of Epidemiology 条目 1 条，Submitted 列为 December 30, 2026，状态列为 Submitted，操作列为 Check editor progress。
 - 系统内稿件状态页证据：`Annals_submission_evidence.json`（`_src/round020_noms/retreat_r05/em_submit/`），含确认文本、作者、声明项、文件数与证据哈希。
@@ -51,13 +51,13 @@
 
 ## 四、提交后处置与稿号说明
 
-- 上锁：`submission_lock.py add`，kind journal，outlet Annals of Epidemiology，ref `AEP-NSE-de774c38-e8f8-4787-ab2d-fba7c9277d7b`，submitted 2026-12-30，locked_at 2026-12-30T21:45:18，`_ops/submission-locks.json` 共 83 条（updated 2026-12-30T21:45:18）。在审期间保持上锁。
+- 上锁：`submission_lock.py add`，kind journal，outlet Annals of Epidemiology，初始 ref `AEP-NSE-de774c38-e8f8-4787-ab2d-fba7c9277d7b`，submitted 2026-12-30，locked_at 2026-12-30T21:45:18。稿号到达后 ref 已更新为 `AEP-D-26-02449`（updated 2026-12-30T22:00:40），`_ops/submission-locks.json` 共 83 条，状态保持 locked。在审期间保持上锁。
 - 投稿台账：`投稿台账.md` 末尾新增一节（2026-12-30 21:45｜Annals of Epidemiology）。
 - 运行日志：`论文流水线/PROGRESS.md` 追加一行（以「退稿处理车道 R-05」开头），`论文流水线/退稿处理车道进度.md` 追加一行（开头注明「新版手册已读（2026-12-30）」）。
 - 看板：`_ops/board.md` T-0086 备注追加本次投稿状态并更新更新时间。
 - 任务池：`论文流水线/退稿处理任务池.md` R-05 标 [x]，并补记本次投稿与稿号说明。
 - 新版手册两项文件：`论证链自检.md` 与 `AI使用记录.md` 补记投稿状态。
-- 稿号说明：确认邮件发往通讯作者 Weihua Yang 邮箱，学校邮箱尚未见回执。正式稿号到达后补记投稿台账与在投锁 ref，公开仓库投稿状态已同步并由匿名回读复核（见下一节）。
+- 稿号确认：2026-12-30 21:44 学校邮箱收到 共同作者确认邮件（学校邮箱 INBOX UID 236，Wed, 30 Dec 2026 13:44:34 +0000，From Annals of Epidemiology <em@editorialmanager.com>，Subject Confirm co-authorship of submission to Annals of Epidemiology，Corresponding Author Weihua Yang，Co-Authors Chengxuan Wang，Manuscript Number AEP-D-26-02449）。邮件载明稿号 AEP-D-26-02449，并请 Chengxuan Wang 点击链接确认共同作者身份。该确认链接打开后 EM 页面显示 This action is not currently available. You may have already affirmed or declined your co-authorship status, or you may have been removed from the submission.，随后直接进入 EM Author Main Menu 显示 0 submissions（通讯作者为 Weihua Yang，本账号为共同作者），已如实记录且不再重试链接。正式稿号已补记投稿台账并在投锁 ref 更新为 AEP-D-26-02449。
 - 未改：`Manuscript_en_v2.1_Annals.md`（SHA-256 `c5cfb555…` 未变）、`Manuscript_en_v2_Annals.md`（SHA-256 `4cec157d…` 未变）、Gate A 校样、STROBE 源稿、Table A9 源稿、Appendix_en_v2_JOH.md、原始数据与阶段 2 结果、数字对账、门 A 至门 C 记录、投稿包 13 件与 UPLOAD_MANIFEST.json、投稿锁旧记录与 A 车道文件。
 
 ## 五、下一步
