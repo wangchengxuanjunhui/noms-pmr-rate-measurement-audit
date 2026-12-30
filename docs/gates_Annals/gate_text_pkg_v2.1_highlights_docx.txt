@@ -1,0 +1,3 @@
+== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Highlights_Annals_v2.1_2026-12-30.docx（305 字）==
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

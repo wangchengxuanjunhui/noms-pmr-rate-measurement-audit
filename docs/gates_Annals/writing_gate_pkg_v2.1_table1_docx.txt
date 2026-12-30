@@ -1,0 +1,38 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Table1_Annals_v2.1.docx
+- 字数: 1628（段 22）
+- AI 率: 10.7（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L3  超长句：Note. Definition A: PMR lower 95% CI >10…
+
+## 段落 AI 率
+- P1 [GREEN] 13.0（86 字）
+- P2 [GREEN] 8.0（580 字）
+- P3 [GREEN] 23.0（43 字）
+- P4 [GREEN] 9.0（27 字）
+- P5 [GREEN] 23.0（43 字）
+- P6 [GREEN] 23.0（55 字）
+- P7 [GREEN] 23.0（43 字）
+- P8 [GREEN] 23.0（44 字）
+- P9 [GREEN] 23.0（44 字）
+- P10 [GREEN] 23.0（45 字）
+- P11 [GREEN] 23.0（45 字）
+- P12 [GREEN] 23.0（46 字）
+- P13 [GREEN] 23.0（41 字）
+- P14 [GREEN] 23.0（47 字）
+- P15 [GREEN] 23.0（46 字）
+- P16 [GREEN] 23.0（47 字）
+- P17 [GREEN] 23.0（68 字）
+- P18 [GREEN] 18.0（32 字）
+- P19 [GREEN] 23.0（60 字）
+- P20 [GREEN] 23.0（73 字）
+- P21 [GREEN] 18.0（36 字）
+- P22 [GREEN] 18.0（35 字）
+
+
+============================================================
+

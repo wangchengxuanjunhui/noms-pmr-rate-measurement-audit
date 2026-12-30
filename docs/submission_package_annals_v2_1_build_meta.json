@@ -1,0 +1,149 @@
+{
+ "generated": "2026-12-30 20:31:02",
+ "package": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\投稿包_Annals_v2.1",
+ "tables": {
+  "Table 1": {
+   "rows": 20,
+   "cols": 3
+  },
+  "Table 2": {
+   "rows": 7,
+   "cols": 3
+  },
+  "Table 3": {
+   "rows": 7,
+   "cols": 8
+  }
+ },
+ "appendix_tables": 11,
+ "strobe_tables": 2,
+ "files": [
+  {
+   "name": "Manuscript_en_v2.1_Annals.docx",
+   "role": "Main manuscript (single Word file for refereeing; v2.1 text identical to the Gate A proof, tables and figure legends included)",
+   "bytes": 2878241,
+   "sha256": "b78420cbe8ab8b2307dac0860a1ea9c4d0ebc67b323a77b453c9ce2e40aa8f21"
+  },
+  {
+   "name": "Title_Page_Annals_v2.1_2026-12-30.docx",
+   "role": "Title page with authors, affiliations, corresponding author, word counts, CRediT, declarations and data availability",
+   "bytes": 38036,
+   "sha256": "9c09f62457350fc742affaefb093cc8a421a98f5b45d3300767b673154a4a2dd"
+  },
+  {
+   "name": "Cover_Letter_Annals_2026-12-30.docx",
+   "role": "Cover letter to the Editors of Annals of Epidemiology (under one page; includes the public/secondary data policy items i and ii)",
+   "bytes": 37991,
+   "sha256": "a552ae02f44ec3c069317f35e932fc52213b6d2e12cbf35ede03106fc942ad18"
+  },
+  {
+   "name": "Highlights_Annals_v2.1_2026-12-30.docx",
+   "role": "Highlights (4 bullet points, each no more than 85 characters)",
+   "bytes": 36412,
+   "sha256": "d438b8a1a45d8740d436b171008d736a717acf25701e3f96aeafe92880ba5e59"
+  },
+  {
+   "name": "Table1_Annals_v2.1.docx",
+   "role": "Table 1 (editable Word table)",
+   "bytes": 37820,
+   "sha256": "a789697ce5e7e638f9f4e8031a88fe0a5bd832bccdaad2e08ae707a4efb9a6e3"
+  },
+  {
+   "name": "Table2_Annals_v2.1.docx",
+   "role": "Table 2 (editable Word table)",
+   "bytes": 37248,
+   "sha256": "70bf2ad211aa65aec569a4cdc0455ab71d576f33d4dc40487231d946bb417ee9"
+  },
+  {
+   "name": "Table3_Annals_v2.1.docx",
+   "role": "Table 3 (editable Word table)",
+   "bytes": 37786,
+   "sha256": "f381a278f8e8754f3285dd0ca29f0f973ab3f1af905bf3093c8f78d58e2972fc"
+  },
+  {
+   "name": "Figure1.tif",
+   "role": "Figure 1 (TIFF, 1200 dpi source)",
+   "bytes": 3428762,
+   "sha256": "59cb19f24f7ea27c3e1eb287082e42bdd982e4eacedfbbf280e9fbb5420ce465"
+  },
+  {
+   "name": "Figure2.tif",
+   "role": "Figure 2 (TIFF, 1200 dpi source)",
+   "bytes": 3945224,
+   "sha256": "40b18dfa54a11d659f27ac7f34e79257469a6392c3ad8755ddd512665317ec93"
+  },
+  {
+   "name": "Figure3.tif",
+   "role": "Figure 3 (TIFF, 1200 dpi source)",
+   "bytes": 4154678,
+   "sha256": "77dcd9e84961c4292de078441333cade15d824278a29527cd761eedfeb41d673"
+  },
+  {
+   "name": "Supplementary_Appendix_Annals_v2.1_2026-12-30.docx",
+   "role": "Supplementary Appendix: Tables A1-A8 (landscape, editable Word tables)",
+   "bytes": 64794,
+   "sha256": "0d3f2d7bf22d092a1e2d540761fffced01d91df36a6a1f5d1cedf6d825734702"
+  },
+  {
+   "name": "Supplementary_Table_A9_Annals_v2.docx",
+   "role": "Supplementary Table A9: external NCHS 2023 benchmark (editable Word table)",
+   "bytes": 38778,
+   "sha256": "390f67d625a69cd169589b17d00669a32bc4b2a0096a9eb725b2c1d9dcdfa019"
+  },
+  {
+   "name": "STROBE_checklist_en_v2.1_Annals.docx",
+   "role": "Completed STROBE checklist for cross-sectional studies (34 subitems) with manuscript line locations",
+   "bytes": 46862,
+   "sha256": "8e417d9c18373358354782d6e694a180dba6fa0611a4d895ae90e500a1a27165"
+  }
+ ],
+ "manifest_sha256": "8d07ef7e4de0b272a48bebe15b94af42b318a255fdd4435b8f44a62e913dbfe2",
+ "manifest_bytes": 3915,
+ "page_counts": {
+  "Title_Page_Annals_v2.1_2026-12-30.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Title_Page_Annals_v2.1_2026-12-30.pdf",
+   "pages": 1,
+   "words": 461
+  },
+  "Cover_Letter_Annals_2026-12-30.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Cover_Letter_Annals_2026-12-30.pdf",
+   "pages": 1,
+   "words": 525
+  },
+  "Highlights_Annals_v2.1_2026-12-30.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Highlights_Annals_v2.1_2026-12-30.pdf",
+   "pages": 1,
+   "words": 45
+  },
+  "Table1_Annals_v2.1.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Table1_Annals_v2.1.pdf",
+   "pages": 1,
+   "words": 241
+  },
+  "Table2_Annals_v2.1.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Table2_Annals_v2.1.pdf",
+   "pages": 1,
+   "words": 178
+  },
+  "Table3_Annals_v2.1.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Table3_Annals_v2.1.pdf",
+   "pages": 1,
+   "words": 233
+  },
+  "Supplementary_Appendix_Annals_v2.1_2026-12-30.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Supplementary_Appendix_Annals_v2.1_2026-12-30.pdf",
+   "pages": 8,
+   "words": 4458
+  },
+  "Supplementary_Table_A9_Annals_v2.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\Supplementary_Table_A9_Annals_v2.pdf",
+   "pages": 1,
+   "words": 399
+  },
+  "STROBE_checklist_en_v2.1_Annals.docx": {
+   "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round020_noms\\retreat_r05\\logs\\STROBE_checklist_en_v2.1_Annals.pdf",
+   "pages": 4,
+   "words": 2865
+  }
+ }
+}

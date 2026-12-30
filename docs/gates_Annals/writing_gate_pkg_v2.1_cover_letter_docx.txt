@@ -1,0 +1,37 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Cover_Letter_Annals_2026-12-30.docx
+- 字数: 3586（段 17）
+- AI 率: 10.5（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L13  超长句：We submit the above manuscript as an Ori…
+- L15  超长句：The gap and the contribution. Occupation…
+- L17  超长句：(i) Appropriateness of the dataset. The …
+- L19  超长句：(ii) Key intricacies of the data and how…
+- L21  超长句：Under the primary definition, 27.56% of …
+
+## 段落 AI 率
+- P1 [GREEN] 4.0（12 字）
+- P2 [GREEN] 5.3（16 字）
+- P3 [GREEN] 3.7（11 字）
+- P4 [GREEN] 7.3（22 字）
+- P5 [GREEN] 19.0（251 字）
+- P6 [GREEN] 4.3（13 字）
+- P7 [GREEN] 9.0（524 字）
+- P8 [GREEN] 24.7（642 字）
+- P9 [GREEN] 15.7（364 字）
+- P10 [GREEN] 16.8（871 字）
+- P11 [GREEN] 8.0（571 字）
+- P12 [GREEN] 23.0（41 字）
+- P13 [GREEN] 3.3（10 字）
+- P14 [GREEN] 18.0（34 字）
+- P15 [GREEN] 23.0（102 字）
+- P16 [GREEN] 9.3（28 字）
+- P17 [GREEN] 23.0（42 字）
+
+
+============================================================
+

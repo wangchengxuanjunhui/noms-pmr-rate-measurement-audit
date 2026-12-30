@@ -1,0 +1,13 @@
+{
+ "record": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\投稿前检查记录_Annals_v2.1_2026-12-30.md",
+  "bytes": 25432,
+  "sha256": "d34252a20e7d1c150f778beba965bf34bb069a6a8b3579dc95a0e925593b5461",
+  "lines": 141
+ },
+ "checks_total": 102,
+ "passed": 102,
+ "failed": 0,
+ "failures": [],
+ "status": "PASS"
+}

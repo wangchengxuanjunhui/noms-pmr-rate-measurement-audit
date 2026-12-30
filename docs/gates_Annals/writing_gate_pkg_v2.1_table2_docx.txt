@@ -1,0 +1,25 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Table2_Annals_v2.1.docx
+- 字数: 1114（段 9）
+- AI 率: 7.5（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L3  超长句：Note. Values are Wilson 95% CIs for the …
+
+## 段落 AI 率
+- P1 [GREEN] 14.7（65 字）
+- P2 [GREEN] 9.0（343 字）
+- P3 [GREEN] 23.0（88 字）
+- P4 [GREEN] 13.0（112 字）
+- P5 [GREEN] 13.0（106 字）
+- P6 [GREEN] 13.0（97 字）
+- P7 [GREEN] 13.0（100 字）
+- P8 [GREEN] 13.0（100 字）
+- P9 [GREEN] 13.0（87 字）
+
+
+============================================================
+

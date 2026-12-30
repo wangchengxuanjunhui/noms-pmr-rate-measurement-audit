@@ -1,0 +1,43 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Title_Page_Annals_v2.1_2026-12-30.docx
+- 字数: 3701（段 23）
+- AI 率: 11.7（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L9  超长句：Keywords: occupational mortality, propor…
+- L21  超长句：Corresponding author: Weihua Yang, Schoo…
+- L23  超长句：Word count: Main text 2,997 words (Intro…
+- L25  超长句：CRediT authorship contribution statement…
+- L27  超长句：Declaration of generative AI and AI-assi…
+
+## 段落 AI 率
+- P1 [GREEN] 3.3（10 字）
+- P2 [GREEN] 18.0（30 字）
+- P3 [GREEN] 19.0（223 字）
+- P4 [GREEN] 23.0（64 字）
+- P5 [GREEN] 24.0（157 字）
+- P6 [GREEN] 2.3（7 字）
+- P7 [GREEN] 23.0（56 字）
+- P8 [GREEN] 23.0（115 字）
+- P9 [GREEN] 23.0（61 字）
+- P10 [GREEN] 23.0（115 字）
+- P11 [GREEN] 13.0（196 字）
+- P12 [GREEN] 8.0（353 字）
+- P13 [GREEN] 14.7（334 字）
+- P14 [GREEN] 23.8（531 字）
+- P15 [GREEN] 24.0（126 字）
+- P16 [GREEN] 23.0（64 字）
+- P17 [GREEN] 18.4（193 字）
+- P18 [GREEN] 19.0（40 字）
+- P19 [GREEN] 19.0（288 字）
+- P20 [GREEN] 34.6（159 字）
+- P21 [GREEN] 14.0（190 字）
+- P22 [GREEN] 24.0（159 字）
+- P23 [GREEN] 14.4（186 字）
+
+
+============================================================
+

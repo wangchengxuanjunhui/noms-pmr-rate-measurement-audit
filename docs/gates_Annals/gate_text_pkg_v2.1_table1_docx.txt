@@ -1,0 +1,6 @@
+== 机械检查：C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.1\Table1_Annals_v2.1.docx（667 字）==
+
+== 需要人眼核对的口径清单（种子/重复/样本量）==
+  - Note. Definition A: PMR lower 95% CI >100 and rate lower 95% CI > All Occupations (occupation layer) or All Industries (industry layer) point estimate. Percentages are of paired observations; Wilson 95% CIs are descripti
+
+结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

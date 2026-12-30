@@ -1,0 +1,172 @@
+[
+ {
+  "key": "title_page_md",
+  "file": "Title_Page_Annals_v2.1_2026-12-30.md",
+  "bytes": 3782,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 25.6（low）",
+  "hits": "- 防御性命中: 0    AI 腔命中: 0",
+  "writing_check_rc": 0,
+  "writing_check_ok": true,
+  "writing_check_tail": "字数: 3290 | 引号对数: 0 | 破折号: 0 (要求 0) | 分号: 0 (要求 0) | 省略号: 0 (上限 5) | AI腔词: 无 | 结论: 通过"
+ },
+ {
+  "key": "cover_letter_md",
+  "file": "Cover_Letter_Annals_2026-12-30.md",
+  "bytes": 3605,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 21.3（low）",
+  "hits": "- 防御性命中: 0    AI 腔命中: 0",
+  "writing_check_rc": 0,
+  "writing_check_ok": true,
+  "writing_check_tail": "字数: 3065 | 引号对数: 0 | 破折号: 0 (要求 0) | 分号: 0 (要求 0) | 省略号: 0 (上限 5) | AI腔词: 无 | 结论: 通过"
+ },
+ {
+  "key": "highlights_md",
+  "file": "Highlights_Annals_v2.1_2026-12-30.md",
+  "bytes": 309,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 短文本（309 字 < 800），AI 率 13.0 仅供参考不作判定",
+  "ai_rate": "- AI 率: 13.0（low）  短文本，不作判定",
+  "hits": "- 防御性命中: 0    AI 腔命中: 0",
+  "writing_check_rc": 0,
+  "writing_check_ok": true,
+  "writing_check_tail": "字数: 258 | 引号对数: 0 | 破折号: 0 (要求 0) | 分号: 0 (要求 0) | 省略号: 0 (上限 5) | AI腔词: 无 | 结论: 通过"
+ },
+ {
+  "key": "appendix_md",
+  "file": "Supplementary_Appendix_Annals_v2.1_2026-12-30.md",
+  "bytes": 32428,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 55.1（low）",
+  "hits": "- 防御性命中: 0    AI 腔命中: 0",
+  "writing_check_rc": 0,
+  "writing_check_ok": true,
+  "writing_check_tail": "字数: 25383 | 引号对数: 1 | 破折号: 0 (要求 0) | 分号: 0 (要求 0) | 省略号: 0 (上限 5) | AI腔词: 无 | 结论: 通过"
+ },
+ {
+  "key": "package_record_md",
+  "file": "投稿包_Annals_v2.1组装与核验记录_2026-12-30.md",
+  "bytes": 9555,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 52.9（low）",
+  "hits": "- 防御性命中: 0    AI 腔命中: 0",
+  "writing_check_rc": 0,
+  "writing_check_ok": true,
+  "writing_check_tail": "字数: 5443 | 引号对数: 0 | 破折号: 0 (要求 0) | 分号: 0 (要求 0) | 省略号: 0 (上限 5) | AI腔词: 无 | 结论: 通过"
+ },
+ {
+  "key": "manuscript_docx",
+  "file": "Manuscript_en_v2.1_Annals.docx",
+  "bytes": 2878241,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 34.4（low）"
+ },
+ {
+  "key": "title_page_docx",
+  "file": "Title_Page_Annals_v2.1_2026-12-30.docx",
+  "bytes": 38036,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 11.7（low）"
+ },
+ {
+  "key": "cover_letter_docx",
+  "file": "Cover_Letter_Annals_2026-12-30.docx",
+  "bytes": 37991,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 10.5（low）"
+ },
+ {
+  "key": "highlights_docx",
+  "file": "Highlights_Annals_v2.1_2026-12-30.docx",
+  "bytes": 36412,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 短文本（309 字 < 800），AI 率 12.9 仅供参考不作判定",
+  "ai_rate": "- AI 率: 12.9（low）  短文本，不作判定"
+ },
+ {
+  "key": "table1_docx",
+  "file": "Table1_Annals_v2.1.docx",
+  "bytes": 37820,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 10.7（low）"
+ },
+ {
+  "key": "table2_docx",
+  "file": "Table2_Annals_v2.1.docx",
+  "bytes": 37248,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 7.5（low）"
+ },
+ {
+  "key": "table3_docx",
+  "file": "Table3_Annals_v2.1.docx",
+  "bytes": 37786,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 11.1（low）"
+ },
+ {
+  "key": "appendix_docx",
+  "file": "Supplementary_Appendix_Annals_v2.1_2026-12-30.docx",
+  "bytes": 64794,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 54.7（low）"
+ },
+ {
+  "key": "table_a9_docx",
+  "file": "Supplementary_Table_A9_Annals_v2.docx",
+  "bytes": 38778,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS** —— 无阻断项、无警告项",
+  "ai_rate": "- AI 率: 10.5（low）"
+ },
+ {
+  "key": "strobe_docx",
+  "file": "STROBE_checklist_en_v2.1_Annals.docx",
+  "bytes": 46862,
+  "gate_text_rc": 0,
+  "gate_text_verdict": "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+  "writing_gate_rc": 0,
+  "writing_gate_verdict": "- 判定: **PASS_WITH_WARN** —— AI 率 60.8 偏高（警告阈值 60）",
+  "ai_rate": "- AI 率: 60.8（low）"
+ }
+]

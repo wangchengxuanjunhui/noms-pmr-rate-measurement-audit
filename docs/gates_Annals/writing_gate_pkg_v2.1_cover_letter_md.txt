@@ -1,0 +1,34 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\Cover_Letter_Annals_2026-12-30.md
+- 字数: 3601（段 13）
+- AI 率: 21.3（low）
+- 防御性命中: 0    AI 腔命中: 0
+- 判定: **PASS** —— 无阻断项、无警告项
+
+## 提示项
+- L12  超长句：We submit the above manuscript as an Ori…
+- L20  超长句：Under the primary definition, 27.56% of …
+
+## 段落 AI 率
+- P1 [GREEN] 17.1（14 字）
+- P2 [GREEN] 5.3（16 字）
+- P3 [GREEN] 3.7（11 字）
+- P4 [GREEN] 7.3（22 字）
+- P5 [GREEN] 45.7（255 字）
+- P6 [GREEN] 4.3（13 字）
+- P7 [GREEN] 9.0（524 字）
+- P8 [GREEN] 53.8（646 字）
+- P9 [GREEN] 42.3（368 字）
+- P10 [GREEN] 46.4（875 字）
+- P11 [GREEN] 8.0（571 字）
+- P12 [GREEN] 23.0（41 字）
+- P13 [GREEN] 3.3（10 字）
+- P14 [GREEN] 18.0（34 字）
+- P15 [GREEN] 23.0（102 字）
+- P16 [GREEN] 9.3（28 字）
+- P17 [GREEN] 23.0（42 字）
+
+
+============================================================
+

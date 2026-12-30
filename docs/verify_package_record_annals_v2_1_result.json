@@ -1,0 +1,11 @@
+{
+ "checks_total": 64,
+ "passed": 64,
+ "failed": 0,
+ "failures": [],
+ "record": {
+  "bytes": 9555,
+  "lines": 56,
+  "sha256": "6e458816b078230294b22265d978bccbb95877a2cb6932141fa8c9566fecaf31"
+ }
+}
