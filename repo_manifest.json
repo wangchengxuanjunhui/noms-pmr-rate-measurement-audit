@@ -1645,8 +1645,8 @@
    "sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8"
   },
   "README.md": {
-   "bytes": 12148,
-   "sha256": "d4f76436c2ca8ef9581397dcd33f20231f3a36ea8e93ff393ec04d00d7a95018"
+   "bytes": 12607,
+   "sha256": "06f091db8436a3c123043738819952cc090df3b45b00ad5ea19e1c4c5368aca5"
   },
   "scripts/analysis_stage2_noms.py": {
    "bytes": 66522,
@@ -1889,12 +1889,12 @@
    "sha256": "21c17a81b8828868ac051e1cade29c273536d3e8b1bbe81573bbb524931e30cf"
   },
   "manuscript/论证链自检.md": {
-   "bytes": 38332,
-   "sha256": "62f568a00f5ec9a7594951356da365094c0081d72a87473faf5463ac22ee5f86"
+   "bytes": 39105,
+   "sha256": "024fe675f39fbebfda56223f1ad973911f07b54c81472d609d1d4b1933076564"
   },
   "manuscript/AI使用记录.md": {
-   "bytes": 18883,
-   "sha256": "4ece9dd06fcd5a2d3655bb30cdecaf017e1ad82edaf82b8adba62750a615fa9d"
+   "bytes": 19874,
+   "sha256": "980be6bf51ed1b5512558600fd928d0d4a1d92887fd1bd97e9bff813beb75ba4"
   },
   "manuscript/目标刊推荐_改投_AnnalsOfEpidemiology_20261230.md": {
    "bytes": 29719,
@@ -1974,7 +1974,7 @@
   },
   "docs/verify_new_rule_files_r05_20261230_result.json": {
    "bytes": 1360,
-   "sha256": "d8468a1631b07c0c51fed6240559b042dc52e852a0f8ec31eaf5634f354106aa"
+   "sha256": "fffa2154cb69b317ed1acdb4a47f3a1adc948272c924472a1543350e7deb6b01"
   },
   "docs/verify_gateB_v2_1_record_r05_result.json": {
    "bytes": 444,
@@ -2791,6 +2791,14 @@
   "scripts/verify_submission_package_annals_v2_1.py": {
    "bytes": 19637,
    "sha256": "21893c7c93c11370ea32b8fd57744474eeded4d9453ba26c0d66bca12fdad592"
+  },
+  "docs/submission_status_Annals_2026-12-30.md": {
+   "bytes": 2366,
+   "sha256": "f2aa93595e81ca7ca888aadf87278514e05a1a4e57c03efaa48369b411631d5b"
+  },
+  "manuscript/投稿发送记录_Annals_v2.1_2026-12-30.md": {
+   "bytes": 8826,
+   "sha256": "68d34c2495e6a7049dea2ccee4d0f5aca8449887035dc7c71a22483781e60bb9"
   }
  }
 }
