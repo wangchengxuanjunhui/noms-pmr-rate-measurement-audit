@@ -1889,12 +1889,12 @@
    "sha256": "21c17a81b8828868ac051e1cade29c273536d3e8b1bbe81573bbb524931e30cf"
   },
   "manuscript/论证链自检.md": {
-   "bytes": 50073,
-   "sha256": "1c21d45371061b7e8d6d4efcc0abf965debdf971a49c7bea0f9a4c81628d33c0"
+   "bytes": 52071,
+   "sha256": "87e9e941d7baee5e431d81049b47677b996f262c77fccc4ec3c70da007467ea7"
   },
   "manuscript/AI使用记录.md": {
-   "bytes": 25089,
-   "sha256": "9cf2e920a6bc2063013ac103b04e94125a53ffc29d154e7681b2a883a2548a71"
+   "bytes": 26096,
+   "sha256": "fe7a804958e97eedb89b48ae19f983119d07358b7d5c87579df2328898f6a5db"
   },
   "manuscript/目标刊推荐_改投_AnnalsOfEpidemiology_20261230.md": {
    "bytes": 29719,
@@ -1905,8 +1905,8 @@
    "sha256": "62af10a6ac193ccb587cd26d91b8f66078040170be0184a05c2b319aeae7770b"
   },
   "manuscript/退稿处理记录_R-05_20261230.md": {
-   "bytes": 85143,
-   "sha256": "fdfff71f8754c13d257fb43f4985fc3695678f16f387578e2defdde10aaa5906"
+   "bytes": 87910,
+   "sha256": "175e22d69e4d94962133fdc5642ef4eb97fff854c51390f8811656951653a820"
   },
   "manuscript/GateA_proof_Manuscript_en_v2.1_Annals.docx": {
    "bytes": 2878148,
@@ -1974,7 +1974,7 @@
   },
   "docs/verify_new_rule_files_r05_20261230_result.json": {
    "bytes": 1360,
-   "sha256": "90b805bf35bb0d2284b7d0902b3ceb305dba4504e1c48205cb68857838071876"
+   "sha256": "4649ea3d97484ded61a617bd7711a89308865d87964d0b5aaae6bc7b6f683c85"
   },
   "docs/verify_gateB_v2_1_record_r05_result.json": {
    "bytes": 444,
@@ -2797,8 +2797,8 @@
    "sha256": "dc0bdd361f4282d5c1c769680d42b458a1dde1f4db9e4938bcfa1a1d9f11993c"
   },
   "manuscript/投稿发送记录_Annals_v2.1_2026-12-30.md": {
-   "bytes": 9674,
-   "sha256": "5d1363672d6a44883e143ec6de1be44e1f6878ec88f45776c5de836d9299584f"
+   "bytes": 11088,
+   "sha256": "fbe88f58c088ce4ea345dcb811a15cb7fe4e82b47199713a7e4c2756eca4a630"
   },
   "docs/Annals_v2.2_UPLOAD_MANIFEST.json": {
    "bytes": 4000,
