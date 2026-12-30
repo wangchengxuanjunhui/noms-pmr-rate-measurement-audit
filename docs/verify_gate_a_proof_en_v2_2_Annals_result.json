@@ -1,0 +1,154 @@
+{
+  "timestamp": "2026-12-31 06:35:47",
+  "checks_total": 28,
+  "checks_passed": 28,
+  "checks_failed": 0,
+  "docx_sha256": "b034cd2efbb36716664c0bc151e65010b97132f1ed03db844a2081b05f81d38c",
+  "docx_bytes": 2878133,
+  "pdf_sha256": "bd3ce8306a6152a33c47b43dcd2c31550d9a38bd5d39eda7fc5c86be97e02e17",
+  "pdf_bytes": 586789,
+  "source_sha256": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a",
+  "summary": "PASS",
+  "checks": [
+    {
+      "name": "source_sha256_d1754a63",
+      "ok": true,
+      "detail": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a"
+    },
+    {
+      "name": "source_lines_213_bytes_37720",
+      "ok": true,
+      "detail": "(213, 37720)"
+    },
+    {
+      "name": "meta_source_hash_matches",
+      "ok": true,
+      "detail": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a"
+    },
+    {
+      "name": "pdf_pages_22",
+      "ok": true,
+      "detail": "22"
+    },
+    {
+      "name": "pdf_bytes_586789",
+      "ok": true,
+      "detail": "586789"
+    },
+    {
+      "name": "docx_bytes_2878133",
+      "ok": true,
+      "detail": "2878133"
+    },
+    {
+      "name": "meta_docx_hash_matches",
+      "ok": true,
+      "detail": "b034cd2efbb36716664c0bc151e65010b97132f1ed03db844a2081b05f81d38c"
+    },
+    {
+      "name": "meta_pdf_hash_matches",
+      "ok": true,
+      "detail": "bd3ce8306a6152a33c47b43dcd2c31550d9a38bd5d39eda7fc5c86be97e02e17"
+    },
+    {
+      "name": "page_size_a4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_core_author_empty",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "docx_no_tracked_changes_comments",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "footer_once_per_page",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "line_numbers_continuous_2_to_450",
+      "ok": true,
+      "detail": "{'count': 449, 'first': [2, 3, 4, 5], 'last': [447, 448, 449, 450]}"
+    },
+    {
+      "name": "md_tables_3_docx_tables_3",
+      "ok": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "name": "table_cells_match_markdown",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "table_cells_nonempty_137",
+      "ok": true,
+      "detail": "137"
+    },
+    {
+      "name": "table_dims_3x20_3x7_8x7",
+      "ok": true,
+      "detail": "[(3, 20), (3, 7), (8, 7)]"
+    },
+    {
+      "name": "docx_media_count_3",
+      "ok": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "embedded_figure1_matches_source_png",
+      "ok": true,
+      "detail": "2c74fd86bac0368eed107b5630788b8f355c2ffadb985f55668959f4b1deb1ee"
+    },
+    {
+      "name": "embedded_figure2_matches_source_png",
+      "ok": true,
+      "detail": "e4b1573b59dcce0868a18764225724696e39ece1fcc754cf535c0cf26d2fb9d4"
+    },
+    {
+      "name": "embedded_figure3_matches_source_png",
+      "ok": true,
+      "detail": "574a9cbde87088d734fb5281589c64e315b235c841d29a2272863dce44a17d93"
+    },
+    {
+      "name": "figures_one_image_on_pages_19_20_21",
+      "ok": true,
+      "detail": "[(18, 0), (19, 1), (20, 1), (21, 1), (22, 0)]"
+    },
+    {
+      "name": "page_content_anchors_22_pages",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_template_old_journal_and_plural_author_markers",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_cjk_text_in_pdf",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "v22_required_strings_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "credit_single_author_only",
+      "ok": true,
+      "detail": "CRediT authorship contribution statement. Chengxuan Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing – original draft, "
+    },
+    {
+      "name": "source_sha256_unchanged_after",
+      "ok": true,
+      "detail": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a"
+    }
+  ]
+}

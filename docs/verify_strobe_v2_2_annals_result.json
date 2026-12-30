@@ -1,0 +1,371 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v2.2_Annals.md",
+ "sha256": "478c85e5dc6075d5287303eabc7e61c796c5fc70b355d2cb3516a9516c1d56fa",
+ "bytes": 21066,
+ "lines": 76,
+ "checks_total": 72,
+ "checks_failed": 0,
+ "passed": true,
+ "checks": [
+  {
+   "id": "ms_sha_frozen",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_lines_213",
+   "pass": true,
+   "detail": "213"
+  },
+  {
+   "id": "ms_bytes_37720",
+   "pass": true,
+   "detail": "37720"
+  },
+  {
+   "id": "strobe_v2_unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "strobe_v21_unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_v21_unchanged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_v22_no_weihua",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_v22_singular",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v22_auth_**Competing interests.** The",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v22_auth_Chengxuan Wang: Conceptualiz",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v22_auth_During the preparation of th",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v22_auth_the author takes full respon",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v22_auth_**Acknowledgements.** The au",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "strobe_header_v22",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_name_once_history",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "row_count_34",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "id": "item_order",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "reported_31",
+   "pass": true,
+   "detail": "31"
+  },
+  {
+   "id": "partial_0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "pending_0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "na_3",
+   "pass": true,
+   "detail": "['6b', '14c', '16c']"
+  },
+  {
+   "id": "item21_reported",
+   "pass": true,
+   "detail": "Reported"
+  },
+  {
+   "id": "item21_explanation",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "coverage_text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_abstract",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_words",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_refs_27",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "header_tables_figs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "strobe_ref25",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "anchors_in_range",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "keyword_evidence",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "v21_token_for matched causes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_cause-cluster bootstrap",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_196 of 736",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_151 of 568",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_0.93 and 1.05",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_descriptive binomial intervals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_excluding drug overdose",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_In this scale comparison",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_Findings apply to the 2023 NOMS public tables",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_may not generalize",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_p=5.00×10−6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "v21_token_p=3.44×10−3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_analysable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_Kendall",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_summarised",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_colour",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_p=5.0×10−6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_p=4.5×10−4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "cleared_p=0.003441",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "appendix_A8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "a9_file",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A4",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_cites_Supplementary Table A9",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "no_residue",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "id": "no_forbidden_punct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "no_v2_file_name",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "ms_sha_unchanged",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

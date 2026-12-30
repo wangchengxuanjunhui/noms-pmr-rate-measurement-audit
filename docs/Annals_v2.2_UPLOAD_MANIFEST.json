@@ -1,0 +1,95 @@
+{
+  "journal": "Annals of Epidemiology (Elsevier)",
+  "article_type": "Original article",
+  "submission_system": "Elsevier Editorial Manager (new submission; single anonymized review)",
+  "built": "2026-12-31 06:33:33",
+  "companion_manuscript_md": {
+    "name": "Manuscript_en_v2.2_Annals.md",
+    "bytes": 37720,
+    "lines": 213,
+    "sha256": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a"
+  },
+  "gate_a_proof_docx_sha256": "b034cd2efbb36716664c0bc151e65010b97132f1ed03db844a2081b05f81d38c",
+  "files": [
+    {
+      "name": "Manuscript_en_v2.2_Annals.docx",
+      "role": "Main manuscript (single Word file for refereeing; v2.2 text identical to the Gate A proof, tables and figure legends included; sole-author declarations)",
+      "bytes": 2878226,
+      "sha256": "4b8ccabefa13e93a4f3d05354e991ef9ea80e084b9c896198c8b1f1fa4f5da67"
+    },
+    {
+      "name": "Title_Page_Annals_v2.2_2026-12-31.docx",
+      "role": "Title page with sole author and corresponding author, affiliations, word counts, CRediT, declarations and data availability",
+      "bytes": 38079,
+      "sha256": "51e8964de771eb99b93a6dff9899cb03a8c727f73a64991dc546f6913c79439e"
+    },
+    {
+      "name": "Cover_Letter_Annals_v2.2_2026-12-31.docx",
+      "role": "Cover letter to the Editors of Annals of Epidemiology (under one page; includes the public/secondary data policy items i and ii and disclosure of the withdrawn earlier submission)",
+      "bytes": 38071,
+      "sha256": "0f46a8b1922117285cb1e06dc991640b21d3adec16c540aa09b0c8802035a180"
+    },
+    {
+      "name": "Highlights_Annals_v2.2_2026-12-31.docx",
+      "role": "Highlights (4 bullet points, each no more than 85 characters)",
+      "bytes": 36412,
+      "sha256": "6fa04581ba6a87a2f5bcc195fa804b54801d079a66237ae1f05e14118027361b"
+    },
+    {
+      "name": "Table1_Annals_v2.2.docx",
+      "role": "Table 1 (editable Word table)",
+      "bytes": 37820,
+      "sha256": "2bff3354ae2f4491f383f3f08c023f70b52fd5f89c37aeab0dce746275209c5f"
+    },
+    {
+      "name": "Table2_Annals_v2.2.docx",
+      "role": "Table 2 (editable Word table)",
+      "bytes": 37248,
+      "sha256": "9b6885e8342887107bf527f9d70b126100f352bbd3cdc5efd2a98b628f33e04f"
+    },
+    {
+      "name": "Table3_Annals_v2.2.docx",
+      "role": "Table 3 (editable Word table)",
+      "bytes": 37786,
+      "sha256": "93b9b802d3155c871a40755b528a2c3258b6b7bf855625ef17c7d9e97bc85664"
+    },
+    {
+      "name": "Figure1.tif",
+      "role": "Figure 1 (TIFF, 1200 dpi source)",
+      "bytes": 3428762,
+      "sha256": "59cb19f24f7ea27c3e1eb287082e42bdd982e4eacedfbbf280e9fbb5420ce465"
+    },
+    {
+      "name": "Figure2.tif",
+      "role": "Figure 2 (TIFF, 1200 dpi source)",
+      "bytes": 3945224,
+      "sha256": "40b18dfa54a11d659f27ac7f34e79257469a6392c3ad8755ddd512665317ec93"
+    },
+    {
+      "name": "Figure3.tif",
+      "role": "Figure 3 (TIFF, 1200 dpi source)",
+      "bytes": 4154678,
+      "sha256": "77dcd9e84961c4292de078441333cade15d824278a29527cd761eedfeb41d673"
+    },
+    {
+      "name": "Supplementary_Appendix_Annals_v2.2_2026-12-31.docx",
+      "role": "Supplementary Appendix: Tables A1-A8 (landscape, editable Word tables)",
+      "bytes": 64795,
+      "sha256": "11f8fe2d43c09b50a5955c9942d85184fb119e8ce48f430da4a7aa94ce607813"
+    },
+    {
+      "name": "Supplementary_Table_A9_Annals_v2.docx",
+      "role": "Supplementary Table A9: external NCHS 2023 benchmark (editable Word table)",
+      "bytes": 38778,
+      "sha256": "259f558e113ddf168bb9e1057ed9bba702fdc0eabdcceb7471cc2b91be4ed909"
+    },
+    {
+      "name": "STROBE_checklist_en_v2.2_Annals.docx",
+      "role": "Completed STROBE checklist for cross-sectional studies (34 subitems) with manuscript line locations",
+      "bytes": 47032,
+      "sha256": "bc15704a83efd4febd0cce13a2aaea4bfe1d779b17182e050beb8e758f503989"
+    }
+  ],
+  "total_files": 13,
+  "total_bytes": 14782911
+}

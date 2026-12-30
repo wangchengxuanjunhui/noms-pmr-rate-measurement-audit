@@ -1,0 +1,28 @@
+{
+ "generated": "2026-12-31",
+ "appendix": {
+  "source": "Supplementary_Appendix_Annals_v2.1_2026-12-30.md",
+  "source_sha256": "0a22d236c58a55e64a09139cd08c8fb9787a03913b266c6d22dd58ec12208171",
+  "output": "Supplementary_Appendix_Annals_v2.2_2026-12-31.md",
+  "bytes": 32428,
+  "lines": 297,
+  "sha256": "4b4f4ab4b1dd33c24b2bf8387cd61fea822ff41ec13ee15c1bb608198538b0fd",
+  "changed_lines": [
+   {
+    "line": 5,
+    "old": "**Manuscript:** Manuscript_en_v2.1_Annals.md  **Target journal:** Annals of Epidemiology (Original article)  **Date:** 3",
+    "new": "**Manuscript:** Manuscript_en_v2.2_Annals.md  **Target journal:** Annals of Epidemiology (Original article)  **Date:** 3"
+   }
+  ],
+  "replacements": 2
+ },
+ "highlights": {
+  "source": "Highlights_Annals_v2.1_2026-12-30.md",
+  "source_sha256": "31ed2e2d83cbb56132c74ff32b4cfff3cab8a474d8254bb3b15fd926d5519bcd",
+  "output": "Highlights_Annals_v2.2_2026-12-31.md",
+  "bytes": 309,
+  "lines": 6,
+  "sha256": "31ed2e2d83cbb56132c74ff32b4cfff3cab8a474d8254bb3b15fd926d5519bcd",
+  "identical_content": true
+ }
+}

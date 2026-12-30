@@ -1,0 +1,1583 @@
+{
+ "checks_total": 315,
+ "passed": 315,
+ "failed": 0,
+ "failures": [],
+ "checks": [
+  {
+   "check": "source_ms_sha",
+   "pass": true,
+   "detail": "d1754a63ff693455"
+  },
+  {
+   "check": "source_ms_213_lines_37720",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "source_v21_sha_unchanged",
+   "pass": true,
+   "detail": "c5cfb55529fe3312"
+  },
+  {
+   "check": "source_v2_sha_unchanged",
+   "pass": true,
+   "detail": "4cec157d14aace84"
+  },
+  {
+   "check": "source_proof_sha_unchanged",
+   "pass": true,
+   "detail": "b034cd2efbb36716"
+  },
+  {
+   "check": "source_strobe_sha",
+   "pass": true,
+   "detail": "478c85e5dc6075d5"
+  },
+  {
+   "check": "source_table_a9_sha_unchanged",
+   "pass": true,
+   "detail": "cfd433a360717670"
+  },
+  {
+   "check": "source_appendix_v22_sha",
+   "pass": true,
+   "detail": "4b4f4ab4b1dd33c2"
+  },
+  {
+   "check": "source_appendix_v21_sha_unchanged",
+   "pass": true,
+   "detail": "0a22d236c58a55e6"
+  },
+  {
+   "check": "source_appendix_joh_sha_unchanged",
+   "pass": true,
+   "detail": "f63fd829f1346052"
+  },
+  {
+   "check": "source_title_sha",
+   "pass": true,
+   "detail": "379f63024973bdf0"
+  },
+  {
+   "check": "source_cover_sha",
+   "pass": true,
+   "detail": "4bb14be955b9dcb6"
+  },
+  {
+   "check": "source_highlights_sha",
+   "pass": true,
+   "detail": "31ed2e2d83cbb561"
+  },
+  {
+   "check": "appendix_diff_exactly_line5",
+   "pass": true,
+   "detail": "[5]"
+  },
+  {
+   "check": "appendix_header_updated",
+   "pass": true,
+   "detail": "**Manuscript:** Manuscript_en_v2.2_Annals.md  **Target journal:** Annals of Epidemiology (Original article)  **Date:** 31 December 2026"
+  },
+  {
+   "check": "highlights_identical_to_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "manifest_journal",
+   "pass": true,
+   "detail": "Annals of Epidemiology (Elsevier)"
+  },
+  {
+   "check": "manifest_article_type",
+   "pass": true,
+   "detail": "Original article"
+  },
+  {
+   "check": "manifest_total_files_13",
+   "pass": true,
+   "detail": "13"
+  },
+  {
+   "check": "manifest_total_bytes",
+   "pass": true,
+   "detail": "14782911"
+  },
+  {
+   "check": "manifest_companion_ms",
+   "pass": true,
+   "detail": "d1754a63ff693455"
+  },
+  {
+   "check": "manifest_proof_sha",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "package_exact_file_set",
+   "pass": true,
+   "detail": "['Cover_Letter_Annals_v2.2_2026-12-31.docx', 'Figure1.tif', 'Figure2.tif', 'Figure3.tif', 'Highlights_Annals_v2.2_2026-12-31.docx', 'Manuscript_en_v2.2_Annals.docx', 'STROBE_checklist_en_v2.2_Annals.docx', 'Supplementary_Appendix_Annals_v2.2_2026-12-31.docx', 'Supplementary_Table_A9_Annals_v2.docx', 'Table1_Annals_v2.2.docx', 'Table2_Annals_v2.2.docx', 'Table3_Annals_v2.2.docx', 'Title_Page_Annals"
+  },
+  {
+   "check": "file_bytes:Manuscript_en_v2.2_Annals.docx",
+   "pass": true,
+   "detail": "2878226"
+  },
+  {
+   "check": "file_sha:Manuscript_en_v2.2_Annals.docx",
+   "pass": true,
+   "detail": "4b8ccabefa13"
+  },
+  {
+   "check": "file_bytes:Title_Page_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "38079"
+  },
+  {
+   "check": "file_sha:Title_Page_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "51e8964de771"
+  },
+  {
+   "check": "file_bytes:Cover_Letter_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "38071"
+  },
+  {
+   "check": "file_sha:Cover_Letter_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "0f46a8b19221"
+  },
+  {
+   "check": "file_bytes:Highlights_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "36412"
+  },
+  {
+   "check": "file_sha:Highlights_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "6fa04581ba6a"
+  },
+  {
+   "check": "file_bytes:Table1_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "37820"
+  },
+  {
+   "check": "file_sha:Table1_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "2bff3354ae2f"
+  },
+  {
+   "check": "file_bytes:Table2_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "37248"
+  },
+  {
+   "check": "file_sha:Table2_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "9b6885e83428"
+  },
+  {
+   "check": "file_bytes:Table3_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "37786"
+  },
+  {
+   "check": "file_sha:Table3_Annals_v2.2.docx",
+   "pass": true,
+   "detail": "93b9b802d315"
+  },
+  {
+   "check": "file_bytes:Figure1.tif",
+   "pass": true,
+   "detail": "3428762"
+  },
+  {
+   "check": "file_sha:Figure1.tif",
+   "pass": true,
+   "detail": "59cb19f24f7e"
+  },
+  {
+   "check": "file_bytes:Figure2.tif",
+   "pass": true,
+   "detail": "3945224"
+  },
+  {
+   "check": "file_sha:Figure2.tif",
+   "pass": true,
+   "detail": "40b18dfa54a1"
+  },
+  {
+   "check": "file_bytes:Figure3.tif",
+   "pass": true,
+   "detail": "4154678"
+  },
+  {
+   "check": "file_sha:Figure3.tif",
+   "pass": true,
+   "detail": "77dcd9e84961"
+  },
+  {
+   "check": "file_bytes:Supplementary_Appendix_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "64795"
+  },
+  {
+   "check": "file_sha:Supplementary_Appendix_Annals_v2.2_2026-12-31.docx",
+   "pass": true,
+   "detail": "11f8fe2d43c0"
+  },
+  {
+   "check": "file_bytes:Supplementary_Table_A9_Annals_v2.docx",
+   "pass": true,
+   "detail": "38778"
+  },
+  {
+   "check": "file_sha:Supplementary_Table_A9_Annals_v2.docx",
+   "pass": true,
+   "detail": "259f558e113d"
+  },
+  {
+   "check": "file_bytes:STROBE_checklist_en_v2.2_Annals.docx",
+   "pass": true,
+   "detail": "47032"
+  },
+  {
+   "check": "file_sha:STROBE_checklist_en_v2.2_Annals.docx",
+   "pass": true,
+   "detail": "bc15704a83ef"
+  },
+  {
+   "check": "manuscript_docx_sha",
+   "pass": true,
+   "detail": "4b8ccabefa13e93a"
+  },
+  {
+   "check": "ms_zip_same_entries",
+   "pass": true,
+   "detail": "(21, 21)"
+  },
+  {
+   "check": "ms_zip_only_core_changed",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "ms_core_title_clean",
+   "pass": true,
+   "detail": "<?xml version='1.0' encoding='UTF-8' standalone='yes'?>\n<cp:coreProperties xmlns:cp=\"http://schemas.openxmlformats.org/p"
+  },
+  {
+   "check": "ms_core_subject_clean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_core_creator_empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_core_lastmod_empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_paragraph_text_equals_proof",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_tables_equal_proof",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_table_shapes",
+   "pass": true,
+   "detail": "[(20, 3), (7, 3), (7, 8)]"
+  },
+  {
+   "check": "ms_inline_shapes_3",
+   "pass": true,
+   "detail": "3"
+  },
+  {
+   "check": "ms_media_3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_core_props_title",
+   "pass": true,
+   "detail": "Divergence between proportionate mortality ratios and age-ad"
+  },
+  {
+   "check": "ms_core_props_author_empty",
+   "pass": true,
+   "detail": "''"
+  },
+  {
+   "check": "ms_text:27.56%",
+   "pass": true,
+   "detail": "27.56%"
+  },
+  {
+   "check": "ms_text:27.63%",
+   "pass": true,
+   "detail": "27.63%"
+  },
+  {
+   "check": "ms_text:2.52 to 7.57",
+   "pass": true,
+   "detail": "2.52 to 7.57"
+  },
+  {
+   "check": "ms_text:4,628.8",
+   "pass": true,
+   "detail": "4,628.8"
+  },
+  {
+   "check": "ms_text:750.5",
+   "pass": true,
+   "detail": "750.5"
+  },
+  {
+   "check": "ms_text:196 of 736",
+   "pass": true,
+   "detail": "196 of 736"
+  },
+  {
+   "check": "ms_text:151 of 568",
+   "pass": true,
+   "detail": "151 of 568"
+  },
+  {
+   "check": "ms_text:cause-cluster bootstrap",
+   "pass": true,
+   "detail": "cause-cluster bootstrap"
+  },
+  {
+   "check": "ms_text:for matched causes",
+   "pass": true,
+   "detail": "for matched causes"
+  },
+  {
+   "check": "ms_text:may not generalize",
+   "pass": true,
+   "detail": "may not generalize"
+  },
+  {
+   "check": "ms_text:descriptive binomial intervals",
+   "pass": true,
+   "detail": "descriptive binomial intervals"
+  },
+  {
+   "check": "ms_text:Reference",
+   "pass": true,
+   "detail": "Reference"
+  },
+  {
+   "check": "ms_text:Supplementary Table A1",
+   "pass": true,
+   "detail": "Supplementary Table A1"
+  },
+  {
+   "check": "ms_text:Declaration of generative AI",
+   "pass": true,
+   "detail": "Declaration of generative AI"
+  },
+  {
+   "check": "ms_text:https://github.com/wangchengxuanjunhui/noms-pmr-rate-measurement-audit",
+   "pass": true,
+   "detail": "https://github.com/wangchengxuanjunhui/noms-pmr-rate-measurement-audit"
+  },
+  {
+   "check": "ms_sole_author:The author declares no competing interests.",
+   "pass": true,
+   "detail": "The author declares no competing interests."
+  },
+  {
+   "check": "ms_sole_author:Chengxuan Wang: Conceptualization, Data cura",
+   "pass": true,
+   "detail": "Chengxuan Wang: Conceptualization, Data curation, Formal analysis, Inv"
+  },
+  {
+   "check": "ms_sole_author:During the preparation of this work the auth",
+   "pass": true,
+   "detail": "During the preparation of this work the author used DeepSeek models (d"
+  },
+  {
+   "check": "ms_sole_author:the author takes full responsibility for the",
+   "pass": true,
+   "detail": "the author takes full responsibility for the final manuscript."
+  },
+  {
+   "check": "ms_sole_author:The author thanks the National Institute for",
+   "pass": true,
+   "detail": "The author thanks the National Institute for Occupational Safety and H"
+  },
+  {
+   "check": "ms_sole_absent:Weihua Yang",
+   "pass": true,
+   "detail": "Weihua Yang"
+  },
+  {
+   "check": "ms_sole_absent:weihua.yang",
+   "pass": true,
+   "detail": "weihua.yang"
+  },
+  {
+   "check": "ms_sole_absent:ORCID 0000-0002-2849-2786",
+   "pass": true,
+   "detail": "ORCID 0000-0002-2849-2786"
+  },
+  {
+   "check": "ms_sole_absent:The authors declare",
+   "pass": true,
+   "detail": "The authors declare"
+  },
+  {
+   "check": "ms_sole_absent:The authors used",
+   "pass": true,
+   "detail": "The authors used"
+  },
+  {
+   "check": "ms_sole_absent:The authors thank",
+   "pass": true,
+   "detail": "The authors thank"
+  },
+  {
+   "check": "ms_sole_absent:co-author",
+   "pass": true,
+   "detail": "co-author"
+  },
+  {
+   "check": "ms_sole_absent:second author",
+   "pass": true,
+   "detail": "second author"
+  },
+  {
+   "check": "ms_no_gatea_proof_word",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_no_joem_joh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ms_no_old_versions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "title_text:Title Page",
+   "pass": true,
+   "detail": "Title Page"
+  },
+  {
+   "check": "title_text:Original article",
+   "pass": true,
+   "detail": "Original article"
+  },
+  {
+   "check": "title_text:Divergence between proportionate mortality ratio",
+   "pass": true,
+   "detail": "Divergence between proportionate mortality ratios and age-ad"
+  },
+  {
+   "check": "title_text:Chengxuan Wang (sole author and corresponding au",
+   "pass": true,
+   "detail": "Chengxuan Wang (sole author and corresponding author), ORCID"
+  },
+  {
+   "check": "title_text:Corresponding author: Chengxuan Wang",
+   "pass": true,
+   "detail": "Corresponding author: Chengxuan Wang"
+  },
+  {
+   "check": "title_text:16263597@cumt.edu.cn",
+   "pass": true,
+   "detail": "16263597@cumt.edu.cn"
+  },
+  {
+   "check": "title_text:occupational mortality, proportionate mortality ",
+   "pass": true,
+   "detail": "occupational mortality, proportionate mortality ratio"
+  },
+  {
+   "check": "title_text:Main text 2,997 words",
+   "pass": true,
+   "detail": "Main text 2,997 words"
+  },
+  {
+   "check": "title_text:Introduction 406, Methods 881, Results 1,013, Di",
+   "pass": true,
+   "detail": "Introduction 406, Methods 881, Results 1,013, Discussion 625"
+  },
+  {
+   "check": "title_text:Structured abstract 194 words",
+   "pass": true,
+   "detail": "Structured abstract 194 words"
+  },
+  {
+   "check": "title_text:(198 including)",
+   "pass": true,
+   "detail": "(198 including)"
+  },
+  {
+   "check": "title_text:7 keywords",
+   "pass": true,
+   "detail": "7 keywords"
+  },
+  {
+   "check": "title_text:3 tables",
+   "pass": true,
+   "detail": "3 tables"
+  },
+  {
+   "check": "title_text:3 figures",
+   "pass": true,
+   "detail": "3 figures"
+  },
+  {
+   "check": "title_text:27 references",
+   "pass": true,
+   "detail": "27 references"
+  },
+  {
+   "check": "title_text:5 articles published in Annals of Epidemiology",
+   "pass": true,
+   "detail": "5 articles published in Annals of Epidemiology"
+  },
+  {
+   "check": "title_text:CRediT authorship contribution statement",
+   "pass": true,
+   "detail": "CRediT authorship contribution statement"
+  },
+  {
+   "check": "title_text:Chengxuan Wang: Conceptualization, Data curation",
+   "pass": true,
+   "detail": "Chengxuan Wang: Conceptualization, Data curation, Formal ana"
+  },
+  {
+   "check": "title_text:The author declares no competing interests.",
+   "pass": true,
+   "detail": "The author declares no competing interests."
+  },
+  {
+   "check": "title_text:Declaration of generative AI",
+   "pass": true,
+   "detail": "Declaration of generative AI"
+  },
+  {
+   "check": "title_text:Funding:",
+   "pass": true,
+   "detail": "Funding:"
+  },
+  {
+   "check": "title_text:Competing interests:",
+   "pass": true,
+   "detail": "Competing interests:"
+  },
+  {
+   "check": "title_text:Ethics approval and consent to participate",
+   "pass": true,
+   "detail": "Ethics approval and consent to participate"
+  },
+  {
+   "check": "title_text:Consent for publication",
+   "pass": true,
+   "detail": "Consent for publication"
+  },
+  {
+   "check": "title_text:Data availability statement",
+   "pass": true,
+   "detail": "Data availability statement"
+  },
+  {
+   "check": "title_text:https://github.com/wangchengxuanjunhui/noms-pmr-",
+   "pass": true,
+   "detail": "https://github.com/wangchengxuanjunhui/noms-pmr-rate-measure"
+  },
+  {
+   "check": "title_text:STROBE",
+   "pass": true,
+   "detail": "STROBE"
+  },
+  {
+   "check": "title_text:Acknowledgements",
+   "pass": true,
+   "detail": "Acknowledgements"
+  },
+  {
+   "check": "title_text:Supplementary Table A9",
+   "pass": true,
+   "detail": "Supplementary Table A9"
+  },
+  {
+   "check": "title_text:AEP-D-26-02449",
+   "pass": true,
+   "detail": "AEP-D-26-02449"
+  },
+  {
+   "check": "title_text:withdrawn on 31 December 2026 to correct the aut",
+   "pass": true,
+   "detail": "withdrawn on 31 December 2026 to correct the author list"
+  },
+  {
+   "check": "title_sole_absent:Weihua Yang",
+   "pass": true,
+   "detail": "Weihua Yang"
+  },
+  {
+   "check": "title_sole_absent:weihua.yang",
+   "pass": true,
+   "detail": "weihua.yang"
+  },
+  {
+   "check": "title_sole_absent:ORCID 0000-0002-2849-2786",
+   "pass": true,
+   "detail": "ORCID 0000-0002-2849-2786"
+  },
+  {
+   "check": "title_sole_absent:The authors",
+   "pass": true,
+   "detail": "The authors"
+  },
+  {
+   "check": "title_sole_absent:Supervision",
+   "pass": true,
+   "detail": "Supervision"
+  },
+  {
+   "check": "title_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "title_no_joem_joh_hr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "title_author_metadata_empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "title_core_title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cover_text:Cover Letter",
+   "pass": true,
+   "detail": "Cover Letter"
+  },
+  {
+   "check": "cover_text:31 December 2026",
+   "pass": true,
+   "detail": "31 December 2026"
+  },
+  {
+   "check": "cover_text:The Editors",
+   "pass": true,
+   "detail": "The Editors"
+  },
+  {
+   "check": "cover_text:Annals of Epidemiology",
+   "pass": true,
+   "detail": "Annals of Epidemiology"
+  },
+  {
+   "check": "cover_text:Original article submission",
+   "pass": true,
+   "detail": "Original article submission"
+  },
+  {
+   "check": "cover_text:Population based methods to describe health a",
+   "pass": true,
+   "detail": "Population based methods to describe health and disease and "
+  },
+  {
+   "check": "cover_text:Assessments of local and state public health ",
+   "pass": true,
+   "detail": "Assessments of local and state public health data and progra"
+  },
+  {
+   "check": "cover_text:(i) Appropriateness of the dataset",
+   "pass": true,
+   "detail": "(i) Appropriateness of the dataset"
+  },
+  {
+   "check": "cover_text:(ii) Key intricacies of the data and how they",
+   "pass": true,
+   "detail": "(ii) Key intricacies of the data and how they were addressed"
+  },
+  {
+   "check": "cover_text:290 cached query responses",
+   "pass": true,
+   "detail": "290 cached query responses"
+  },
+  {
+   "check": "cover_text:42 cause categories yielded 37 analyzable cau",
+   "pass": true,
+   "detail": "42 cause categories yielded 37 analyzable causes"
+  },
+  {
+   "check": "cover_text:24 PMR groups and 23 rate groups",
+   "pass": true,
+   "detail": "24 PMR groups and 23 rate groups"
+  },
+  {
+   "check": "cover_text:at most 18 matched industry groups",
+   "pass": true,
+   "detail": "at most 18 matched industry groups"
+  },
+  {
+   "check": "cover_text:Current Population Survey workforce denominat",
+   "pass": true,
+   "detail": "Current Population Survey workforce denominator"
+  },
+  {
+   "check": "cover_text:27.56%",
+   "pass": true,
+   "detail": "27.56%"
+  },
+  {
+   "check": "cover_text:27.63%",
+   "pass": true,
+   "detail": "27.63%"
+  },
+  {
+   "check": "cover_text:40.02%",
+   "pass": true,
+   "detail": "40.02%"
+  },
+  {
+   "check": "cover_text:44.75%",
+   "pass": true,
+   "detail": "44.75%"
+  },
+  {
+   "check": "cover_text:0.255 and 0.193",
+   "pass": true,
+   "detail": "0.255 and 0.193"
+  },
+  {
+   "check": "cover_text:2.5 to 7.6",
+   "pass": true,
+   "detail": "2.5 to 7.6"
+  },
+  {
+   "check": "cover_text:five articles published in Annals of Epidemio",
+   "pass": true,
+   "detail": "five articles published in Annals of Epidemiology"
+  },
+  {
+   "check": "cover_text:JOEM-26-12945",
+   "pass": true,
+   "detail": "JOEM-26-12945"
+  },
+  {
+   "check": "cover_text:29 December 2026",
+   "pass": true,
+   "detail": "29 December 2026"
+  },
+  {
+   "check": "cover_text:AEP-D-26-02449",
+   "pass": true,
+   "detail": "AEP-D-26-02449"
+  },
+  {
+   "check": "cover_text:withdrawn on 31 December 2026 to correct the ",
+   "pass": true,
+   "detail": "withdrawn on 31 December 2026 to correct the author list"
+  },
+  {
+   "check": "cover_text:sole author and corresponding author",
+   "pass": true,
+   "detail": "sole author and corresponding author"
+  },
+  {
+   "check": "cover_text:not under consideration elsewhere",
+   "pass": true,
+   "detail": "not under consideration elsewhere"
+  },
+  {
+   "check": "cover_text:16263597@cumt.edu.cn",
+   "pass": true,
+   "detail": "16263597@cumt.edu.cn"
+  },
+  {
+   "check": "cover_sole_absent:Weihua Yang",
+   "pass": true,
+   "detail": "Weihua Yang"
+  },
+  {
+   "check": "cover_sole_absent:weihua.yang",
+   "pass": true,
+   "detail": "weihua.yang"
+  },
+  {
+   "check": "cover_sole_absent:On behalf of",
+   "pass": true,
+   "detail": "On behalf of"
+  },
+  {
+   "check": "cover_sole_absent:Supervision",
+   "pass": true,
+   "detail": "Supervision"
+  },
+  {
+   "check": "cover_no_funding_or_decl",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cover_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "cover_single_page",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "highlights_count_4",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "check": "highlight_1_le_85",
+   "pass": true,
+   "detail": "78: PMRs and age-adjusted rates disagree on high classification for 27.6% of pairs"
+  },
+  {
+   "check": "highlight_2_le_85",
+   "pass": true,
+   "detail": "68: Rank agreement is weak: median Spearman correlations 0.255 and 0.193"
+  },
+  {
+   "check": "highlight_3_le_85",
+   "pass": true,
+   "detail": "67: NOMS rate levels are 2.5 to 7.6 times NCHS rates for matched causes"
+  },
+  {
+   "check": "highlight_4_le_85",
+   "pass": true,
+   "detail": "70: Both metrics, confidence intervals and denominators should be reported"
+  },
+  {
+   "check": "highlights_docx_has:PMRs and age-adjusted rates di",
+   "pass": true,
+   "detail": "PMRs and age-adjusted rates disagree on "
+  },
+  {
+   "check": "highlights_docx_has:Rank agreement is weak: median",
+   "pass": true,
+   "detail": "Rank agreement is weak: median Spearman "
+  },
+  {
+   "check": "highlights_docx_has:NOMS rate levels are 2.5 to 7.",
+   "pass": true,
+   "detail": "NOMS rate levels are 2.5 to 7.6 times NC"
+  },
+  {
+   "check": "highlights_docx_has:Both metrics, confidence inter",
+   "pass": true,
+   "detail": "Both metrics, confidence intervals and d"
+  },
+  {
+   "check": "highlights_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tables_identical_to_v21_md",
+   "pass": true,
+   "detail": "scientific tables unchanged"
+  },
+  {
+   "check": "table1_shape",
+   "pass": true,
+   "detail": "(20, 3)"
+  },
+  {
+   "check": "table1_cells_match_md",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table1_nonempty_cells",
+   "pass": true,
+   "detail": "60"
+  },
+  {
+   "check": "table1_caption",
+   "pass": true,
+   "detail": "Table 1. PMR and age-adjusted rate classifications"
+  },
+  {
+   "check": "table1_note",
+   "pass": true,
+   "detail": "Note. Definition A: PMR lower 95% CI >100 and rate"
+  },
+  {
+   "check": "table1_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table2_shape",
+   "pass": true,
+   "detail": "(7, 3)"
+  },
+  {
+   "check": "table2_cells_match_md",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table2_nonempty_cells",
+   "pass": true,
+   "detail": "21"
+  },
+  {
+   "check": "table2_caption",
+   "pass": true,
+   "detail": "Table 2. Discordance under alternative classificat"
+  },
+  {
+   "check": "table2_note",
+   "pass": true,
+   "detail": "Note. Values are Wilson 95% CIs for the percentage"
+  },
+  {
+   "check": "table2_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table3_shape",
+   "pass": true,
+   "detail": "(7, 8)"
+  },
+  {
+   "check": "table3_cells_match_md",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table3_nonempty_cells",
+   "pass": true,
+   "detail": "56"
+  },
+  {
+   "check": "table3_caption",
+   "pass": true,
+   "detail": "Table 3. Illustrative cause-group pairs with disco"
+  },
+  {
+   "check": "table3_note",
+   "pass": true,
+   "detail": "Note. Ranks refer to the ordering within that laye"
+  },
+  {
+   "check": "table3_no_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "tables_nonempty_cells_137",
+   "pass": true,
+   "detail": "137"
+  },
+  {
+   "check": "table1_docx_cells_equal_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table2_docx_cells_equal_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table3_docx_cells_equal_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure1_hash_equals_source",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure1_format_tiff",
+   "pass": true,
+   "detail": "TIFF"
+  },
+  {
+   "check": "figure1_dims",
+   "pass": true,
+   "detail": "(8728, 3935)"
+  },
+  {
+   "check": "figure1_dpi_1200",
+   "pass": true,
+   "detail": "(1200, 1200)"
+  },
+  {
+   "check": "figure2_hash_equals_source",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure2_format_tiff",
+   "pass": true,
+   "detail": "TIFF"
+  },
+  {
+   "check": "figure2_dims",
+   "pass": true,
+   "detail": "(8586, 6671)"
+  },
+  {
+   "check": "figure2_dpi_1200",
+   "pass": true,
+   "detail": "(1200, 1200)"
+  },
+  {
+   "check": "figure3_hash_equals_source",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure3_format_tiff",
+   "pass": true,
+   "detail": "TIFF"
+  },
+  {
+   "check": "figure3_dims",
+   "pass": true,
+   "detail": "(9196, 6652)"
+  },
+  {
+   "check": "figure3_dpi_1200",
+   "pass": true,
+   "detail": "(1200, 1200)"
+  },
+  {
+   "check": "appendix_md_297_lines",
+   "pass": true,
+   "detail": "297"
+  },
+  {
+   "check": "appendix_md_header",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_md_no_v21_pointer",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_md_no:JOH",
+   "pass": true,
+   "detail": "JOH"
+  },
+  {
+   "check": "appendix_md_no:Journal of Occupational Health",
+   "pass": true,
+   "detail": "Journal of Occupational Health"
+  },
+  {
+   "check": "appendix_md_no:Manuscript_en_v2_JOH",
+   "pass": true,
+   "detail": "Manuscript_en_v2_JOH"
+  },
+  {
+   "check": "appendix_md_no:analysable",
+   "pass": true,
+   "detail": "analysable"
+  },
+  {
+   "check": "appendix_md_no:Analysable",
+   "pass": true,
+   "detail": "Analysable"
+  },
+  {
+   "check": "appendix_md_table_A1",
+   "pass": true,
+   "detail": "A1"
+  },
+  {
+   "check": "appendix_md_table_A2",
+   "pass": true,
+   "detail": "A2"
+  },
+  {
+   "check": "appendix_md_table_A3",
+   "pass": true,
+   "detail": "A3"
+  },
+  {
+   "check": "appendix_md_table_A4",
+   "pass": true,
+   "detail": "A4"
+  },
+  {
+   "check": "appendix_md_table_A5",
+   "pass": true,
+   "detail": "A5"
+  },
+  {
+   "check": "appendix_md_table_A6",
+   "pass": true,
+   "detail": "A6"
+  },
+  {
+   "check": "appendix_md_table_A7",
+   "pass": true,
+   "detail": "A7"
+  },
+  {
+   "check": "appendix_md_table_A8",
+   "pass": true,
+   "detail": "A8"
+  },
+  {
+   "check": "appendix_docx_11_tables",
+   "pass": true,
+   "detail": "[(43, 8), (38, 14), (12, 8), (13, 6), (5, 8), (23, 10), (12, 3), (11, 7), (3, 3), (31, 9), (39, 6)]"
+  },
+  {
+   "check": "appendix_docx_header",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_docx_no:JOH",
+   "pass": true,
+   "detail": "JOH"
+  },
+  {
+   "check": "appendix_docx_no:Journal of Occupational Health",
+   "pass": true,
+   "detail": "Journal of Occupational Health"
+  },
+  {
+   "check": "appendix_docx_no:Manuscript_en_v2_JOH",
+   "pass": true,
+   "detail": "Manuscript_en_v2_JOH"
+  },
+  {
+   "check": "appendix_docx_no:analysable",
+   "pass": true,
+   "detail": "analysable"
+  },
+  {
+   "check": "appendix_docx_no:Analysable",
+   "pass": true,
+   "detail": "Analysable"
+  },
+  {
+   "check": "appendix_docx_no:JOEM",
+   "pass": true,
+   "detail": "JOEM"
+  },
+  {
+   "check": "appendix_docx_no:<telephone-omitted>",
+   "pass": true,
+   "detail": "<telephone-omitted>"
+  },
+  {
+   "check": "appendix_docx_no:v2.1",
+   "pass": true,
+   "detail": "v2.1"
+  },
+  {
+   "check": "appendix_docx_no:30 December 2026",
+   "pass": true,
+   "detail": "30 December 2026"
+  },
+  {
+   "check": "appendix_docx_no_cjk",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_docx_no_internal_path",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_docx_no_md_residue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_docx_tables_equal_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "appendix_docx_author_empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_a9_one_table",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "check": "table_a9_shape_16x5",
+   "pass": true,
+   "detail": "(16, 5)"
+  },
+  {
+   "check": "table_a9_text:Supplementary Table A9",
+   "pass": true,
+   "detail": "Supplementary Table A9"
+  },
+  {
+   "check": "table_a9_text:4628.8",
+   "pass": true,
+   "detail": "4628.8"
+  },
+  {
+   "check": "table_a9_text:750.5",
+   "pass": true,
+   "detail": "750.5"
+  },
+  {
+   "check": "table_a9_text:6.17",
+   "pass": true,
+   "detail": "6.17"
+  },
+  {
+   "check": "table_a9_text:7.57",
+   "pass": true,
+   "detail": "7.57"
+  },
+  {
+   "check": "table_a9_text:2.52",
+   "pass": true,
+   "detail": "2.52"
+  },
+  {
+   "check": "table_a9_text:17e7c38f",
+   "pass": true,
+   "detail": "17e7c38f"
+  },
+  {
+   "check": "table_a9_text:NOMS/NCHS ratio",
+   "pass": true,
+   "detail": "NOMS/NCHS ratio"
+  },
+  {
+   "check": "table_a9_text:Note.",
+   "pass": true,
+   "detail": "Note."
+  },
+  {
+   "check": "table_a9_no_joh_joem_phone",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_a9_cells_match_md",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_a9_cells_equal_v21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "strobe_two_tables",
+   "pass": true,
+   "detail": "[(7, 3), (35, 5)]"
+  },
+  {
+   "check": "strobe_text:STROBE checklist",
+   "pass": true,
+   "detail": "STROBE checklist"
+  },
+  {
+   "check": "strobe_text:31/31 = 100.0%",
+   "pass": true,
+   "detail": "31/31 = 100.0%"
+  },
+  {
+   "check": "strobe_text:Reported",
+   "pass": true,
+   "detail": "Reported"
+  },
+  {
+   "check": "strobe_text:Applicable subitems total",
+   "pass": true,
+   "detail": "Applicable subitems total"
+  },
+  {
+   "check": "strobe_text:31",
+   "pass": true,
+   "detail": "31"
+  },
+  {
+   "check": "strobe_text:34",
+   "pass": true,
+   "detail": "34"
+  },
+  {
+   "check": "strobe_text:Not applicable",
+   "pass": true,
+   "detail": "Not applicable"
+  },
+  {
+   "check": "strobe_text:Item 21",
+   "pass": true,
+   "detail": "Item 21"
+  },
+  {
+   "check": "strobe_text:Manuscript_en_v2.2_Annals.md",
+   "pass": true,
+   "detail": "Manuscript_en_v2.2_Annals.md"
+  },
+  {
+   "check": "strobe_text:v2.2",
+   "pass": true,
+   "detail": "v2.2"
+  },
+  {
+   "check": "strobe_no_identity:Chengxuan",
+   "pass": true,
+   "detail": "Chengxuan"
+  },
+  {
+   "check": "strobe_no_identity:Weihua",
+   "pass": true,
+   "detail": "Weihua"
+  },
+  {
+   "check": "strobe_no_identity:cumt",
+   "pass": true,
+   "detail": "cumt"
+  },
+  {
+   "check": "strobe_no_identity:ORCID",
+   "pass": true,
+   "detail": "ORCID"
+  },
+  {
+   "check": "strobe_no_identity:Xuzhou",
+   "pass": true,
+   "detail": "Xuzhou"
+  },
+  {
+   "check": "strobe_no_identity:wangchengxuanjunhui",
+   "pass": true,
+   "detail": "wangchengxuanjunhui"
+  },
+  {
+   "check": "strobe_no_identity:16263597",
+   "pass": true,
+   "detail": "16263597"
+  },
+  {
+   "check": "strobe_no_identity:<telephone-omitted>",
+   "pass": true,
+   "detail": "<telephone-omitted>"
+  },
+  {
+   "check": "strobe_no_joh",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "strobe_author_empty",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_ms_22",
+   "pass": true,
+   "detail": "22"
+  },
+  {
+   "check": "page_title_1",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "check": "page_cover_1",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "check": "page_highlights_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_table1_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_table2_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_table3_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_appendix_8",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "check": "page_a9_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page_strobe_4",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "check": "build_tables_counts",
+   "pass": true,
+   "detail": "{'Table 1': {'rows': 20, 'cols': 3}, 'Table 2': {'rows': 7, 'cols': 3}, 'Table 3': {'rows': 7, 'cols': 8}}"
+  },
+  {
+   "check": "build_appendix_11_strobe_2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "build_manifest_sha",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "build_manifest_bytes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "proof_line_numbers_2_450",
+   "pass": true,
+   "detail": "(2, 450, 449)"
+  },
+  {
+   "check": "proof_tables_3_cells_137",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "proof_no_weihua",
+   "pass": true,
+   "detail": "(29, 29)"
+  },
+  {
+   "check": "proof_text_checks_all_pass",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "proof_pages_22",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_fullwidth_semi:title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_cn_dash:title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_phone:title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_fullwidth_semi:cover",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_cn_dash:cover",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_phone:cover",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_fullwidth_semi:highlights",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_cn_dash:highlights",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_phone:highlights",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_fullwidth_semi:appendix",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_cn_dash:appendix",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_phone:appendix",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_old_author:title",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "md_no_old_author:cover",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

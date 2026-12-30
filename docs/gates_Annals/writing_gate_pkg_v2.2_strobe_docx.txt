@@ -1,0 +1,98 @@
+# Writing Gate 报告
+
+- 文件: C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线\阶段3-B-职业死亡测量审计\投稿包_Annals_v2.2\STROBE_checklist_en_v2.2_Annals.docx
+- 字数: 20770（段 62）
+- AI 率: 60.8（low）
+- 防御性命中: 6    AI 腔命中: 0
+- 判定: **PASS_WITH_WARN** —— AI 率 60.8 偏高（警告阈值 60）
+
+## 警告项（逐条判断，能删就删）
+- L17  [limitation_marker] 局限性表述：Limitation
+- L39  [limitation_marker] 局限性表述：Limitation
+- L77  [limitation_marker] 局限性表述：Limitation
+- L101  [limitation_marker] 局限性表述：Limitation
+- L117  [limitation_marker] 局限性表述：limitation
+- L119  [limitation_marker] 局限性表述：limitation
+
+## 提示项
+- L3  超长句：Date: 2026-12-31 ｜ Target journal: Annal…
+- L5  超长句：Basis: STROBE Statement (von Elm E, Altm…
+- L7  超长句：Status: Reported = documented in the man…
+- L9  超长句：Study design mapping: cross-sectional me…
+- L17  超长句：• No subitem is Partial or Pending in th…
+- L25  超长句：• Structural counts were recomputed by b…
+- L27  超长句：• Every line anchor in the mapping above…
+- L29  超长句：• The v2.1 revision tokens are asserted …
+- …另 33 处提示项（见 --json 完整列表）
+
+## 被密度门控压掉的项（不报，供知情）
+- 对冲词密度：3 次，0.14/千字 — 未达密度门控（单次/低频不处理）
+- 局限性表述：6 次，—/千字 — 局限性跨 6 段分散，建议集中到方法1处+结论1处
+
+## 段落 AI 率
+- P1 [GREEN] 23.0（47 字）
+- P2 [GREEN] 19.0（541 字）
+- P3 [GREEN] 11.0（331 字）
+- P4 [GREEN] 30.5（270 字）
+- P5 [GREEN] 15.0（578 字）
+- P6 [GREEN] 6.4（19 字）
+- P7 [GREEN] 39.0（202 字）
+- P8 [GREEN] 24.0（192 字）
+- P9 [GREEN] 12.5（487 字）
+- P10 [GREEN] 0.0（28 字）
+- P11 [GREEN] 26.3（65 字）
+- P12 [GREEN] 4.7（14 字）
+- P13 [GREEN] 19.0（454 字）
+- P14 [GREEN] 33.2（326 字）
+- P15 [GREEN] 9.0（432 字）
+- P16 [GREEN] 1.5（320 字）
+- P17 [GREEN] 28.2（111 字）
+- P18 [GREEN] 20.2（311 字）
+- P19 [GREEN] 5.4（16 字）
+- P20 [GREEN] 20.5（738 字）
+- P21 [GREEN] 23.0（50 字）
+- P22 [GREEN] 7.3（22 字）
+- P23 [GREEN] 6.0（18 字）
+- P24 [GREEN] 6.0（18 字）
+- P25 [GREEN] 18.0（37 字）
+- P26 [GREEN] 18.0（36 字）
+- P27 [GREEN] 7.0（21 字）
+- P28 [GREEN] 49.7（60 字）
+- P29 [GREEN] 12.0（371 字）
+- P30 [GREEN] 22.3（652 字）
+- P31 [GREEN] 11.3（537 字）
+- P32 [GREEN] 9.0（514 字）
+- P33 [GREEN] 19.0（433 字）
+- P34 [GREEN] 18.0（427 字）
+- P35 [GREEN] 16.2（536 字）
+- P36 [GREEN] 22.8（232 字）
+- P37 [GREEN] 8.0（532 字）
+- P38 [GREEN] 8.0（547 字）
+- P39 [GREEN] 11.0（520 字）
+- P40 [GREEN] 9.0（241 字）
+- P41 [GREEN] 10.5（574 字）
+- P42 [GREEN] 18.0（542 字）
+- P43 [GREEN] 9.0（386 字）
+- P44 [GREEN] 9.0（473 字）
+- P45 [GREEN] 38.1（444 字）
+- P46 [GREEN] 33.6（543 字）
+- P47 [GREEN] 8.7（380 字）
+- P48 [GREEN] 8.0（378 字）
+- P49 [GREEN] 37.5（231 字）
+- P50 [GREEN] 19.0（422 字）
+- P51 [GREEN] 9.0（441 字）
+- P52 [GREEN] 34.8（208 字）
+- P53 [GREEN] 22.0（414 字）
+- P54 [GREEN] 8.0（411 字）
+- P55 [GREEN] 19.0（361 字）
+- P56 [GREEN] 26.8（305 字）
+- P57 [GREEN] 29.0（441 字）
+- P58 [GREEN] 19.0（304 字）
+- P59 [GREEN] 15.2（612 字）
+- P60 [GREEN] 9.0（548 字）
+- P61 [GREEN] 10.5（536 字）
+- P62 [GREEN] 19.0（408 字）
+
+
+============================================================
+

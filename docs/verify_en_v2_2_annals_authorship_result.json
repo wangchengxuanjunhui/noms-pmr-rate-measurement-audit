@@ -1,0 +1,17 @@
+{
+ "file": "Manuscript_en_v2.2_Annals.md",
+ "sha256": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a",
+ "lines": 213,
+ "characters_lf": 37499,
+ "bytes_lf": 37720,
+ "changed_lines": [
+  111,
+  113,
+  115,
+  117
+ ],
+ "checks": 24,
+ "failed": 0,
+ "fails": [],
+ "verdict": "PASS"
+}
