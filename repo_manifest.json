@@ -1446,7 +1446,7 @@
   },
   "gates/Quality_gate_report.md": {
    "bytes": 296,
-   "sha256": "54b10448ce15e20dd01ff41c29e89471628e66c3e1a11a236c11e012cb5c93bf"
+   "sha256": "4980d37a5a227e04c31fcfa41fe3264603e2b6fd96447b59ebce3b0352d76aa2"
   },
   "gates/writing_gate_Appendix_en_v2_JOH_v2.txt": {
    "bytes": 9266,
@@ -1645,8 +1645,8 @@
    "sha256": "0b225cddf0ab023949c59618a9eb3d67f1b127c7b56f49bfc2e4c75f148867c8"
   },
   "README.md": {
-   "bytes": 15753,
-   "sha256": "b7c3e612e9fc6877c17e5dd717633e7930ca76891dc1ecb16f67fcfba2702885"
+   "bytes": 17196,
+   "sha256": "e93bbf337ab921415fc2afe2a14d235cb05e5c9882c69a431fafb7e403dd48f0"
   },
   "scripts/analysis_stage2_noms.py": {
    "bytes": 66522,
@@ -3261,8 +3261,8 @@
    "sha256": "88cc396221358d37550caa523a901ebe6b977e45e05ff97196c375f53ef266ac"
   },
   "docs/gateB_AEOH_v31/gateB_aeoh_v31_meta.json": {
-   "bytes": 1712,
-   "sha256": "b138b5d1466f51e2e38d3ac33db87c4d992c446bab06cd27d8d1e385e0c93478"
+   "bytes": 2779,
+   "sha256": "024c45a584deef56e9ec2b01b0846e44bd6a0968897e2f3ca4ee1ab6c1ef8ee2"
   },
   "docs/gateB_AEOH_v31/gateB_aeoh_v31_prompt_deepseek.txt": {
    "bytes": 63221,
@@ -3585,8 +3585,8 @@
    "sha256": "682743de8628d40f8e78db8e991cc4ce131385a458df47ea0f62cf69667bb850"
   },
   "scripts/verify_repo_r10_aeoh_v31.py": {
-   "bytes": 5659,
-   "sha256": "832337e20482d5299598ac24c13efb35afa4e7697cab45fa88b9002d51b31b69"
+   "bytes": 6688,
+   "sha256": "35ac4a729da2d5fe2f7096affaaffbb720e83a092fdb11820f8184b7e5ef327c"
   },
   "scripts/write_gate_a_record_aeoh_v3_0.py": {
    "bytes": 12242,
@@ -3599,6 +3599,178 @@
   "scripts/write_titlepage_coverletter_record_r10.py": {
    "bytes": 11599,
    "sha256": "2a435252f6dd1f91766a4e5884edbef8fda553bf2eeb225209be9a35226661b7"
+  },
+  "docs/build_r10_v32_verify_result.json": {
+   "bytes": 992,
+   "sha256": "384662750c7b1d07ec905c9a7639efebd6dc7263459e9af8307aaa428e4c3572"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_digest.json": {
+   "bytes": 1289,
+   "sha256": "2d1aeb09b89363518c2d88cfe9c46ac9909d161ad9e67c019e48216ed63dbceb"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_meta.json": {
+   "bytes": 2828,
+   "sha256": "eae1390e82f0e02348837723964b9ab00825cf12451e8f21e0b3af571bbaf708"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_prompt_deepseek.txt": {
+   "bytes": 65175,
+   "sha256": "134916d13f6c4ac164be6f95a8485679e028ec5e838eac7edb5fa4f37ee2a5c1"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_prompt_qwen_local.txt": {
+   "bytes": 43650,
+   "sha256": "4e139b42d18022b3511e0abb3f609bbb0411fd1e4ef5b4aa4e88330bb8c2c9c3"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_prompt_sf_kimi.txt": {
+   "bytes": 65179,
+   "sha256": "0476e8a2733d4ce66c982f184011881c4ca19ed1f00a983d1689979c4b0a0aa5"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_prompt_sf_ling.txt": {
+   "bytes": 65184,
+   "sha256": "46bfea94808f265d99ddf1bc144a0e49e4da9b8f026526c3b8201714f7b49aae"
+  },
+  "docs/gateB_AEOH_v32/gateB_aeoh_v32_prompt_zhipu.txt": {
+   "bytes": 65156,
+   "sha256": "06e7288bee79ab73db698d8589db1b24a9cb556bd8c39bdf513478f228db91c6"
+  },
+  "docs/gate_a_proof_en_v3.2_AEOH_meta.json": {
+   "bytes": 6552,
+   "sha256": "b597a7da743a4fe8c37c7e574abe1392609fe657c18eaafe2ebad1e7295664da"
+  },
+  "docs/revise_en_v3.2_AEOH_result.json": {
+   "bytes": 3544,
+   "sha256": "64f0bc2e1c1834b5e4d82cb1e03ae1e71715acce8c492cee96deac51690f4fee"
+  },
+  "docs/verify_gate_a_proof_en_v3.2_AEOH_result.json": {
+   "bytes": 4642,
+   "sha256": "a6ae939e15117d1f6694ef57aae4e0c9aaee03da0dfb1e08eddba69cac0156a8"
+  },
+  "manuscript/GateA_proof_Manuscript_en_v3.2_AEOH.docx": {
+   "bytes": 2876999,
+   "sha256": "bcb05e134dff0dc3b7429631ac52653742f8a39177a3b6eabde2268e2fbfe95c"
+  },
+  "manuscript/GateA_proof_Manuscript_en_v3.2_AEOH.pdf": {
+   "bytes": 578467,
+   "sha256": "c51a0e3c5fa8f7e868033f31600d56ae199b4c9045018b45a27f17c3e6e07a03"
+  },
+  "manuscript/GateA校样与门C复检记录_AEOH_v3.2_20270102.md": {
+   "bytes": 1654,
+   "sha256": "10d87a8de6a223b2024711040e4ff98acca7f53bc03725428b17c4aaf884e217"
+  },
+  "manuscript/Manuscript_en_v3.2_AEOH.md": {
+   "bytes": 32677,
+   "sha256": "683f33a3e6d1d3cc4a9852f577f918b28f14de01e15fd616ebdc71706fc6a546"
+  },
+  "manuscript/STROBE_checklist_en_v3.2_AEOH.md": {
+   "bytes": 21010,
+   "sha256": "64fd776e48ad9c89e786da61705f28e1cee2a873a64e5e3e1b721ca10dbce5cf"
+  },
+  "manuscript/修订记录_en_v3.2_AEOH_20270102.md": {
+   "bytes": 4734,
+   "sha256": "e9530acba8e3d080a647f9d917999e577ce9813bb772dcf51924575644ce9948"
+  },
+  "manuscript/对抗自审_en_v3.1_AEOH_20270102.md": {
+   "bytes": 6182,
+   "sha256": "7ee3d48fd6039f53f330e783cdc7fc5cb7b4c1920c2aa48a460056d662738ddd"
+  },
+  "manuscript/对抗自审_en_v3.2_AEOH_20270102.md": {
+   "bytes": 5761,
+   "sha256": "2524904755a01c93036f53f2234bfe8a3577522dfc749af6b7cf592427119678"
+  },
+  "manuscript/数字对账_en_v3.2_AEOH_20270102.md": {
+   "bytes": 13498,
+   "sha256": "71f62d153b0e19bc97255a6f926e23f8a22133bdf5e35f293119007d2d54a17e"
+  },
+  "manuscript/门A_逐页目检记录_en_v3.2_AEOH_20270102.md": {
+   "bytes": 7703,
+   "sha256": "2041d5ddbf27378213f97c022ceea42d4996a9947034629e77490d1a20997da7"
+  },
+  "scripts/_tmp_meta_aeoh_v32.py": {
+   "bytes": 826,
+   "sha256": "538f0f3d324494d393c54fd2742e84ed26af2f6c87aad45c5ed986f575aa9785"
+  },
+  "scripts/append_round_r10_step18_gateA.py": {
+   "bytes": 5254,
+   "sha256": "a8a38e77730422563077a8ba5e21b3f7a9c883640ed23ce311ec4ba917576a1b"
+  },
+  "scripts/build_gate_a_proof_en_v3.2_AEOH.py": {
+   "bytes": 25782,
+   "sha256": "67973685475b5b5abb8d9f78efaf0485c39d3143b8a1c1226f657241dd3d88ac"
+  },
+  "scripts/build_r10_v32_verify.py": {
+   "bytes": 31449,
+   "sha256": "0758dbfb1eafbef483b25c164a3eed14e877f7211ab4142f664e090198cdd250"
+  },
+  "scripts/build_repo_readme_r10_aeoh_v32.py": {
+   "bytes": 6945,
+   "sha256": "afca8e2cf2111a220a1070f518a507b776f873d40081373cf7d110336827ad87"
+  },
+  "scripts/finalize_gateB_aeoh_v32.py": {
+   "bytes": 12538,
+   "sha256": "cc12cc2221784875346232a34a7c127243e4be7d419166314b3f4ec4915d1ae8"
+  },
+  "scripts/fix_step17_typo.py": {
+   "bytes": 1166,
+   "sha256": "348711be96d03da867196905689adba0823b1d9a0163646ba06cf737283e619d"
+  },
+  "scripts/make_boards_aeoh_v32.py": {
+   "bytes": 684,
+   "sha256": "847ad5f573444bf673f974ed89537f1458d8e8ee4fd1b8a06e95a8ec4338c2d1"
+  },
+  "scripts/make_r10_v32_verify_script.py": {
+   "bytes": 9697,
+   "sha256": "2b37a98ee31eb7dabdc490abb5bd2cfc8ff55524195393ddbf8ddf9a7bac75a3"
+  },
+  "scripts/prep_repo_r10_aeoh_v32.py": {
+   "bytes": 2503,
+   "sha256": "b85f82cf43fb807d2c32e4c6a343cbfed367aec2e91420820d850b5d20c12b24"
+  },
+  "scripts/r10_repo_filelist_v32.py": {
+   "bytes": 5886,
+   "sha256": "ed0e70394127797200f0b0ad1b9001218c75f7506dee8760e710478cd99a590c"
+  },
+  "scripts/render_gate_a_pages_aeoh_v3_2.py": {
+   "bytes": 1395,
+   "sha256": "24f52aec2596c25e2fb07debf8391f9431230ccc0fdc9f3753c8b1d3d4971f68"
+  },
+  "scripts/revise_en_v3.2_AEOH.py": {
+   "bytes": 9337,
+   "sha256": "a5d23a46cf7b13c8b33199941c092b55b562f045d4addf68e3c8d7618d0157e3"
+  },
+  "scripts/run_gateB_aeoh_v31_all.py": {
+   "bytes": 4526,
+   "sha256": "4b4ccfdd389a6153933cf9d574b29286bcd06bf871565c2c31df3488226864c7"
+  },
+  "scripts/run_gateB_aeoh_v32.py": {
+   "bytes": 22825,
+   "sha256": "dae9c1fcb40074ac86c6ae5c46b920b0af8f0256c8b46ab553f7b0abedac7b13"
+  },
+  "scripts/sync_repo_r10_aeoh_v32.py": {
+   "bytes": 7966,
+   "sha256": "e41dac9900debfcf9dc5ef68f168f26429e9a3f475247c50e4fa6e464dfc55a3"
+  },
+  "scripts/update_round_r10_step14_repo.py": {
+   "bytes": 12638,
+   "sha256": "9aaa3d55441988816b3f93f4297ab31076e5c7bd974c6723370dc0a65f983eee"
+  },
+  "scripts/update_round_r10_step15_gateB.py": {
+   "bytes": 16220,
+   "sha256": "6c1432870df415d4e929cead9533d050c68520957f655c67ba1ddf9be1959bcf"
+  },
+  "scripts/update_round_r10_step17.py": {
+   "bytes": 7000,
+   "sha256": "b9af580444b741c6cf0f4f97b89f0a95ca4e18b8e3331f4128978082f4941d7a"
+  },
+  "scripts/verify_gate_a_proof_en_v3.2_AEOH.py": {
+   "bytes": 12333,
+   "sha256": "43e38cf1ee846761ec5a529e20596c5ae6b4ab375373703253502cf43728a6ae"
+  },
+  "scripts/verify_repo_r10_aeoh_v32.py": {
+   "bytes": 7636,
+   "sha256": "99095ccf54db68cf5680d26ab265ac1c8740e1cfa382ad2a3bf20c35ef6a444e"
+  },
+  "scripts/write_gate_a_record_aeoh_v3_2.py": {
+   "bytes": 8649,
+   "sha256": "740cb5f8d4909e26cbcafaccab96e864fc78b251788b12b61cb208eb91658550"
   }
  }
 }

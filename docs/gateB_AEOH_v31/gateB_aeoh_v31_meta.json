@@ -1,7 +1,7 @@
 {
  "purpose": "Gate B v3.1 first-round independent adversarial review (R-10 AEOH resubmission)",
  "built_at": "2027-01-02T09:42:47",
- "status": "prompts_built_not_launched",
+ "status": "completed_3_vendors_p0_cleared",
  "frozen_inputs": {
   "manuscript": {
    "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v3.1_AEOH.md",
@@ -24,7 +24,12 @@
    "prompt_file": "gateB_aeoh_v31_prompt_deepseek.txt",
    "prompt_chars": 62943,
    "prompt_bytes": 63221,
-   "prompt_sha256": "2cae8fd457d3bbeba0708dc1e68b7a06cf2cbf7ddc27dce831fdaad128574042"
+   "prompt_sha256": "2cae8fd457d3bbeba0708dc1e68b7a06cf2cbf7ddc27dce831fdaad128574042",
+   "raw_file": "gateB_aeoh_v31_deepseek_raw.json",
+   "ok": true,
+   "elapsed_sec": 141.0,
+   "response_chars": 7599,
+   "finish_reason": "stop"
   },
   "zhipu": {
    "provider": "zhipu",
@@ -33,7 +38,12 @@
    "prompt_file": "gateB_aeoh_v31_prompt_zhipu.txt",
    "prompt_chars": 62924,
    "prompt_bytes": 63202,
-   "prompt_sha256": "477a25349aff1d058ab905b52781e36a3414e74f4f57525a263e39bf5ec3b699"
+   "prompt_sha256": "477a25349aff1d058ab905b52781e36a3414e74f4f57525a263e39bf5ec3b699",
+   "raw_file": "gateB_aeoh_v31_zhipu_raw.json",
+   "ok": true,
+   "elapsed_sec": 16.2,
+   "response_chars": 2352,
+   "finish_reason": "stop"
   },
   "qwen_local": {
    "provider": "alibaba_local_ollama",
@@ -42,7 +52,43 @@
    "prompt_file": "gateB_aeoh_v31_prompt_qwen_local.txt",
    "prompt_chars": 42759,
    "prompt_bytes": 42967,
-   "prompt_sha256": "1c7004136cfcceb5f0aa59667796869497fb599c7e09e78f903481122d91b66b"
+   "prompt_sha256": "1c7004136cfcceb5f0aa59667796869497fb599c7e09e78f903481122d91b66b",
+   "raw_file": "gateB_aeoh_v31_qwen_local_raw.json",
+   "ok": true,
+   "elapsed_sec": 131.5,
+   "response_chars": 5348,
+   "finish_reason": "stop",
+   "prompt_eval_count": 14071,
+   "eval_count": 1195
+  }
+ },
+ "completed_at": "2027-01-02T12:13:32",
+ "outcome": {
+  "valid_p0_total": 0,
+  "p1_accepted": 1,
+  "p1_stale_resolved": 1,
+  "p2_accepted": 3,
+  "deepseek": {
+   "verdict": "Minor revision",
+   "p0": 0,
+   "p1": 2,
+   "p2": 3,
+   "swap": "PASS"
+  },
+  "zhipu": {
+   "verdict": "Accept",
+   "p0": 0,
+   "p1": 0,
+   "p2": 0,
+   "swap": "PASS"
+  },
+  "qwen_local": {
+   "verdict": "Accept",
+   "p0": 0,
+   "p1": 0,
+   "p2": 0,
+   "swap": "PASS",
+   "retry_note": "num_ctx 32768 HTTP 500 OOM, succeeded with num_ctx 16384"
   }
  }
 }

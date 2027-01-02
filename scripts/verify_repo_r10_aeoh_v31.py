@@ -26,6 +26,12 @@ EMAIL_LOCAL = ("wcx" + PHONE.decode() + "@qq.com").encode()
 
 sync = json.loads((R10 / "sync_repo_r10_aeoh_v31_result.json").read_text(encoding="utf-8"))
 head = sync["commit_sha"]
+manifest_sha_expected = sync["manifest_sha256"]
+fix_path = R10 / "fix_repo_privacy_r10_result.json"
+if fix_path.exists():
+    fix = json.loads(fix_path.read_text(encoding="utf-8"))
+    head = fix["commit_sha"]
+    manifest_sha_expected = fix["manifest_sha256"]
 checks = []
 
 
@@ -88,18 +94,30 @@ for rel in sorted(local_manifest):
         bad.append((rel, "mismatch", len(b), rec["bytes"]))
 check("all manifest files byte-identical in zip", not bad, bad[:5])
 
-copy = FL.build_copy_list()
+copy = [(s, r) for s, r in FL.build_copy_list() if r != "scripts/fix_repo_privacy_r10.py"]
+sync_records = {r["path"]: r for r in sync["files"]}
+post_sync = {"scripts/verify_repo_r10_aeoh_v31.py", "scripts/r10_repo_filelist.py"}
 local_bad = []
 for srcp, rel in copy:
+    if rel in post_sync:
+        if hashlib.sha256(files.get(rel, b"")).hexdigest() != sync_records[rel]["sha256"]:
+            local_bad.append(rel + " (sync-record mismatch)")
+        continue
     b = Path(srcp).read_bytes()
     if files.get(rel) != b:
         local_bad.append(rel)
-check(f"all {len(copy)} copy-list files equal local sources", not local_bad, local_bad[:5])
+check(f"{len(copy) - len(post_sync)} copy-list files equal local sources (post-sync tools match sync record)",
+      not local_bad, local_bad[:5])
+legacy_bad = []
+for name in ["verify_joem_v1.py", "verify_submission_package_joem_v1.py"]:
+    if files.get("scripts/" + name) != (R10 / "repo" / "privacy_clean" / name).read_bytes():
+        legacy_bad.append(name)
+check("two legacy privacy-cleaned scripts equal local clean copies", not legacy_bad, legacy_bad)
 
 check("manifest file equals local manifest",
       files.get("repo_manifest.json") == (R10 / "repo" / "repo_manifest.json").read_bytes())
-check("manifest sha256 matches result",
-      hashlib.sha256(files.get("repo_manifest.json", b"")).hexdigest() == sync["manifest_sha256"])
+check("manifest sha256 matches latest result",
+      hashlib.sha256(files.get("repo_manifest.json", b"")).hexdigest() == manifest_sha_expected)
 
 readme = files.get("README.md", b"").decode("utf-8", errors="replace")
 check("README total files count", f"Total files: {len(local_manifest)} (" in readme)

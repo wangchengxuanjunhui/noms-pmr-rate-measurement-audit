@@ -1,0 +1,185 @@
+{
+  "generated": "2027-01-02 12:22:56",
+  "source": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v3.2_AEOH.md",
+  "source_sha256": "683f33a3e6d1d3cc4a9852f577f918b28f14de01e15fd616ebdc71706fc6a546",
+  "source_lines": 205,
+  "source_bytes": 32677,
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\GateA_proof_Manuscript_en_v3.2_AEOH.docx",
+  "docx_bytes": 2876999,
+  "docx_sha256": "bcb05e134dff0dc3b7429631ac52653742f8a39177a3b6eabde2268e2fbfe95c",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\GateA_proof_Manuscript_en_v3.2_AEOH.pdf",
+  "pdf_bytes": 578467,
+  "pdf_sha256": "c51a0e3c5fa8f7e868033f31600d56ae199b4c9045018b45a27f17c3e6e07a03",
+  "word_pdf_pages": 21,
+  "word_words": 4522,
+  "pdf_pages": 21,
+  "info": {
+    "tables": 3,
+    "figures": 3,
+    "headings": [
+      "Abstract",
+      "Introduction",
+      "Methods",
+      "Results",
+      "Discussion",
+      "Conclusions",
+      "Declarations",
+      "References",
+      "Tables",
+      "Figure legends",
+      "Supplementary material"
+    ],
+    "table_font_pt": {
+      "Table 1": 8.0,
+      "Table 2": 8.0,
+      "Table 3": 8.0
+    }
+  },
+  "docx_paragraphs_nonempty": 98,
+  "docx_tables": 3,
+  "table_rows": [
+    20,
+    7,
+    7
+  ],
+  "table_cols": [
+    3,
+    8,
+    3
+  ],
+  "table_cells_nonempty": 137,
+  "has_line_numbering": true,
+  "line_number_tokens": 397,
+  "line_number_first": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "line_number_last": [
+    394,
+    395,
+    396,
+    397,
+    398
+  ],
+  "line_number_min": 2,
+  "line_number_max": 398,
+  "page_map": [
+    {
+      "page": 1,
+      "chars": 1856,
+      "head": "Page 1 of 21 PMR and Age-Adjusted Rate Disagreement in US Occupational Mortality, 2 2023 3 Abstract 4 Proportionate mortality ratios (PMRs) "
+    },
+    {
+      "page": 2,
+      "chars": 2214,
+      "head": "Page 2 of 21 and Health (NIOSH), links death-certificate occupation and industry codes to cause-of-death 26 records [1,2] and publishes tabl"
+    },
+    {
+      "page": 3,
+      "chars": 1830,
+      "head": "Page 3 of 21 direction; (2) how correlated rankings are and how many groups enter top lists; (3) whether 51 disagreement persists under alte"
+    },
+    {
+      "page": 4,
+      "chars": 1886,
+      "head": "Page 4 of 21 population, NOMS rates are not conventional population rates; we added an external 74 benchmark. 75 Metrics and definitions 76 "
+    },
+    {
+      "page": 5,
+      "chars": 1788,
+      "head": "Page 5 of 21 NCHS leading causes (codes in Supplementary Table A9); motor vehicle (033) and other 98 accidents (039) were combined for NCHS "
+    },
+    {
+      "page": 6,
+      "chars": 2061,
+      "head": "Page 6 of 21 Agreement and disagreement between the two metrics 121 Under definition A (Table 1), PMR classified 224 of 802 occupation pairs"
+    },
+    {
+      "page": 7,
+      "chars": 2033,
+      "head": "Page 7 of 21 (26.58%; 23.12–30.37). With rate CI relative width below 50%, 51 of 203 occupation 145 (25.12%; 19.66–31.51) and 64 of 231 indu"
+    },
+    {
+      "page": 8,
+      "chars": 1955,
+      "head": "Page 8 of 21 definitions differ) (Supplementary Table A9). The log ratio was not strongly correlated with 169 discordance (ρ −0.30 occupatio"
+    },
+    {
+      "page": 9,
+      "chars": 2235,
+      "head": "Page 9 of 21 suicide (ρ 0.775), an internal consistency check partly algebraic for crude quantities. Healthy 193 worker survivor effects, em"
+    },
+    {
+      "page": 10,
+      "chars": 1757,
+      "head": "Page 10 of 21 Limitations. This descriptive ecological audit could not recompute age adjustment, adjust for 217 individual age, sex, race an"
+    },
+    {
+      "page": 11,
+      "chars": 1865,
+      "head": "Page 11 of 21 CRediT authorship contribution statement. Chengxuan Wang: Conceptualization, Data 241 curation, Formal analysis, Investigation"
+    },
+    {
+      "page": 12,
+      "chars": 1909,
+      "head": "Page 12 of 21 5. Schade WJ, Swanson GM. Comparison of death certificate occupation and industry data 265 with lifetime occupational historie"
+    },
+    {
+      "page": 13,
+      "chars": 1765,
+      "head": "Page 13 of 21 14. Busey AH, Asfaw A, Applebaum KM, O'Leary P, Tripodis Y, Fox MP, et al. Mortality 290 following workplace injury: Quantitat"
+    },
+    {
+      "page": 14,
+      "chars": 1884,
+      "head": "Page 14 of 21 22. Billock R, Steege A, Miniño A. Drug overdose mortality by usual occupation and 314 industry: 46 states and New York City, "
+    },
+    {
+      "page": 15,
+      "chars": 626,
+      "head": "Page 15 of 21 29. von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. The 338 Strengthening the Reporting of Observatio"
+    },
+    {
+      "page": 16,
+      "chars": 2695,
+      "head": "Page 16 of 21 Tables 347 Table 1. PMR and age-adjusted rate classifications for 37 analyzable causes, NOMS 348 2023 349 Measure Occupation l"
+    },
+    {
+      "page": 17,
+      "chars": 946,
+      "head": "Page 17 of 21 Table 3. Discordance under alternative classification definitions 361 Definition Occupation discordant, n (%) (95% CI) Industr"
+    },
+    {
+      "page": 18,
+      "chars": 539,
+      "head": "Page 18 of 21 Figure legends 366 367 Figure 1. Classification and rank agreement between PMR and age-adjusted mortality rate, 368 NOMS 2023."
+    },
+    {
+      "page": 19,
+      "chars": 655,
+      "head": "Page 19 of 21 375 Figure 2. PMR and age-adjusted rate for six illustrative cause layers, NOMS 2023. Points are 376 civilian occupations or m"
+    },
+    {
+      "page": 20,
+      "chars": 619,
+      "head": "Page 20 of 21 384 Figure 3. Definition sensitivity and all-cause composition check. (A) Percentage discordant 385 under definitions A–E (bot"
+    },
+    {
+      "page": 21,
+      "chars": 484,
+      "head": "Page 21 of 21 Supplementary material 393 Supplementary Table A1. Availability of the 42 NOMS cause categories. A2. Cause-level 394 rank agre"
+    }
+  ],
+  "text_checks_total": 99,
+  "text_checks_pass": 99,
+  "text_checks_missing": [],
+  "absent_checks_total": 22,
+  "absent_checks_pass": 22,
+  "absent_checks_failed": [],
+  "all_text_checks_pass": true,
+  "source_unchanged": true,
+  "doc_text_chars": 29504
+}

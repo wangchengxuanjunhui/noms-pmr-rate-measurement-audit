@@ -1,0 +1,102 @@
+{
+ "purpose": "Gate B v3.2 confirmation re-review (R-10 AEOH resubmission)",
+ "built_at": "2027-01-02T12:30:01",
+ "frozen_inputs": {
+  "manuscript": {
+   "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v3.2_AEOH.md",
+   "lines": 205,
+   "bytes": 32677,
+   "sha256": "683f33a3e6d1d3cc4a9852f577f918b28f14de01e15fd616ebdc71706fc6a546"
+  },
+  "strobe": {
+   "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v3.2_AEOH.md",
+   "lines": 74,
+   "bytes": 21010,
+   "sha256": "64fd776e48ad9c89e786da61705f28e1cee2a873a64e5e3e1b721ca10dbce5cf"
+  },
+  "stage3_vs_src_copies_identical": true
+ },
+ "prompts": {
+  "deepseek": {
+   "file": "gateB_aeoh_v32_prompt_deepseek.txt",
+   "chars": 64893,
+   "bytes": 65175,
+   "sha256": "134916d13f6c4ac164be6f95a8485679e028ec5e838eac7edb5fa4f37ee2a5c1"
+  },
+  "zhipu": {
+   "file": "gateB_aeoh_v32_prompt_zhipu.txt",
+   "chars": 64874,
+   "bytes": 65156,
+   "sha256": "06e7288bee79ab73db698d8589db1b24a9cb556bd8c39bdf513478f228db91c6"
+  },
+  "sf_kimi": {
+   "file": "gateB_aeoh_v32_prompt_sf_kimi.txt",
+   "chars": 64897,
+   "bytes": 65179,
+   "sha256": "0476e8a2733d4ce66c982f184011881c4ca19ed1f00a983d1689979c4b0a0aa5"
+  },
+  "sf_ling": {
+   "file": "gateB_aeoh_v32_prompt_sf_ling.txt",
+   "chars": 64902,
+   "bytes": 65184,
+   "sha256": "46bfea94808f265d99ddf1bc144a0e49e4da9b8f026526c3b8201714f7b49aae"
+  },
+  "qwen_local": {
+   "file": "gateB_aeoh_v32_prompt_qwen_local.txt",
+   "chars": 43442,
+   "bytes": 43650,
+   "sha256": "4e139b42d18022b3511e0abb3f609bbb0411fd1e4ef5b4aa4e88330bb8c2c9c3"
+  }
+ },
+ "probes": {
+  "siliconflow": {
+   "ok": false,
+   "detail": {
+    "inclusionAI/Ling-flash-2.0": {
+     "ok": false,
+     "http": 401,
+     "body": "{\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}"
+    },
+    "Pro/moonshotai/Kimi-K2.6": {
+     "ok": false,
+     "http": 401,
+     "body": "{\"code\":30014,\"data\":null,\"message\":\"Token is invalid.\"}"
+    }
+   }
+  },
+  "ollama_models": [
+   "qwen2.5:7b",
+   "qwen2.5:3b"
+  ]
+ },
+ "calls": {
+  "deepseek": {
+   "provider": "deepseek",
+   "model": "deepseek-v4-pro",
+   "ok": true,
+   "elapsed_sec": 179.5,
+   "chars": 6988,
+   "finish_reason": "stop",
+   "error": null
+  },
+  "zhipu": {
+   "provider": "zhipu",
+   "model": "glm-4-flash",
+   "ok": true,
+   "elapsed_sec": 80.0,
+   "chars": 3133,
+   "finish_reason": "stop",
+   "error": null
+  },
+  "qwen_local": {
+   "provider": "alibaba_local_ollama",
+   "model": "qwen2.5:3b",
+   "ok": true,
+   "elapsed_sec": 339.7,
+   "chars": 5031,
+   "finish_reason": "stop",
+   "error": null
+  }
+ },
+ "completed_at": "2027-01-02T12:35:43"
+}

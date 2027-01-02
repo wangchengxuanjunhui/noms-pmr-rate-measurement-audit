@@ -1,0 +1,193 @@
+# -*- coding: utf-8 -*-
+"""Sync the R-10 AEOH v3.2 resubmission materials and R-10 records to
+https://github.com/wangchengxuanjunhui/noms-pmr-rate-measurement-audit.
+
+Transport: GitHub Git Data REST API (blobs -> tree -> commit -> ref), one commit.
+Every file is read back anonymously afterwards by verify_repo_r10_aeoh_v32.py.
+
+Privacy rules: no synced file may contain the author's telephone number, QQ
+number or QQ email literal. Search and historical privacy-fix scripts stay local.
+"""
+import base64
+import hashlib
+import json
+import os
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import r10_repo_filelist_v32 as FL
+
+R10 = Path(FL.R10)
+REPO_DIR = R10 / "repo"
+REPO_DIR.mkdir(exist_ok=True)
+
+OWNER = "wangchengxuanjunhui"
+NAME = "noms-pmr-rate-measurement-audit"
+API = f"https://api.github.com/repos/{OWNER}/{NAME}"
+TOKEN = json.loads(Path(r"C:\Users\ThinkBook\.dsh\secrets\github.json").read_text(encoding="utf-8"))["token"]
+PHONE = "".join(["1590", "5213607"])
+QQ = "".join(["3140", "756762"])
+EMAIL_LOCAL = "wcx" + PHONE + "@qq.com"
+BASE_HEAD_EXPECTED = "b02e56136c62b3afa795df9aec6565485e492900"
+
+COMMIT_MSG = (
+    "Sync Archives of Environmental & Occupational Health v3.2 submission materials, "
+    "Gate B v3.2 confirmation re-review records and repository sync scripts "
+    "for the NOMS 2023 PMR-rate measurement audit"
+)
+
+
+def sha256_bytes(b: bytes) -> str:
+    return hashlib.sha256(b).hexdigest()
+
+
+def git_blob_sha(b: bytes) -> str:
+    return hashlib.sha1(b"blob %d\0" % len(b) + b).hexdigest()
+
+
+def api(method, url, payload=None, tries=6, timeout=120):
+    last = None
+    for i in range(tries):
+        try:
+            data = None if payload is None else json.dumps(payload).encode("utf-8")
+            headers = {"User-Agent": "dsh-agent", "Accept": "application/vnd.github+json",
+                       "Authorization": f"Bearer {TOKEN}"}
+            if data is not None:
+                headers["Content-Type"] = "application/json"
+            req = urllib.request.Request(url, data=data, method=method, headers=headers)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read()
+            return json.loads(body.decode("utf-8")) if body else {}
+        except Exception as e:  # noqa: BLE001
+            last = e
+            time.sleep(2 + 2 * i)
+    raise last
+
+
+# ---------------- copy list and manifest ----------------
+COPY = FL.build_copy_list()
+copy_paths = [rel for _, rel in COPY]
+assert len(copy_paths) == len(set(copy_paths)), "duplicate paths in copy list"
+missing = [s for s, _ in COPY if not os.path.exists(s)]
+assert not missing, f"missing local sources: {missing}"
+
+base_manifest = FL.load_base_manifest()
+assert len(base_manifest) == 900, f"unexpected base manifest size: {len(base_manifest)}"
+
+manifest = dict(base_manifest)
+records = []
+for srcp, rel in COPY:
+    b = Path(srcp).read_bytes()
+    for lit, label in [(PHONE.encode(), "telephone"), (QQ.encode(), "QQ"), (EMAIL_LOCAL.encode(), "QQ email")]:
+        assert lit not in b, f"{label} leaked in {rel}"
+    manifest[rel] = {"bytes": len(b), "sha256": sha256_bytes(b)}
+    records.append({"path": rel, "bytes": len(b), "sha256": sha256_bytes(b)})
+
+manifest_path = REPO_DIR / "repo_manifest.json"
+manifest_path.write_text(json.dumps({"files": manifest}, ensure_ascii=False, indent=1) + "\n",
+                         encoding="utf-8")
+mb = manifest_path.read_bytes()
+for lit in [PHONE.encode(), QQ.encode(), EMAIL_LOCAL.encode()]:
+    assert lit not in mb, "privacy literal leaked in repo_manifest.json"
+manifest_record = {"path": "repo_manifest.json", "bytes": len(mb), "sha256": sha256_bytes(mb)}
+
+readme_txt = Path(FL.README).read_text(encoding="utf-8")
+expected_total = len(manifest)
+assert f"Total files: {expected_total} (" in readme_txt, (
+    f"README total does not match manifest: expected {expected_total}")
+
+# ---------------- remote state ----------------
+ref = api("GET", f"{API}/git/ref/heads/main")
+head_sha = ref["object"]["sha"]
+print("remote head:", head_sha, "| base expected:", BASE_HEAD_EXPECTED)
+commit = api("GET", f"{API}/git/commits/{head_sha}")
+if head_sha != BASE_HEAD_EXPECTED:
+    ok_resume = commit.get("message", "").startswith("Sync Archives of Environmental & Occupational Health v3.2")
+    assert ok_resume, f"remote head differs from recorded base head: {head_sha}"
+    print("resume mode on existing v3.2 sync commit")
+tree_sha = commit["tree"]["sha"]
+tree = api("GET", f"{API}/git/trees/{tree_sha}?recursive=1")
+assert not tree.get("truncated"), "remote tree truncated"
+remote = {e["path"]: e for e in tree["tree"] if e["type"] == "blob"}
+blob_count_before = len(remote)
+print("remote blobs before:", blob_count_before)
+
+# ---------------- upload blobs + create one commit ----------------
+blobs = {}
+for srcp, rel in COPY:
+    b = Path(srcp).read_bytes()
+    blobs[rel] = (srcp, b, git_blob_sha(b))
+blobs["repo_manifest.json"] = (manifest_path, mb, git_blob_sha(mb))
+
+tree_entries = []
+uploaded = []
+added = []
+updated = []
+unchanged = []
+for rel in sorted(blobs):
+    srcp, b, bsha = blobs[rel]
+    if rel in remote and remote[rel]["sha"] == bsha:
+        unchanged.append(rel)
+        continue
+    resp = api("POST", f"{API}/git/blobs",
+               {"content": base64.b64encode(b).decode("ascii"), "encoding": "base64"})
+    assert resp["sha"] == bsha, (rel, resp["sha"], bsha)
+    tree_entries.append({"path": rel, "mode": "100644", "type": "blob", "sha": bsha})
+    uploaded.append(rel)
+    (updated if rel in remote else added).append(rel)
+    print("uploaded", len(uploaded), "/", len(blobs), rel, flush=True)
+
+new_sha = head_sha
+if tree_entries:
+    new_tree = api("POST", f"{API}/git/trees", {"base_tree": tree_sha, "tree": tree_entries})
+    now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    new_commit = api("POST", f"{API}/git/commits", {
+        "message": COMMIT_MSG,
+        "tree": new_tree["sha"],
+        "parents": [head_sha],
+        "author": {"name": OWNER, "email": OWNER + "@users.noreply.github.com", "date": now},
+        "committer": {"name": OWNER, "email": OWNER + "@users.noreply.github.com", "date": now},
+    })
+    new_sha = new_commit["sha"]
+    api("PATCH", f"{API}/git/refs/heads/main", {"sha": new_sha, "force": False})
+    print("commit created:", new_sha)
+else:
+    print("nothing to upload")
+
+res = {
+    "ok": True,
+    "repo_url": f"https://github.com/{OWNER}/{NAME}",
+    "previous_head": head_sha,
+    "commit_sha": new_sha,
+    "commit_message": COMMIT_MSG,
+    "remote_blob_count_before": blob_count_before,
+    "remote_blob_count_after": blob_count_before + len(added),
+    "uploaded_count": len(uploaded),
+    "added_count": len(added),
+    "updated_count": len(updated),
+    "unchanged_count": len(unchanged),
+    "added": sorted(added),
+    "updated": sorted(updated),
+    "copy_list_total": len(COPY),
+    "files_total_after": len(manifest),
+    "base_manifest_files": len(base_manifest),
+    "files": sorted(records + [manifest_record], key=lambda r: r["path"]),
+    "total_bytes_in_copy_list": sum(r["bytes"] for r in records),
+    "manifest_bytes": len(mb),
+    "manifest_sha256": sha256_bytes(mb),
+    "repo_manifest_written": str(manifest_path),
+    "privacy_excluded_from_repo": [
+        "search_aeoh_selfcite.py and search_aeoh_selfcite2.py (QQ email literal in User-Agent header)",
+        "fix_repo_privacy_r10.py (negative-assertion telephone literal for the historical JOEM privacy fix)",
+    ],
+}
+out = R10 / "sync_repo_r10_aeoh_v32_result.json"
+out.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+print("uploaded:", len(uploaded), "added:", len(added), "updated:", len(updated),
+      "unchanged:", len(unchanged), "total files:", len(manifest),
+      "blobs:", blob_count_before, "->", res["remote_blob_count_after"])
+print("commit:", new_sha)

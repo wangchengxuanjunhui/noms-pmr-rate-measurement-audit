@@ -1,0 +1,159 @@
+{
+  "status": "PASS",
+  "checks_total": 21,
+  "checks_pass": 21,
+  "checks_fail": 0,
+  "v31_sha256": "af14fa935506e21cfcdbfeda61953801bd8d2910f6f7a31e2ab9b93a8e62c080",
+  "v32_bytes": 32677,
+  "v32_lines": 205,
+  "v32_sha256": "683f33a3e6d1d3cc4a9852f577f918b28f14de01e15fd616ebdc71706fc6a546",
+  "diffs": [
+    57,
+    65,
+    69,
+    205
+  ],
+  "word_counts_v32": {
+    "pre_refs_main_ws": 2791,
+    "pre_refs_main_rough": 3013,
+    "nonref_full_ws": 3799,
+    "nonref_full_rough": 3995,
+    "body_intro_conclusions_ws": 2447,
+    "body_intro_conclusions_rough": 2656
+  },
+  "word_counts_v31": {
+    "pre_refs_main_ws": 2763,
+    "nonref_full_ws": 3792
+  },
+  "checks": [
+    {
+      "id": "F1",
+      "desc": "v3.1 frozen: 32,607 bytes, SHA-256 af14fa93...",
+      "ok": true,
+      "detail": "bytes=32607 sha=af14fa93"
+    },
+    {
+      "id": "F2",
+      "desc": "v3.0 unchanged: SHA-256 db5adb1c...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C1a",
+      "desc": "P2-1 phrase found once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "C1b",
+      "desc": "P2-1 sentence end found once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "C2",
+      "desc": "P2-2 sentence found once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "C3",
+      "desc": "P2-3 sentence found once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "C4",
+      "desc": "Supplementary material line found once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "S1",
+      "desc": "Line count unchanged 205",
+      "ok": true,
+      "detail": "205"
+    },
+    {
+      "id": "S2",
+      "desc": "Table/Figure/References lines unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D1",
+      "desc": "Only L57, L65, L69 and L205 differ from v3.1",
+      "ok": true,
+      "detail": "[57, 65, 69, 205]"
+    },
+    {
+      "id": "S3",
+      "desc": "P2-1 applied at L57",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S4",
+      "desc": "P2-2 applied at L69",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S5",
+      "desc": "P2-3 applied at L65",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D2",
+      "desc": "No new numeric token introduced",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "D3",
+      "desc": "Only obsolete supplementary-list number tokens dropped",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "W1",
+      "desc": "Pre-References main text <=4000 (ws)",
+      "ok": true,
+      "detail": "ws=2791 rough=3013"
+    },
+    {
+      "id": "W2",
+      "desc": "Non-reference full text <=4000 (ws)",
+      "ok": true,
+      "detail": "ws=3799"
+    },
+    {
+      "id": "W3",
+      "desc": "Non-reference full text <=4000 (conservative token count)",
+      "ok": true,
+      "detail": "rough=3995"
+    },
+    {
+      "id": "W4",
+      "desc": "Abstract 179 words unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "O1",
+      "desc": "v3.2 written to stage3 and _src identically",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "O2",
+      "desc": "v3.1 unchanged after write",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "outputs": {
+    "Manuscript_en_v3.2_AEOH.md": "683f33a3e6d1d3cc4a9852f577f918b28f14de01e15fd616ebdc71706fc6a546"
+  }
+}

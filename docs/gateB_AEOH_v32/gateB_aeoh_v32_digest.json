@@ -1,0 +1,46 @@
+{
+ "deepseek": {
+  "fields": {
+   "Verdict": "Minor revision",
+   "P0 remaining": "no (count 0)",
+   "P1 count": "0",
+   "P2 count": "5",
+   "v3.2 fixes verification": "PASS",
+   "Top 3 fixes": "(1) In L005 and L089, specify “12 same-named single causes, excluding drug overdose” when citing the 2.52–7.57 range; (2) In L065, clarify what the “18-group industry reference” comprises and how it differs from the industry-suicide composition result; (3) In L053, explicitly label the two bootstrap"
+  },
+  "problem_lines": [
+   "**P0:** None.",
+   "**P1:** None.",
+   "**P2:**",
+   "P0 remaining: no (count 0)",
+   "P1 count: 0",
+   "P2 count: 5"
+  ]
+ },
+ "zhipu": {
+  "fields": {
+   "Verdict": "Accept",
+   "P0 remaining": "no",
+   "P1 count": "0",
+   "P2 count": "0",
+   "v3.2 fixes verification": "PASS",
+   "Top 3 fixes": "No further mandatory fix needed"
+  },
+  "problem_lines": []
+ },
+ "qwen_local": {
+  "fields": {
+   "Verdict": "Accept",
+   "P0 remaining": "none",
+   "P1 count": "0",
+   "P2 count": "0",
+   "v3.2 fixes verification": "PASS",
+   "Top 3 fixes": "three concrete fixes, or state that no further mandatory fix is needed"
+  },
+  "problem_lines": [
+   "P0 remaining: none",
+   "P1 count: 0",
+   "P2 count: 0"
+  ]
+ }
+}
