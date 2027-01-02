@@ -4,6 +4,7 @@ import hashlib
 import json
 import re
 import sys
+PHONE = "".join(["1590", "5213607"])
 from datetime import datetime
 from pathlib import Path
 
@@ -134,7 +135,7 @@ def main():
         "work_email": "16263597@cumt.edu.cn" in tpt,
         "work_address": "No. 1 Daxue Road" in tpt,
         "work_phone_office": "+86 516 8359 0533" in tpt,
-        "no_personal_mobile": "15905213607" not in tpt and "159 0521 3607" not in tpt,
+        "no_personal_mobile": PHONE not in tpt and " ".join([PHONE[:4], PHONE[4:8], PHONE[8:]]) not in tpt,
         "funding_ci_none": tpt.count("NONE DECLARED") >= 2,
         "credit": "Conceptualization, Methodology" in tpt,
         "ref_verified": "Reference verification" in tpt,

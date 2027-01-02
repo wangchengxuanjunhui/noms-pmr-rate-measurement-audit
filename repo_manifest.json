@@ -1797,8 +1797,8 @@
    "sha256": "461b9063d26c47159ed76bb71f9fdb390bad7bf86638f0fb4567ef7067c950fd"
   },
   "scripts/verify_joem_v1.py": {
-   "bytes": 23913,
-   "sha256": "813370f0e2d3f7baac67fdfd64edd882638e0ebd255f37485d3fad955c3da61d"
+   "bytes": 23941,
+   "sha256": "0e093c02ff18d431cc16d778ec5a3383ade631b163db4389f58b0fc4b52c5fe7"
   },
   "scripts/verify_numbers_en_v1.py": {
    "bytes": 19361,
@@ -1829,8 +1829,8 @@
    "sha256": "d782369d4057da08f8270a2df4ace361a2dc1a4cedb746c4f5e21ee90f0a5803"
   },
   "scripts/verify_submission_package_joem_v1.py": {
-   "bytes": 13486,
-   "sha256": "9312dd1d186ed3428cb0983f2461f345377a72c741e8ba47eecd1ebf7882eb52"
+   "bytes": 13544,
+   "sha256": "d83a3bba943e6bae4dec2ce15f98a1abe8092e5456516ed66e6f84ac0b5566f8"
   },
   "manuscript/Manuscript_en_v2_Annals.md": {
    "bytes": 37264,

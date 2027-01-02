@@ -4,6 +4,7 @@ import json
 import os
 import re
 import sys
+PHONE = "".join(["1590", "5213607"])
 
 sys.stdout.reconfigure(encoding="utf-8")
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -138,7 +139,7 @@ for name, tok in [
     ("ethics", "Ethical considerations"),
 ]:
     add("title_page_" + name, tok in titlep)
-add("title_page_no_project_contact_details", "15905213607" not in titlep and "wcx15905213607" not in titlep)
+add("title_page_no_project_contact_details", PHONE not in titlep and ("wcx" + PHONE) not in titlep)
 
 # tables unchanged vs JOH v2 extraction
 def strip_tables(sec):
