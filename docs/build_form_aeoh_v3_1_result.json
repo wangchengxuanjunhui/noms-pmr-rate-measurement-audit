@@ -1,0 +1,11 @@
+{
+  "file": "投稿系统填报信息表_AEOH_v3.1_20270102.md",
+  "bytes": 6781,
+  "sha256": "85616441abc15cf9cc9ebc3d0983dd036c5fc6a1215fd8c41f11510e0ee028d1",
+  "copies_identical": true,
+  "frozen_hashes_checked": 8,
+  "assertions": 14,
+  "writing_check_rc": 0,
+  "gate_text": "FAIL 0 / WARN 0",
+  "note": "R-10 第③步第十一段 AEOH v3.1 投稿系统填报信息表，本地轻量，未调用外部模型，未投稿未上锁"
+}

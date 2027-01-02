@@ -1,0 +1,36 @@
+{
+  "output": "Supplementary_Appendix_AEOH_v3.1_20270102.md",
+  "bytes": 35680,
+  "lines": 319,
+  "sha256": "a1cfe0674191a4fa02ee92c326cae6fdb9dd53a3505df57df8542b2c1dfdaa82",
+  "sources": {
+    "Supplementary_Appendix_Annals_v2.2_2026-12-31.md": {
+      "bytes": 32428,
+      "sha256": "4b4f4ab4b1dd33c24b2bf8387cd61fea822ff41ec13ee15c1bb608198538b0fd"
+    },
+    "Supplementary_Table_A9_Annals_v2.md": {
+      "bytes": 2998,
+      "sha256": "cfd433a36071767061f7c585bfcb0fc459ba9716af405b861b155080f9837101"
+    }
+  },
+  "tables": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9"
+  ],
+  "table_rows": 258,
+  "assertions": 341,
+  "changes": [
+    "line 3 title -> AEOH manuscript title",
+    "line 5 manuscript/journal/date pointer -> Manuscript_en_v3.1_AEOH.md / Archives of Environmental & Occupational Health (Full-Length Manuscript) / 2 January 2027",
+    "A9 appended as ### Table A9 heading with table body byte-identical to source A9"
+  ],
+  "numeric_changes": 0,
+  "copies_identical": true
+}

@@ -1,0 +1,22 @@
+{
+  "manuscript_sha256": "af14fa935506e21cfcdbfeda61953801bd8d2910f6f7a31e2ab9b93a8e62c080",
+  "title": "PMR and Age-Adjusted Rate Disagreement in US Occupational Mortality, 2023",
+  "checks": {
+    "title_chars": 73,
+    "abstract_words": 179,
+    "keyword_n": 7,
+    "ref_n": 31
+  },
+  "files": {
+    "Title_Page_AEOH_v3.1_20270102.md": {
+      "bytes": 2580,
+      "sha256": "d65b041e9f81066f5146fc1cb7f9c25da4e42b67d0ec36e1a3be78fe0ae53216",
+      "lines": 32
+    },
+    "Cover_Letter_AEOH_v3.1_20270102.md": {
+      "bytes": 4533,
+      "sha256": "493da6ce2cbd9f68fdacabd92929ceb6da4d267de20908d91410fd0d9a616750",
+      "lines": 32
+    }
+  }
+}

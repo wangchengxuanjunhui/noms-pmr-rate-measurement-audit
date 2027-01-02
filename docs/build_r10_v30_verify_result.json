@@ -1,0 +1,40 @@
+{
+  "v3_sha256": "db5adb1c5aa2136c0bbd5c8f07ff545b8547e953dc02471fff4d5a22dec62491",
+  "v3_bytes": 32607,
+  "v3_lines": 205,
+  "v2_sha256": "d1754a63ff693455dfca6cf0477d3b0df7d3e83a764936212220eb498342411a",
+  "title_chars": 73,
+  "abstract_words": 179,
+  "keywords": 7,
+  "nonref_words_ws": 2763,
+  "checks_total": 108,
+  "checks_pass": 108,
+  "checks_fail": 0,
+  "status": "PASS",
+  "strobe_rows": 34,
+  "reported": 31,
+  "partial": 0,
+  "pending": 0,
+  "na": 3,
+  "coverage_pct": 100.0,
+  "mapped_old_anchors": 33,
+  "min_sim": 0.406,
+  "map_warn": [],
+  "table_lines": [
+    143,
+    169,
+    182
+  ],
+  "fig_lines": [
+    197,
+    199,
+    201
+  ],
+  "ref_first_line": 107,
+  "outputs": {
+    "数字对账_en_v3.0_AEOH_20270102.md": "460a53c75383587f6a4fbf59652d0b51eee15c57c6906103bfe300e83ea37104",
+    "STROBE_checklist_en_v3.0_AEOH.md": "6c0bf1aa09b1325428e90748733f26729cd1d349b81e34e5c603233b07dc8847"
+  },
+  "failed": [],
+  "warnings": []
+}

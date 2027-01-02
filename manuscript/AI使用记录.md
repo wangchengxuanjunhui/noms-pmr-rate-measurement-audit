@@ -53,3 +53,31 @@
 | v2.2 公开仓库同步与匿名回读 | DeepSeek Harness 代理，Python 3.14 脚本 build_repo_docs_r05_annals_v2_2.py 与 sync_repo_r05_annals_v2_2.py 与 verify_repo_r05_annals_v2_2.py 与 followup_repo_r05_annals_v2_2.py，GitHub Git Data API 与匿名 codeload/REST 回读 | 主提交 167ea0c1ad9da8080583784a2e70f8fb76b4d02c（115 文件，blob 701 增至 808，清单 807 文件），README 更新至 v2.2 单一作者重投状态，同步 v2.2 稿件、投稿包记录、阶段 6 就绪检查记录、包核验与门禁结果与脚本，匿名回读 64 项检查 0 失败 VERDICT PASS，跟进提交刷新 投稿发送记录 与 论证链自检 与 AI使用记录 与 退稿处理记录 与 verify_new_rule_files 结果 与 manifest | 匿名无令牌归档逐字节核验与 manifest 807 条一致，历史关键文件 16/16 未变，无电话与 QQ，隐私排除项未上传，writing_check 与 gate_text 与 writing-gate 记录见日志 | 是，公开仓库 v2.2 单一作者材料与记录 |
 
 | 阶段 6 重新投稿与上锁（R-05，Annals of Epidemiology） | DeepSeek Harness 代理，Python 3.14 Playwright 与 OS 鼠标点击脚本 r01 至 r28，Chrome 9333 端口 profile-fsj 登录态 | 经 Elsevier new submission service 提交 Manuscript_en_v2.2_Annals.md（冻结 SHA-256 d1754a63… 未改），Article type Original article，上传 13 件（14,782,911 字节），填报 1 位作者 Chengxuan Wang 兼通讯与 16263597@cumt.edu.cn 与 CRediT 10 项、Funding No、Ethics Not applicable、Subscription 且 Nothing to pay、6 项分类、SSRN 与 ACE 选 NO、5 项确认勾选，获稿号 AEP-D-26-02455（确认页 07:11，2026-12-31，确认邮件 UID 249 与 250，EM 状态 With Editor），写 投稿记录_Annals_AEP-D-26-02455_2026-12-31.md 并上锁与记台账与看板 | 提交前门禁全部沿用 v2.2 已过结果（投稿包核验 315 项，数字对账 163 项，STROBE v2.2 31/31，门 A v2.2 22 页，门 B v2 与 v2.1 P0 清零，门 C 16 件 FAIL 0 与 WARN 0，paper_quality_gate 100/100，check_correspondence_email PASS），系统字段逐项回读，作者单一且通讯邮箱为 16263597@cumt.edu.cn，确认页与邮件存档并计算 SHA-256，锁记录与台账核对一致 | 是，投稿系统实际提交与投稿记录 |
+| 公开仓库投稿状态同步（AEP-D-26-02455，R-05 第③步 U26） | DeepSeek Harness 代理，Python 3.14 脚本 u26_build_repo_status.py 与 u26_upload_repo_status.py 与 u26_verify_repo_status.py，GitHub Git Data API 与匿名 codeload 与 REST 回读 | 新建 docs/submission_status_Annals_AEP-D-26-02455_2026-12-31.md（4,124 字节 6056b713…），更新 README.md（14,807 字节 67ede04f…）、manuscript/论证链自检.md（53,654 字节 e89d1314…）、manuscript/AI使用记录.md（27,427 字节 709036b2…）与 repo_manifest.json（124,320 字节 25a902cc…，808 文件），提交 cd894213… | 匿名无令牌 codeload 归档 26,511,604 字节 SHA-256 2d5bf8d7… 共 809 条目与 manifest 808 条逐件一致 809/809，旧 807 文件 804 件未变，隐私与排除检查通过，VERDICT PASS 25/25 | 是，公开仓库投稿状态记录与 README 与两项记录副本 |
+
+
+## 2027-01-02 R-10 AEOH v3.0 与 v3.1（Manuscript_en_v3.1_AEOH.md，新版手册已读（2026-12-30））
+
+> 对象：退稿处理车道 R-10，阶段3-B-职业死亡测量审计，Archives of Environmental & Occupational Health 改投稿件 v3.0 与 v3.1。目标刊要求 AI 使用在 Declarations 中披露，作者承担全部责任。
+
+| 用途 | 工具/模型/版本 | 输入与产出 | 人工核验方式与结果 | 是否用于稿件 |
+|---|---|---|---|---|
+| 选刊与本刊自引核验 | DeepSeek Harness 代理，cite_batch 与 cite_export，AEOH 官方页面与文献检索 | 选定 AEOH 为主要改投目标，预核 AEOH 近五年 4 条本刊文献 Doney 2021、Guimarães 2021、Gómez-García 2023、Ronaldson 2025，编号 7、26、27、28 | cite_batch 4 条 4 ok，cite_export 取注册库元数据，全部正文实质引用，选刊记录与投稿前检查记录第三节至第四节 | 是，References 编号 7、26、27、28 |
+| 实质内容升级与英文写作（v3.0） | DeepSeek deepseek-flash 与 deepseek-v4-pro 辅助改写结构、压缩摘要与正文、补 AEOH 政策与监测含义段，未生成任何数据、文献或结论 | 由 v2.2 Annals 稿与阶段 2 结果构建 v3.0 稿（206 行，32,607 字节，标题 73 字符，摘要 179 词，正文 2,628 词），新增 AEOH 政策与监测含义段，保留 A 至 F 六定义、Table 1 至 3、Figure 1 至 3、Table A1 至 A9 与 NCHS 外部对照 | build_en_v3.0_AEOH.py 8 项结构断言 0 失败，数字对账 v3.0 108 项断言 0 失败，writing_check 通过，gate_text FAIL 0 与 WARN 0，v2.2 稿未改 | 是，Manuscript_en_v3.0_AEOH.md 全文 |
+| 表引用顺序小修（v3.1） | DeepSeek Harness 代理，Python 3.14 脚本 revise_en_v3.1_AEOH.py | 互换 Table 2 与 Table 3 编号与表块次序，两表块均 13 行，行号与数字零改动，生成 Manuscript_en_v3.1_AEOH.md（205 行，32,607 字节，SHA-256 af14fa93…） | revise_en_v3.1_AEOH.py 21 项断言 0 失败，check_table_citations.py PASS（首次引用顺序 1、2、3，歧义表号 0 处） | 是，Manuscript_en_v3.1_AEOH.md |
+| 数字对账与 STROBE 重建（v3.1） | DeepSeek Harness 代理，Python 3.14 脚本 build_r10_v31_verify.py 与 STROBE 构建核验 | 数字对账 v3.1（12,440 字节，b0835b4b…）108 项断言，STROBE v3.1（19,739 字节，01df7336…）34 子项 Reported 31 与 N/A 3，覆盖率 31/31 等于 100.0% | 数字对账 108 项断言 0 失败，STROBE 33 锚点最小相似度 0.406 与警告 0，第 12e 表号同步 Table 3 | 是，数字对账与 STROBE v3.1 |
+| 排版校样与 Gate A 逐页目检（v3.1） | Python 3.14 python-docx 与 Word COM 与 pymupdf，DeepSeek 辅助编写构建与核验脚本 | GateA_proof_Manuscript_en_v3.1_AEOH.docx 2,876,992 字节（9b7522df…）与 PDF 578,260 字节（c6e10f12…，21 页） | verify_gate_a_proof_en_v3.1_AEOH.py 30 项断言 0 失败，第 16 与 17 页表页逐页目检 PASS，源稿 af14fa93… 未变 | 否，校样与门 A 记录 |
+| 门 C 机械检查与 writing-gate 初检（v3.1） | gate_text.py、writing-gate.py、writing_check.py | 9 件交付与记录文件 gate_text FAIL 0 与 WARN 0，主稿 writing-gate PASS（AI 率 37.1 low，AI 腔 0，防御性 1 非阻断），writing_check 8 件通过 | 记录 门C_机械检查记录_AEOH_v3.1_20270102.md（4,133 字节，SHA-256 0d603415…），5 件内部记录 18 处 process_residue 按用途豁免 | 是，门禁记录，未改正文 |
+| 独立对抗审稿（门 B） | 待执行，安排在错峰时段（12:00 至 13:59 或 18:00 后），至少 3 家不同厂商 | 尚未调用 | 尚未执行，不预先记录结果，未完成前不提交 | 否 |
+
+## 披露声明
+
+- 目标刊要求：Archives of Environmental & Occupational Health（Taylor & Francis）Instructions for authors（2027-01-02 直读）要求披露生成式 AI 使用与用途，AI 不得列为作者，作者对稿件内容负责。
+- 稿件声明原文：Manuscript_en_v3.1_AEOH.md L103 写明准备过程中使用 DeepSeek 模型（deepseek-v4-pro 与 deepseek-flash）与其他大语言模型作为编码、数字对账、语言编辑与独立对抗审稿助手，全部数字对源表核验、全部文献经 DOI 注册库核验，作者对最终稿件负全责。
+- 未用于稿件的内容：AI 未生成原始数据，未编造文献或 DOI，未替代统计复算，未替代 NCHS 外部数据的直读核验。
+
+## 责任
+
+- 作者确认与核验：2026-12-31 11:00 作者飞书回复全权授权流水线自主推进并确认英文 SCI(E) 单一作者兼通讯 Chengxuan Wang（16263597@cumt.edu.cn）。v3.1 全部数字、文献与结论由独立脚本核验，未另记作者逐段手工阅读签署，投稿前按投稿前检查记录与门禁流程执行。
+- 独立复核状态：阶段 2 独立复核 2,496 项与主分析 192 项断言 0 失败沿用 v2 系列记录（源表与阶段 2 结果未改），v3.1 数字对账 108 项 0 失败，STROBE v3.1 Reported 31 与 N/A 3 与覆盖率 31/31 等于 100.0%，Gate A 校样 30 项断言 0 失败与 21 页逐页目检 PASS，check_table_citations PASS，check_correspondence_email PASS，check_sole_author_scie 沿用最新投稿包 PASS。门 B 至少 3 家不同厂商复评待错峰执行，随后 paper_quality_gate、公开仓库同步、投稿包与三项作者机检复跑。
+- 记录人：退稿处理车道 B 车道自动代理。记录日期：2027-01-02。

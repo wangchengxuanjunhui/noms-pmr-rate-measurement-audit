@@ -1,0 +1,164 @@
+{
+  "timestamp": "2027-01-02 09:20:33",
+  "checks_total": 30,
+  "checks_passed": 30,
+  "checks_failed": 0,
+  "docx_sha256": "f43af760907e5eed3162ba7998f40bc33749a2084bf15bb283fbb6c1a7319408",
+  "docx_bytes": 2876946,
+  "pdf_sha256": "273cb5807ff2069347ab1acb96b40dfc0bfad4b95e38568041f884733c7781aa",
+  "pdf_bytes": 578091,
+  "source_sha256": "db5adb1c5aa2136c0bbd5c8f07ff545b8547e953dc02471fff4d5a22dec62491",
+  "summary": "PASS",
+  "checks": [
+    {
+      "name": "source_sha256_db5adb1c",
+      "ok": true,
+      "detail": "db5adb1c5aa2136c0bbd5c8f07ff545b8547e953dc02471fff4d5a22dec62491"
+    },
+    {
+      "name": "source_lines_205_bytes_32607",
+      "ok": true,
+      "detail": "(205, 32607)"
+    },
+    {
+      "name": "meta_source_hash_matches",
+      "ok": true,
+      "detail": "db5adb1c5aa2136c0bbd5c8f07ff545b8547e953dc02471fff4d5a22dec62491"
+    },
+    {
+      "name": "meta_all_text_checks_pass",
+      "ok": true,
+      "detail": "(99, 99, 22, 22)"
+    },
+    {
+      "name": "pdf_pages_21",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "name": "meta_docx_hash_matches",
+      "ok": true,
+      "detail": "f43af760907e5eed3162ba7998f40bc33749a2084bf15bb283fbb6c1a7319408"
+    },
+    {
+      "name": "meta_pdf_hash_matches",
+      "ok": true,
+      "detail": "273cb5807ff2069347ab1acb96b40dfc0bfad4b95e38568041f884733c7781aa"
+    },
+    {
+      "name": "meta_pages_match",
+      "ok": true,
+      "detail": "(21, 21, 21)"
+    },
+    {
+      "name": "page_size_a4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "docx_core_author_empty",
+      "ok": true,
+      "detail": "''"
+    },
+    {
+      "name": "docx_core_title_v30",
+      "ok": true,
+      "detail": "Manuscript_en_v3.0_AEOH (Gate A proof)"
+    },
+    {
+      "name": "docx_no_tracked_changes_comments",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "footer_once_per_page",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "line_numbers_continuous_2_to_398",
+      "ok": true,
+      "detail": "{'count': 397, 'first': [2, 3, 4, 5], 'last': [395, 396, 397, 398]}"
+    },
+    {
+      "name": "md_tables_3_docx_tables_3",
+      "ok": true,
+      "detail": "(3, 3)"
+    },
+    {
+      "name": "table_cells_match_markdown",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "table_cells_nonempty_137",
+      "ok": true,
+      "detail": "137"
+    },
+    {
+      "name": "table_dims_3x20_3x7_8x7",
+      "ok": true,
+      "detail": "[(3, 20), (3, 7), (8, 7)]"
+    },
+    {
+      "name": "docx_media_count_3",
+      "ok": true,
+      "detail": "['word/media/image1.png', 'word/media/image2.png', 'word/media/image3.png']"
+    },
+    {
+      "name": "embedded_figure1_matches_source_png",
+      "ok": true,
+      "detail": "2c74fd86bac0368eed107b5630788b8f355c2ffadb985f55668959f4b1deb1ee"
+    },
+    {
+      "name": "embedded_figure2_matches_source_png",
+      "ok": true,
+      "detail": "e4b1573b59dcce0868a18764225724696e39ece1fcc754cf535c0cf26d2fb9d4"
+    },
+    {
+      "name": "embedded_figure3_matches_source_png",
+      "ok": true,
+      "detail": "574a9cbde87088d734fb5281589c64e315b235c841d29a2272863dce44a17d93"
+    },
+    {
+      "name": "figures_one_image_on_pages_18_19_20",
+      "ok": true,
+      "detail": "[(17, 0), (18, 1), (19, 1), (20, 1), (21, 0)]"
+    },
+    {
+      "name": "all_pages_nonempty_min_150_chars",
+      "ok": true,
+      "detail": "{1: 1779, 2: 2126, 3: 1748, 4: 1801, 5: 1685, 6: 1875, 7: 1947, 8: 1972, 9: 2223, 10: 1503, 11: 1704, 12: 1618, 13: 1655, 14: 1774, 15: 576, 16: 2244, 17: 1293, 18: 489, 19: 605, 20: 569, 21: 581}"
+    },
+    {
+      "name": "page_content_anchors",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_template_old_journal_and_plural_author_markers",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no_cjk_text_in_pdf",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "v30_required_strings_present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "credit_single_author_only",
+      "ok": true,
+      "detail": "CRediT authorship contribution statement. Chengxuan Wang: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Validation, Visualization, Writing – original draft, "
+    },
+    {
+      "name": "source_sha256_unchanged_after",
+      "ok": true,
+      "detail": "db5adb1c5aa2136c0bbd5c8f07ff545b8547e953dc02471fff4d5a22dec62491"
+    }
+  ]
+}

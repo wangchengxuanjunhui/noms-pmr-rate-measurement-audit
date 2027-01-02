@@ -1,0 +1,15 @@
+{
+  "selfcheck": {
+    "bytes": 60839,
+    "sha256": "17e2fbe6f87233ab29dd64688277b155524d81aea86a2ee263c798d7b544281f"
+  },
+  "ai_record": {
+    "bytes": 33817,
+    "sha256": "e08910d0bbf8312b5b8334622330f8a88b45ef3aa53047519e4e6a7d23ee3f9c"
+  },
+  "precheck": {
+    "bytes": 15914,
+    "sha256": "81667d423040dfe11fe3ff7d430062500c64e486dcdb19ce7aad9bf879e4fef7"
+  },
+  "progress_appended_at": "2027-01-02 09:35"
+}

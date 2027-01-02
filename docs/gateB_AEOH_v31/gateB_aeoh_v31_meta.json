@@ -1,0 +1,48 @@
+{
+ "purpose": "Gate B v3.1 first-round independent adversarial review (R-10 AEOH resubmission)",
+ "built_at": "2027-01-02T09:42:47",
+ "status": "prompts_built_not_launched",
+ "frozen_inputs": {
+  "manuscript": {
+   "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\Manuscript_en_v3.1_AEOH.md",
+   "lines": 205,
+   "bytes": 32607,
+   "sha256": "af14fa935506e21cfcdbfeda61953801bd8d2910f6f7a31e2ab9b93a8e62c080"
+  },
+  "strobe": {
+   "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\STROBE_checklist_en_v3.1_AEOH.md",
+   "lines": 74,
+   "bytes": 19739,
+   "sha256": "01df7336cfb7530e2804b37fe2df2e7e57e98002f341c029f57695728e1aa219"
+  }
+ },
+ "vendors": {
+  "deepseek": {
+   "provider": "deepseek",
+   "model": "deepseek-v4-pro",
+   "include_strobe": true,
+   "prompt_file": "gateB_aeoh_v31_prompt_deepseek.txt",
+   "prompt_chars": 62943,
+   "prompt_bytes": 63221,
+   "prompt_sha256": "2cae8fd457d3bbeba0708dc1e68b7a06cf2cbf7ddc27dce831fdaad128574042"
+  },
+  "zhipu": {
+   "provider": "zhipu",
+   "model": "glm-4-flash",
+   "include_strobe": true,
+   "prompt_file": "gateB_aeoh_v31_prompt_zhipu.txt",
+   "prompt_chars": 62924,
+   "prompt_bytes": 63202,
+   "prompt_sha256": "477a25349aff1d058ab905b52781e36a3414e74f4f57525a263e39bf5ec3b699"
+  },
+  "qwen_local": {
+   "provider": "alibaba_local_ollama",
+   "model": "qwen2.5:3b",
+   "include_strobe": false,
+   "prompt_file": "gateB_aeoh_v31_prompt_qwen_local.txt",
+   "prompt_chars": 42759,
+   "prompt_bytes": 42967,
+   "prompt_sha256": "1c7004136cfcceb5f0aa59667796869497fb599c7e09e78f903481122d91b66b"
+  }
+ }
+}

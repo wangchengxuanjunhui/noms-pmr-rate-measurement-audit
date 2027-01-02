@@ -1,0 +1,14 @@
+{
+ "doc": "论文流水线\\阶段3-B-职业死亡测量审计\\目标刊推荐_改投_R-10_池外候选筛查_20270102.md",
+ "size": 13523,
+ "sha256": "ea64555e97309c81f6066291fc68e333d05c497146696cfb0d6d0e2647f0e722",
+ "src_identical": true,
+ "writing_check_rc": 0,
+ "gate_text_rc": 0,
+ "writing_gate_rc": 1,
+ "writing_check": "字数: 8159\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+ "gate_text": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-职业死亡测量审计\\目标刊推荐_改投_R-10_池外候选筛查_20270102.md（9374 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）",
+ "writing_gate": "5 字）\n- P38 [GREEN] 23.0（126 字）\n- P39 [GREEN] 24.0（165 字）\n- P40 [GREEN] 8.3（25 字）\n- P41 [GREEN] 11.0（61 字）\n- P42 [GREEN] 21.4（262 字）\n- P43 [GREEN] 32.4（256 字）\n- P44 [GREEN] 19.0（224 字）\n- P45 [GREEN] 27.0（105 字）\n- P46 [GREEN] 23.0（163 字）\n- P47 [GREEN] 3.0（9 字）\n- P48 [GREEN] 24.2（131 字）\n- P49 [GREEN] 26.6（250 字）\n- P50 [GREEN] 11.0（68 字）\n- P51 [GREEN] 19.0（481 字）\n- P52 [GREEN] 4.3（13 字）\n- P53 [GREEN] 28.5（227 字）\n- P54 [GREEN] 19.5（105 字）\n\n\n============================================================",
+ "registry_rows_added": 8,
+ "updated_at": "2027-01-02T08:42:00"
+}
